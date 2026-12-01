@@ -113,7 +113,7 @@ export const CourseDetailsPage: React.FC<CourseDetailsPageProps> = ({
     const isBeginnerCourse = course.id === 'course-english-beginners-a1-a2' || (course.level === 'Beginner' && !course.title.toLowerCase().includes('intermediate'));
     if (isBeginnerCourse) {
       return [
-        'Master essential everyday English vocabulary across 55+ progressive video lessons',
+        'Master essential everyday English vocabulary, basic grammar, and 4,000+ words across 58+ progressive video lessons',
         'Learn numerical fluency from single digits to three digits, counting by tens, and number words',
         'Master demonstratives (This, That, These, Those), questions, and negative statements',
         'Greet people politely and introduce yourself, your family, and your home with confidence',

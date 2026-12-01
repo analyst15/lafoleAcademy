@@ -5,7 +5,7 @@ export const INITIAL_COURSES: Course[] = [
     id: 'course-english-beginners-a1-a2',
     title: 'English Beginners Level (A1-A2)',
     subtitle: 'Master Everyday English Fundamentals, Core Vocabulary & Conversational Fluency',
-    description: 'A comprehensive foundational English course specifically designed for beginner language learners (A1-A2). Features 4 complete modules: English Primary One, Numbers, Administrative, and Demonstrative, covering school, daily life, numerical fluency, demonstratives, negatives, and sentence structures, accompanied by official course notes and study guides.',
+    description: 'A comprehensive foundational English course specifically designed for beginner language learners (A1-A2). Features 5 complete modules: English Primary One, Numbers, Administrative, Demonstrative, and Basic Grammar & Essential Words, covering school, daily life, numerical fluency, demonstratives, negatives, core grammar, and up to 4,000 essential English words, accompanied by official course notes and study guides.',
     category: 'English for Beginners',
     level: 'Beginner',
     instructor: {
@@ -15,13 +15,13 @@ export const INITIAL_COURSES: Course[] = [
       bio: 'Experienced English language educator specializing in practical vocabulary, pronunciation, conversational fluency, and ESL instruction.'
     },
     thumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc',
-    estimatedHours: 14,
-    updatedAt: '2026-09-25',
-    tags: ['English Beginners Level (A1-A2)', 'Beginner English', 'A1-A2', 'English Primary One', 'Numbers', 'Administrative', 'Demonstrative', 'Vocabulary', 'Grammar', 'Speaking', 'ESL'],
+    estimatedHours: 15,
+    updatedAt: '2026-12-01',
+    tags: ['English Beginners Level (A1-A2)', 'Beginner English', 'A1-A2', 'English Primary One', 'Numbers', 'Administrative', 'Demonstrative', 'Basic Grammar', 'Essential Words', 'Vocabulary', 'Grammar', 'Speaking', 'ESL'],
     price: 25,
     originalPrice: 50,
     discountPercent: 50,
-    totalLessonsCount: 56,
+    totalLessonsCount: 59,
     resources: [
       {
             "id": "res-beg-note-1",
@@ -1000,6 +1000,55 @@ export const INITIAL_COURSES: Course[] = [
               { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FBeginner%2FDemonstrative%2FDemonstrative%20-%20This%20is%20not%20-%20%20%20%20%20%20%20%20LESSON%204.mp4?alt=media&token=cbedecbb-fd01-459d-a5ae-0d9ae20d79c0', resolution: '1080p' }
             ],
             videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F2.png?alt=media&token=71e51679-92f7-4bed-beb3-5fe7f6daa51c'
+          }
+        ]
+      },
+      {
+        id: 'mod-grammar-essential-words',
+        title: 'Basic Grammar & Essential Words',
+        description: 'Foundational English grammar rules alongside 2,500 basic words and 4,000 essential English words to accelerate your everyday fluency.',
+        lessons: [
+          {
+            id: 'beg-gram-1',
+            moduleId: 'mod-grammar-essential-words',
+            title: 'Lesson 1: Basic Grammar',
+            description: 'Core foundational English grammar structures, sentence patterns, and everyday usage rules for beginners.',
+            type: 'video',
+            durationMinutes: 15,
+            durationSeconds: 900,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FBasic%20Grammar.mp4?alt=media&token=3bd51fa4-d64b-4a52-b9b9-b23553988d0f',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FBasic%20Grammar.mp4?alt=media&token=3bd51fa4-d64b-4a52-b9b9-b23553988d0f', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'beg-gram-2',
+            moduleId: 'mod-grammar-essential-words',
+            title: 'Lesson 2: Learn 2500 Basic Words',
+            description: 'Build a strong beginner vocabulary foundation by mastering 2,500 high-frequency basic English words used in daily conversation.',
+            type: 'video',
+            durationMinutes: 15,
+            durationSeconds: 900,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FLearn%202500%20Basic%20Words.mp4?alt=media&token=53a9e143-886e-402f-bc10-d4823209f73a',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FLearn%202500%20Basic%20Words.mp4?alt=media&token=53a9e143-886e-402f-bc10-d4823209f73a', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'beg-gram-3',
+            moduleId: 'mod-grammar-essential-words',
+            title: 'Lesson 3: Master 4000 Essential English Words',
+            description: 'Expand your spoken and reading fluency with 4,000 essential English words explained clearly with practical context.',
+            type: 'video',
+            durationMinutes: 15,
+            durationSeconds: 900,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FMaster%204000%20Essential%20English%20Words.mp4?alt=media&token=f159b0f4-e12c-4a12-b8da-762535826fca',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FMaster%204000%20Essential%20English%20Words.mp4?alt=media&token=f159b0f4-e12c-4a12-b8da-762535826fca', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
           }
         ]
       }

@@ -2383,6 +2383,7 @@ export async function getLiveCoursesFromFirestore(): Promise<Course[]> {
   }
 
   // 3. Query Firestore courses collection for real-time persisted updates
+  const firestoreCourseIds = new Set<string>();
   try {
     const snap = await getDocs(collection(db, 'courses'));
     snap.forEach(docSnap => {
@@ -2392,6 +2393,7 @@ export async function getLiveCoursesFromFirestore(): Promise<Course[]> {
           deletedSet.add(docSnap.id);
           coursesMap.delete(docSnap.id);
         } else {
+          firestoreCourseIds.add(docSnap.id);
           coursesMap.set(docSnap.id, {
             ...data,
             id: docSnap.id
@@ -2399,15 +2401,54 @@ export async function getLiveCoursesFromFirestore(): Promise<Course[]> {
         }
       }
     });
+  } catch (err) {
+    console.warn("Could not load courses from Firestore, using cached/initial catalog:", err);
+  }
 
-    // Update local storage caches with fresh Firestore state
-    if (typeof window !== 'undefined') {
+  // 4. Reconcile newly added built-in modules from INITIAL_COURSES (e.g. new video modules)
+  for (const defaultCourse of INITIAL_COURSES) {
+    if (deletedSet.has(defaultCourse.id)) continue;
+    const existing = coursesMap.get(defaultCourse.id);
+    if (!existing) continue;
+
+    const existingModules = Array.isArray(existing.modules) ? existing.modules : [];
+    const existingModIds = new Set(existingModules.map(m => m.id));
+    const missingDefaultModules = (defaultCourse.modules || []).filter(m => !existingModIds.has(m.id));
+
+    if (missingDefaultModules.length > 0) {
+      const mergedModules = [...existingModules, ...missingDefaultModules];
+      const mergedLessonCount = mergedModules.reduce((acc, m) => acc + (m.lessons?.length || 0), 0);
+      const mergedCourse: Course = {
+        ...existing,
+        modules: mergedModules,
+        totalLessonsCount: mergedLessonCount,
+        description: defaultCourse.description || existing.description,
+        estimatedHours: defaultCourse.estimatedHours || existing.estimatedHours,
+        updatedAt: defaultCourse.updatedAt || existing.updatedAt
+      };
+      coursesMap.set(defaultCourse.id, mergedCourse);
+
+      if (firestoreCourseIds.has(defaultCourse.id)) {
+        setDoc(doc(db, 'courses', defaultCourse.id), {
+          modules: mergedModules,
+          totalLessonsCount: mergedLessonCount,
+          description: mergedCourse.description,
+          estimatedHours: mergedCourse.estimatedHours,
+          updatedAt: mergedCourse.updatedAt
+        }, { merge: true }).catch(err => {
+          console.warn("Could not sync new built-in modules to Firestore:", err);
+        });
+      }
+    }
+  }
+
+  // Update local storage caches with reconciled catalog state
+  if (typeof window !== 'undefined') {
+    try {
       const allActive = Array.from(coursesMap.values()).filter(c => !deletedSet.has(c.id));
       localStorage.setItem('lafole_custom_courses', JSON.stringify(allActive));
       localStorage.setItem('lafole_deleted_courses', JSON.stringify(Array.from(deletedSet)));
-    }
-  } catch (err) {
-    console.warn("Could not load courses from Firestore, using cached/initial catalog:", err);
+    } catch {}
   }
 
   // Filter out any deleted courses
