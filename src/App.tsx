@@ -122,6 +122,7 @@ export function parseRouteFromLocation(): {
     view = 'login';
   } else if (effectiveRoute.startsWith('/learn')) {
     view = 'learn';
+    courseParamId = searchParams.get('course') || hashParams.get('course') || undefined;
   } else if (effectiveRoute.startsWith('/course/')) {
     view = 'course-details';
     courseParamId = effectiveRoute.replace('/course/', '').trim();
@@ -209,6 +210,10 @@ export default function App() {
       .then((liveList) => {
         if (liveList && liveList.length > 0) {
           setCourses(liveList);
+          setActiveCourse((prev) => {
+            const matched = liveList.find((c) => c.id === prev.id);
+            return matched || prev;
+          });
         }
       })
       .catch((err) => {

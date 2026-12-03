@@ -111,9 +111,11 @@ export const CourseDetailsPage: React.FC<CourseDetailsPageProps> = ({
   // English course specific learning outcomes
   const outcomes = useMemo(() => {
     const isBeginnerCourse = course.id === 'course-english-beginners-a1-a2' || (course.level === 'Beginner' && !course.title.toLowerCase().includes('intermediate'));
+    const isAdvancedCourse = course.id === 'course-english-advanced-c1-c2' || course.level === 'Advanced' || course.title.toLowerCase().includes('advanced');
     if (isBeginnerCourse) {
       return [
-        'Master essential everyday English vocabulary, basic grammar, and 4,000+ words across 58+ progressive video lessons',
+        'Master essential everyday English vocabulary, basic grammar, and 4,000+ words across 128+ progressive video lessons',
+        'Complete the 70-lesson English Vocabulary Series covering family, daily life, travel, workplace, core verbs, prepositions, and prefixes',
         'Learn numerical fluency from single digits to three digits, counting by tens, and number words',
         'Master demonstratives (This, That, These, Those), questions, and negative statements',
         'Greet people politely and introduce yourself, your family, and your home with confidence',
@@ -123,6 +125,16 @@ export const CourseDetailsPage: React.FC<CourseDetailsPageProps> = ({
         'Construct present continuous sentences describing actions happening right now',
         'Express personal abilities using "I can" and future intentions with "I plan to"',
         'Download and practice with official Numbers notes, Primary One textbooks, and vocabulary guides'
+      ];
+    }
+    if (isAdvancedCourse) {
+      return [
+        'Master C1–C2 nuanced vocabulary across 50 English Vocabularies in Use lessons covering society, career, travel, media, politics, and daily life',
+        'Build high-level lexical precision through 27 Essential English Vocabularies video lessons',
+        'Communicate fluently across professional, academic, business, finance, and university contexts',
+        'Describe appearance, character, emotions, and interpersonal relationships with native-level nuance',
+        'Discuss complex global topics including technology, law, crime, politics, and current affairs accurately',
+        'Download and review the official Essential English Vocabularies Learning Notes study guide'
       ];
     }
     return [
@@ -144,12 +156,20 @@ export const CourseDetailsPage: React.FC<CourseDetailsPageProps> = ({
   // Prerequisites tailored to English courses
   const prerequisites = useMemo(() => {
     const isBeginnerCourse = course.id === 'course-english-beginners-a1-a2' || (course.level === 'Beginner' && !course.title.toLowerCase().includes('intermediate'));
+    const isAdvancedCourse = course.id === 'course-english-advanced-c1-c2' || course.level === 'Advanced' || course.title.toLowerCase().includes('advanced');
     if (isBeginnerCourse) {
       return [
         'No prior English knowledge needed — starting right from the fundamentals',
         'A desire to build foundational speaking, listening, and vocabulary skills',
         'A notebook or device to download and follow the included PDF course notes',
         'Consistency and dedication to watch the daily lessons and practice pronunciation'
+      ];
+    }
+    if (isAdvancedCourse) {
+      return [
+        'Intermediate proficiency in English grammar and conversation (B1–B2 level recommended)',
+        'Readiness to expand academic, business, and nuanced real-world vocabulary',
+        'Access to a smartphone, tablet, or computer to stream the HD video lessons and review DOCX notes'
       ];
     }
     return [
@@ -523,7 +543,7 @@ export const CourseDetailsPage: React.FC<CourseDetailsPageProps> = ({
                     >
                       <div className="flex items-start space-x-3">
                         <div className="w-10 h-10 rounded-lg bg-red-100 dark:bg-red-950/60 text-red-600 dark:text-red-400 flex items-center justify-center flex-shrink-0 font-bold text-xs uppercase">
-                          PDF
+                          {res.url?.toLowerCase().includes('.docx') ? 'DOCX' : 'PDF'}
                         </div>
                         <div>
                           <h4 className="text-sm font-semibold text-slate-900 dark:text-white leading-snug">

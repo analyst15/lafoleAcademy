@@ -1,6 +1,7 @@
 import { initializeApp, getApps, getApp } from 'firebase/app';
 import { 
-  getFirestore, 
+  getFirestore,
+  initializeFirestore,
   collection, 
   doc, 
   setDoc, 
@@ -34,13 +35,33 @@ const app = !getApps().length ? initializeApp(firebaseConfig) : getApp();
 // Initialize Firebase Auth
 export const auth = getAuth(app);
 
-// Initialize Firestore with configured database ID
-export const db = getFirestore(
-  app, 
+// Initialize Firestore with configured database ID.
+// Use experimentalForceLongPolling in browser environments so proxied/sandboxed iframes
+// do not hang for 10 seconds on WebChannel streaming connections.
+const configuredDatabaseId =
   firebaseConfig.firestoreDatabaseId && firebaseConfig.firestoreDatabaseId !== '(default)'
-    ? firebaseConfig.firestoreDatabaseId 
-    : undefined
-);
+    ? firebaseConfig.firestoreDatabaseId
+    : undefined;
+
+function createFirestoreInstance() {
+  if (typeof window !== 'undefined') {
+    try {
+      return initializeFirestore(
+        app,
+        {
+          experimentalForceLongPolling: true,
+          ignoreUndefinedProperties: true,
+        },
+        configuredDatabaseId
+      );
+    } catch {
+      return getFirestore(app, configuredDatabaseId);
+    }
+  }
+  return getFirestore(app, configuredDatabaseId);
+}
+
+export const db = createFirestoreInstance();
 
 /**
  * Computes a salted cryptographic SHA-256 hash of a password using Web Crypto API
@@ -83,11 +104,14 @@ export async function verifyPassword(password: string, storedHash?: string): Pro
 
 // Connection test helper (safe and non-blocking)
 export async function testFirestoreConnection(): Promise<boolean> {
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+    return false;
+  }
   try {
-    const testDoc = await getDoc(doc(db, '_connection_test', 'health'));
+    await getDocFromServer(doc(db, '_connection_test', 'health'));
     return true;
   } catch (error: any) {
-    // Offline or connection pending is expected in sandboxed iframes
+    // Offline or connection pending is expected when network is restricted
     return false;
   }
 }
@@ -2384,39 +2408,55 @@ export async function getLiveCoursesFromFirestore(): Promise<Course[]> {
 
   // 3. Query Firestore courses collection for real-time persisted updates
   const firestoreCourseIds = new Set<string>();
-  try {
-    const snap = await getDocs(collection(db, 'courses'));
-    snap.forEach(docSnap => {
-      const data = docSnap.data();
-      if (data) {
-        if (data.isDeleted) {
-          deletedSet.add(docSnap.id);
-          coursesMap.delete(docSnap.id);
-        } else {
-          firestoreCourseIds.add(docSnap.id);
-          coursesMap.set(docSnap.id, {
-            ...data,
-            id: docSnap.id
-          } as Course);
+  const isNavigatorOnline = typeof navigator === 'undefined' || navigator.onLine !== false;
+  if (isNavigatorOnline) {
+    try {
+      const snap = await getDocs(collection(db, 'courses'));
+      snap.forEach(docSnap => {
+        const data = docSnap.data();
+        if (data) {
+          if (data.isDeleted) {
+            deletedSet.add(docSnap.id);
+            coursesMap.delete(docSnap.id);
+          } else {
+            firestoreCourseIds.add(docSnap.id);
+            coursesMap.set(docSnap.id, {
+              ...data,
+              id: docSnap.id
+            } as Course);
+          }
         }
-      }
-    });
-  } catch (err) {
-    console.warn("Could not load courses from Firestore, using cached/initial catalog:", err);
+      });
+    } catch (err) {
+      console.warn("Could not load courses from Firestore, using cached/initial catalog:", err);
+    }
   }
 
-  // 4. Reconcile newly added built-in modules from INITIAL_COURSES (e.g. new video modules)
+  // 4. Reconcile newly added or relocated built-in modules from INITIAL_COURSES
+  const builtInModuleOwner = new Map<string, string>();
+  for (const defaultCourse of INITIAL_COURSES) {
+    for (const mod of defaultCourse.modules || []) {
+      builtInModuleOwner.set(mod.id, defaultCourse.id);
+    }
+  }
+
   for (const defaultCourse of INITIAL_COURSES) {
     if (deletedSet.has(defaultCourse.id)) continue;
     const existing = coursesMap.get(defaultCourse.id);
     if (!existing) continue;
 
     const existingModules = Array.isArray(existing.modules) ? existing.modules : [];
-    const existingModIds = new Set(existingModules.map(m => m.id));
+    const filteredExistingModules = existingModules.filter(m => {
+      const ownerCourseId = builtInModuleOwner.get(m.id);
+      return !ownerCourseId || ownerCourseId === defaultCourse.id;
+    });
+    const removedMovedModules = filteredExistingModules.length !== existingModules.length;
+
+    const existingModIds = new Set(filteredExistingModules.map(m => m.id));
     const missingDefaultModules = (defaultCourse.modules || []).filter(m => !existingModIds.has(m.id));
 
-    if (missingDefaultModules.length > 0) {
-      const mergedModules = [...existingModules, ...missingDefaultModules];
+    if (removedMovedModules || missingDefaultModules.length > 0) {
+      const mergedModules = [...filteredExistingModules, ...missingDefaultModules];
       const mergedLessonCount = mergedModules.reduce((acc, m) => acc + (m.lessons?.length || 0), 0);
       const mergedCourse: Course = {
         ...existing,
@@ -2424,6 +2464,7 @@ export async function getLiveCoursesFromFirestore(): Promise<Course[]> {
         totalLessonsCount: mergedLessonCount,
         description: defaultCourse.description || existing.description,
         estimatedHours: defaultCourse.estimatedHours || existing.estimatedHours,
+        tags: defaultCourse.tags || existing.tags,
         updatedAt: defaultCourse.updatedAt || existing.updatedAt
       };
       coursesMap.set(defaultCourse.id, mergedCourse);
@@ -2434,9 +2475,10 @@ export async function getLiveCoursesFromFirestore(): Promise<Course[]> {
           totalLessonsCount: mergedLessonCount,
           description: mergedCourse.description,
           estimatedHours: mergedCourse.estimatedHours,
+          tags: mergedCourse.tags || [],
           updatedAt: mergedCourse.updatedAt
         }, { merge: true }).catch(err => {
-          console.warn("Could not sync new built-in modules to Firestore:", err);
+          console.warn("Could not sync built-in modules to Firestore:", err);
         });
       }
     }

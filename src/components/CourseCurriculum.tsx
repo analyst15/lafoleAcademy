@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { 
   Play, 
   HelpCircle, 
@@ -26,12 +26,13 @@ export const CourseCurriculum: React.FC<CourseCurriculumProps> = ({
   lessonProgressMap,
   courseProgress
 }) => {
-  const [expandedModules, setExpandedModules] = useState<Record<string, boolean>>(() => {
-    // Expand all modules by default
-    const init: Record<string, boolean> = {};
-    course.modules.forEach(m => { init[m.id] = true; });
-    return init;
-  });
+  // Collapse all modules and lessons by default unless the student clicks the chevron down icon
+  const [expandedModules, setExpandedModules] = useState<Record<string, boolean>>({});
+
+  // Reset expanded state when switching courses so modules stay collapsed by default
+  useEffect(() => {
+    setExpandedModules({});
+  }, [course.id]);
 
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [filterType, setFilterType] = useState<'all' | 'completed' | 'in_progress'>('all');
@@ -106,7 +107,7 @@ export const CourseCurriculum: React.FC<CourseCurriculumProps> = ({
       {/* Modules & Lessons Accordion List */}
       <div className="flex-1 overflow-y-auto divide-y divide-slate-100 dark:divide-slate-800/80 p-2 sm:p-3 space-y-2">
         {course.modules.map((mod, modIdx) => {
-          const isExpanded = expandedModules[mod.id] ?? true;
+          const isExpanded = Boolean(expandedModules[mod.id]);
           const filteredLessons = mod.lessons.filter(l => {
             const matchesQuery = searchQuery === '' || l.title.toLowerCase().includes(searchQuery.toLowerCase());
             const prog = lessonProgressMap[l.id];

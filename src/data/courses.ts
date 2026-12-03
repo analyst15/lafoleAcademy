@@ -5,7 +5,7 @@ export const INITIAL_COURSES: Course[] = [
     id: 'course-english-beginners-a1-a2',
     title: 'English Beginners Level (A1-A2)',
     subtitle: 'Master Everyday English Fundamentals, Core Vocabulary & Conversational Fluency',
-    description: 'A comprehensive foundational English course specifically designed for beginner language learners (A1-A2). Features 5 complete modules: English Primary One, Numbers, Administrative, Demonstrative, and Basic Grammar & Essential Words, covering school, daily life, numerical fluency, demonstratives, negatives, core grammar, and up to 4,000 essential English words, accompanied by official course notes and study guides.',
+    description: 'A comprehensive foundational English course specifically designed for beginner language learners (A1-A2). Features 6 complete modules: English Primary One, Numbers, Administrative, Demonstrative, Basic Grammar & Essential Words, and English Vocabulary Series (70 topic-based video lessons), covering school, daily life, numerical fluency, demonstratives, negatives, core grammar, and up to 4,000 essential English words, accompanied by official course notes and study guides.',
     category: 'English for Beginners',
     level: 'Beginner',
     instructor: {
@@ -15,13 +15,13 @@ export const INITIAL_COURSES: Course[] = [
       bio: 'Experienced English language educator specializing in practical vocabulary, pronunciation, conversational fluency, and ESL instruction.'
     },
     thumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc',
-    estimatedHours: 15,
-    updatedAt: '2026-12-01',
-    tags: ['English Beginners Level (A1-A2)', 'Beginner English', 'A1-A2', 'English Primary One', 'Numbers', 'Administrative', 'Demonstrative', 'Basic Grammar', 'Essential Words', 'Vocabulary', 'Grammar', 'Speaking', 'ESL'],
+    estimatedHours: 29,
+    updatedAt: '2026-12-02',
+    tags: ['English Beginners Level (A1-A2)', 'Beginner English', 'A1-A2', 'English Primary One', 'Numbers', 'Administrative', 'Demonstrative', 'Basic Grammar', 'Essential Words', 'English Vocabulary Series', 'Vocabulary', 'Grammar', 'Speaking', 'ESL'],
     price: 25,
     originalPrice: 50,
     discountPercent: 50,
-    totalLessonsCount: 59,
+    totalLessonsCount: 129,
     resources: [
       {
             "id": "res-beg-note-1",
@@ -1051,6 +1051,993 @@ export const INITIAL_COURSES: Course[] = [
             videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
           }
         ]
+      },
+      {
+        id: 'mod-english-vocabulary-series',
+        title: 'English Vocabulary Series',
+        description: 'Comprehensive 70-part English Vocabulary Series covering family, daily life, travel, workplace communication, core verbs, prepositions, prefixes, and essential everyday words.',
+        lessons: [
+          {
+            id: 'evs-lesson-1',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 1: The Family',
+            description: 'Essential English vocabulary for describing family members, relatives, and household relationships.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20001.%20The%20Family.mp4?alt=media&token=4f8a02a4-51b3-48a3-aa51-bfa59b437193',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20001.%20The%20Family.mp4?alt=media&token=4f8a02a4-51b3-48a3-aa51-bfa59b437193', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-2',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 2: Parts of the Body',
+            description: 'Learn everyday vocabulary for parts of the body with clear pronunciation and context.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20002.%20%20Parts%20of%20the%20body.mp4?alt=media&token=0e5b601b-3533-4836-be5c-ce82d05851e7',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20002.%20%20Parts%20of%20the%20body.mp4?alt=media&token=0e5b601b-3533-4836-be5c-ce82d05851e7', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-3',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 3: Clothes',
+            description: 'Essential English vocabulary for clothing, accessories, and dressing expressions.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20003.%20%20Clothes.mp4?alt=media&token=d5cd76ba-b67e-4e5a-82a3-07835944b9f8',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20003.%20%20Clothes.mp4?alt=media&token=d5cd76ba-b67e-4e5a-82a3-07835944b9f8', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-4',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 4: Describing People',
+            description: 'Vocabulary and adjectives for describing appearance, height, build, and personality.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20004.%20Describing%20people.mp4?alt=media&token=f663fc2d-7d8c-400a-8e79-d59aaba7acc3',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20004.%20Describing%20people.mp4?alt=media&token=f663fc2d-7d8c-400a-8e79-d59aaba7acc3', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-5',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 5: Health and Illness',
+            description: 'Common words and phrases for talking about health, symptoms, and common illnesses.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20005.%20Health%20and%20Illness.mp4?alt=media&token=167ab0e2-2082-401f-9c29-abcce4f80759',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20005.%20Health%20and%20Illness.mp4?alt=media&token=167ab0e2-2082-401f-9c29-abcce4f80759', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-6',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 6: Feelings',
+            description: 'Express emotions, moods, and reactions accurately in everyday English.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20006.%20%20Feelings.mp4?alt=media&token=24d5029f-727e-41d8-9616-4215d6eb4e52',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20006.%20%20Feelings.mp4?alt=media&token=24d5029f-727e-41d8-9616-4215d6eb4e52', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-7',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 7: Greeting & Wishes',
+            description: 'Polite greetings, farewells, and special occasion wishes in natural English.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20007.%20Greeting%20%26%20Wishes.mp4?alt=media&token=e0ac3049-275a-4ca7-a9a7-0a334baed2a5',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20007.%20Greeting%20%26%20Wishes.mp4?alt=media&token=e0ac3049-275a-4ca7-a9a7-0a334baed2a5', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-8',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 8: Useful Words and Expressions',
+            description: 'High-frequency everyday words and practical conversational expressions.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20008.%20Useful%20words%20and%20Expressions.mp4?alt=media&token=7e958f69-bb60-4922-8691-1528748a4077',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20008.%20Useful%20words%20and%20Expressions.mp4?alt=media&token=7e958f69-bb60-4922-8691-1528748a4077', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-9',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 9: Food and Drink',
+            description: 'Essential vocabulary for meals, ingredients, beverages, and dining.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20009.%20Food%20and%20Drink.mp4?alt=media&token=a0e3c058-a64a-49ff-abc6-8782e8e2c75a',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20009.%20Food%20and%20Drink.mp4?alt=media&token=a0e3c058-a64a-49ff-abc6-8782e8e2c75a', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-10',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 10: In the Countryside',
+            description: 'Vocabulary for nature, farms, rural landscapes, and outdoor scenery.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20010.%20%20In%20the%20Countryside.mp4?alt=media&token=de54a81b-392e-4ac9-afd5-2ed35f3eccb1',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20010.%20%20In%20the%20Countryside.mp4?alt=media&token=de54a81b-392e-4ac9-afd5-2ed35f3eccb1', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-11',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 11: In the Countryside (Part 2)',
+            description: 'Continued vocabulary for countryside life, plants, paths, and rural environments.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20011.%20%20In%20the%20Countryside.mp4?alt=media&token=1eb4df56-fe43-460f-abb4-dba278bd65c9',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20011.%20%20In%20the%20Countryside.mp4?alt=media&token=1eb4df56-fe43-460f-abb4-dba278bd65c9', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-12',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 12: In the Bedroom and Bathroom',
+            description: 'Household vocabulary for bedroom furniture, bedding, and bathroom essentials.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20012.%20%20%20In%20the%20Bedroom%20and%20Bathroom.mp4?alt=media&token=1805b9d7-a841-4608-9c2a-d3565d7e259e',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20012.%20%20%20In%20the%20Bedroom%20and%20Bathroom.mp4?alt=media&token=1805b9d7-a841-4608-9c2a-d3565d7e259e', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-13',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 13: In the Living Room',
+            description: 'Learn English vocabulary for living room furniture, appliances, and home relaxation.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20013.%20%20%20In%20the%20living%20room.mp4?alt=media&token=ccf9d1ff-d87c-486b-a97c-e656a93b6cfc',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20013.%20%20%20In%20the%20living%20room.mp4?alt=media&token=ccf9d1ff-d87c-486b-a97c-e656a93b6cfc', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-14',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 14: Jobs',
+            description: 'Vocabulary for professions, careers, workplaces, and describing what people do.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20014.%20Jobs.mp4?alt=media&token=7ac0aaa6-264f-4d98-8db4-592218b05e4a',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20014.%20Jobs.mp4?alt=media&token=7ac0aaa6-264f-4d98-8db4-592218b05e4a', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-15',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 15: At School and University',
+            description: 'Academic vocabulary for classrooms, subjects, campus life, and university study.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20015.%20%20%20%20At%20school%20and%20University.mp4?alt=media&token=f9ec7425-48e9-40cc-802c-b9c2ce3c3dd2',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20015.%20%20%20%20At%20school%20and%20University.mp4?alt=media&token=f9ec7425-48e9-40cc-802c-b9c2ce3c3dd2', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-16',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 16: Communications',
+            description: 'Vocabulary for messages, letters, email, calls, and modern communication channels.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20016.%20%20%20Communications.mp4?alt=media&token=3e3104d5-565b-4142-af47-3638840ce66e',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20016.%20%20%20Communications.mp4?alt=media&token=3e3104d5-565b-4142-af47-3638840ce66e', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-17',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 17: Your Phones',
+            description: 'Everyday words and phrases for using mobile phones, calls, texting, and apps.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20017.%20%20%20%20Your%20phones.mp4?alt=media&token=cda078ec-d8b2-4e53-a930-d910e1391190',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20017.%20%20%20%20Your%20phones.mp4?alt=media&token=cda078ec-d8b2-4e53-a930-d910e1391190', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-18',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 18: Holidays',
+            description: 'Vocabulary for vacations, trips, sightseeing, and holiday activities.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20018.%20%20%20Holidays.mp4?alt=media&token=7b6b60e7-1447-460f-a4d1-96aabc0b6d5d',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20018.%20%20%20Holidays.mp4?alt=media&token=7b6b60e7-1447-460f-a4d1-96aabc0b6d5d', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-19',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 19: Shops and Shopping',
+            description: 'Learn vocabulary for stores, buying items, prices, receipts, and shopping.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20019.%20%20%20%20Shops%20and%20Shopping.mp4?alt=media&token=bd2b52b7-29f8-472e-bfba-a946d7b08bbf',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20019.%20%20%20%20Shops%20and%20Shopping.mp4?alt=media&token=bd2b52b7-29f8-472e-bfba-a946d7b08bbf', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-20',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 20: In a Hotel',
+            description: 'Practical English for checking in, booking rooms, and hotel hospitality requests.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20020.%20%20%20%20In%20a%20hotel.mp4?alt=media&token=ae6113b5-77f8-49e7-b460-7c802c0be86e',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20020.%20%20%20%20In%20a%20hotel.mp4?alt=media&token=ae6113b5-77f8-49e7-b460-7c802c0be86e', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-21',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 21: Eating Out',
+            description: 'Restaurant vocabulary for menus, ordering meals, paying the bill, and dining out.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20021.%20%20%20Eating%20out.mp4?alt=media&token=620493f6-8f5d-470f-9f79-df9e5339c807',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20021.%20%20%20Eating%20out.mp4?alt=media&token=620493f6-8f5d-470f-9f79-df9e5339c807', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-22',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 22: Sports',
+            description: 'Vocabulary for popular sports, games, equipment, and athletic activities.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20022.Sports.mp4?alt=media&token=22e9497c-8340-43e3-9f78-fe0978ad992e',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20022.Sports.mp4?alt=media&token=22e9497c-8340-43e3-9f78-fe0978ad992e', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-23',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 23: Free Time at Home',
+            description: 'Words and expressions for hobbies, reading, music, TV, and relaxing at home.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20023.%20Free%20time%20at%20Home.mp4?alt=media&token=fcf5f899-14fd-4b66-ace8-e70c73f1ab6d',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20023.%20Free%20time%20at%20Home.mp4?alt=media&token=fcf5f899-14fd-4b66-ace8-e70c73f1ab6d', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-24',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 24: Countries and Nationalities',
+            description: 'Learn country names, nationalities, and languages in English.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20024.%20Countries%20and%20Nationalities.mp4?alt=media&token=2a29491d-f5ac-4d7f-9ac6-f21142378950',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20024.%20Countries%20and%20Nationalities.mp4?alt=media&token=2a29491d-f5ac-4d7f-9ac6-f21142378950', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-25',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 25: Weather',
+            description: 'Essential weather words, temperatures, seasons, and forecasting phrases.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20025.%20Weather.mp4?alt=media&token=5afa20c1-e41d-4efe-8e33-e37d7690341e',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20025.%20Weather.mp4?alt=media&token=5afa20c1-e41d-4efe-8e33-e37d7690341e', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-26',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 26: In the Town',
+            description: 'Vocabulary for city streets, public buildings, landmarks, and getting around town.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20026.%20%20In%20the%20town.mp4?alt=media&token=6d463a4f-b3a6-47d4-8dff-8406b037c2ad',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20026.%20%20In%20the%20town.mp4?alt=media&token=6d463a4f-b3a6-47d4-8dff-8406b037c2ad', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-27',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 27: Animals',
+            description: 'Learn English names for pets, farm animals, wild animals, and habitats.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20027%20Animals.mp4?alt=media&token=5a2e521a-238a-44db-b4dd-4be10ff31f6e',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20027%20Animals.mp4?alt=media&token=5a2e521a-238a-44db-b4dd-4be10ff31f6e', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-28',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 28: Travelling',
+            description: 'Vocabulary for transport, tickets, airports, trains, and travel routines.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20028.%20Travelling.mp4?alt=media&token=0fcfa761-d3a9-4b1c-a220-08ec2f78ee13',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20028.%20Travelling.mp4?alt=media&token=0fcfa761-d3a9-4b1c-a220-08ec2f78ee13', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-29',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 29: Crime',
+            description: 'Understand intermediate English vocabulary for law, safety, and crime reporting.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20029.%20Crime.mp4?alt=media&token=b019e780-e867-4528-8328-20a221a5941f',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20029.%20Crime.mp4?alt=media&token=b019e780-e867-4528-8328-20a221a5941f', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-30',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 30: Problems at Home and Work',
+            description: 'Vocabulary for describing everyday household repairs and workplace issues.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20030.%20Problems%20at%20home%20and%20work.mp4?alt=media&token=9b7e9118-b143-45f1-81d1-2af0270092d6',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20030.%20Problems%20at%20home%20and%20work.mp4?alt=media&token=9b7e9118-b143-45f1-81d1-2af0270092d6', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-31',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 31: Have and Had',
+            description: 'Master common collocations and expressions using "have" and "had".',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20031.%20%20Have%20and%20Had.mp4?alt=media&token=6c73e1b1-10cf-427a-aee7-b0cb480713da',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20031.%20%20Have%20and%20Had.mp4?alt=media&token=6c73e1b1-10cf-427a-aee7-b0cb480713da', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-32',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 32: Go, Went, and Gone',
+            description: 'Learn everyday phrases and expressions with "go", "went", and "gone".',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20032.%20%20Go%20and%20Went%20and%20Gone.mp4?alt=media&token=89d25e18-dc1e-4da7-b2f6-d73747532fe6',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20032.%20%20Go%20and%20Went%20and%20Gone.mp4?alt=media&token=89d25e18-dc1e-4da7-b2f6-d73747532fe6', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-33',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 33: Do and Did',
+            description: 'Practical usage and natural collocations with "do" and "did".',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20033.%20Do%20and%20Did.mp4?alt=media&token=872cc327-3d2f-48d2-b6cd-83b294d5720a',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20033.%20Do%20and%20Did.mp4?alt=media&token=872cc327-3d2f-48d2-b6cd-83b294d5720a', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-34',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 34: Come and Came',
+            description: 'Common English phrases and spoken patterns using "come" and "came".',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20034.%20%20Come%20and%20Came.mp4?alt=media&token=90cf9401-cf0a-42b1-9a24-0cc3415d8c10',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20034.%20%20Come%20and%20Came.mp4?alt=media&token=90cf9401-cf0a-42b1-9a24-0cc3415d8c10', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-35',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 35: Take and Took',
+            description: 'High-frequency verb pairings and expressions using "take" and "took".',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20035.%20Take%20and%20Took.mp4?alt=media&token=84169718-8fc4-4c5d-9ed5-eaf3c718ec88',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20035.%20Take%20and%20Took.mp4?alt=media&token=84169718-8fc4-4c5d-9ed5-eaf3c718ec88', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-36',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 36: Bring and Brought',
+            description: 'Distinguish and use "bring" and "brought" naturally in daily speech.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20036.%20Bring%20and%20Brought.mp4?alt=media&token=fa1066ae-6261-4f1d-860d-1e7394bdc4f4',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20036.%20Bring%20and%20Brought.mp4?alt=media&token=fa1066ae-6261-4f1d-860d-1e7394bdc4f4', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-37',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 37: Phrasal Verbs',
+            description: 'Essential everyday phrasal verbs explained clearly with spoken examples.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20037.%20%20Phrasal%20verbs.mp4?alt=media&token=2d9b7650-2dcc-4a19-9c81-63f10a6ca977',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20037.%20%20Phrasal%20verbs.mp4?alt=media&token=2d9b7650-2dcc-4a19-9c81-63f10a6ca977', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-38',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 38: Everyday Things',
+            description: 'Vocabulary for common objects, tools, and items used every day.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20038.%20Everday%20things.mp4?alt=media&token=524a563a-a4a4-47ce-a3c3-4a6211ce9cfb',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20038.%20Everday%20things.mp4?alt=media&token=524a563a-a4a4-47ce-a3c3-4a6211ce9cfb', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-39',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 39: Moving',
+            description: 'Action verbs and vocabulary describing physical movement and motion.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20039.%20%20Moving.mp4?alt=media&token=c3d63e25-9b64-44c6-9238-1c7993d0173f',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20039.%20%20Moving.mp4?alt=media&token=c3d63e25-9b64-44c6-9238-1c7993d0173f', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-40',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 40: Conjunctions and Connecting Words',
+            description: 'Link ideas smoothly using essential conjunctions and connecting words.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20040.%20Conjucntions%20and%20connecting%20words.mp4?alt=media&token=08bafc2c-c312-493d-8f3a-5e8a3eb36d4f',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20040.%20Conjucntions%20and%20connecting%20words.mp4?alt=media&token=08bafc2c-c312-493d-8f3a-5e8a3eb36d4f', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-41',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 41: Days, Months, Seasons',
+            description: 'Calendar vocabulary covering days of the week, months, and seasons.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20041.%20Days%2C%20Months%2C%20Seasons.mp4?alt=media&token=97cede23-229f-4021-a249-650507e6ff04',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20041.%20Days%2C%20Months%2C%20Seasons.mp4?alt=media&token=97cede23-229f-4021-a249-650507e6ff04', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-42',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 42: Time Words',
+            description: 'Vocabulary for expressing duration, frequency, past, present, and future time.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20042.%20Time%20Words.mp4?alt=media&token=d9d83748-f003-481c-ba1d-deb97d820ac5',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20042.%20Time%20Words.mp4?alt=media&token=d9d83748-f003-481c-ba1d-deb97d820ac5', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-43',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 43: Places',
+            description: 'Words and prepositions for talking about locations, positions, and places.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20043.%20%20Places.mp4?alt=media&token=30a78545-ee95-4228-bd4d-518642bf40e3',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20043.%20%20Places.mp4?alt=media&token=30a78545-ee95-4228-bd4d-518642bf40e3', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-44',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 44: Manner',
+            description: 'Adverbs of manner and vocabulary describing how actions are performed.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20044.%20%20Manner.mp4?alt=media&token=437e28a7-c6ed-402a-ba71-a8fb1b06081e',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20044.%20%20Manner.mp4?alt=media&token=437e28a7-c6ed-402a-ba71-a8fb1b06081e', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-45',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 45: Common Uncountable Nouns',
+            description: 'Understand and accurately use common uncountable nouns in English.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20045.%20%20Common%20uncountable%20Nouns.mp4?alt=media&token=18926454-6619-4892-9865-ec1b77619e09',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20045.%20%20Common%20uncountable%20Nouns.mp4?alt=media&token=18926454-6619-4892-9865-ec1b77619e09', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-46',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 46: Words and Prepositions',
+            description: 'Common adjective, verb, and noun combinations with the right prepositions.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20046.%20%20Words%20and%20Prepositions.mp4?alt=media&token=22714102-4fee-44fe-a2b6-76e2e74e7d3b',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20046.%20%20Words%20and%20Prepositions.mp4?alt=media&token=22714102-4fee-44fe-a2b6-76e2e74e7d3b', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-47',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 47: Prefixes',
+            description: 'Expand your vocabulary by mastering common English prefixes and word roots.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20047.%20Prefixes.mp4?alt=media&token=ac1a31ad-38e8-4845-b849-49df15f8a04f',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20047.%20Prefixes.mp4?alt=media&token=ac1a31ad-38e8-4845-b849-49df15f8a04f', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-48',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 48: Normal Words (Part 1)',
+            description: 'Everyday essential English words and natural usage examples (Part 1).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20048%20-%20Normal%20Words.mp4?alt=media&token=cded77b6-dfc8-4845-8643-a3cb4be2b0ee',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20048%20-%20Normal%20Words.mp4?alt=media&token=cded77b6-dfc8-4845-8643-a3cb4be2b0ee', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-49',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 49: Normal Words (Part 2)',
+            description: 'Everyday essential English words and natural usage examples (Part 2).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20049%20-%20Normal%20Words.mp4?alt=media&token=7d46376d-054b-472e-9b1c-c070b2de10f6',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20049%20-%20Normal%20Words.mp4?alt=media&token=7d46376d-054b-472e-9b1c-c070b2de10f6', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-50',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 50: Normal Words (Part 3)',
+            description: 'Everyday essential English words and natural usage examples (Part 3).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20050%20-%20Normal%20Words.mp4?alt=media&token=ea8ad488-439c-4b52-90bf-006ed92bd6f5',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20050%20-%20Normal%20Words.mp4?alt=media&token=ea8ad488-439c-4b52-90bf-006ed92bd6f5', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-51',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 51: Normal Words (Part 4)',
+            description: 'Everyday essential English words and natural usage examples (Part 4).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20051%20-%20Normal%20Words.mp4?alt=media&token=4c64af92-69f4-4e7f-9e3e-d5f23e9686c4',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20051%20-%20Normal%20Words.mp4?alt=media&token=4c64af92-69f4-4e7f-9e3e-d5f23e9686c4', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-52',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 52: Normal Words (Part 5)',
+            description: 'Everyday essential English words and natural usage examples (Part 5).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20052%20-%20Normal%20Words.mp4?alt=media&token=500c87a2-a5e3-4f34-96a1-ebb5ab0ce7de',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20052%20-%20Normal%20Words.mp4?alt=media&token=500c87a2-a5e3-4f34-96a1-ebb5ab0ce7de', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-53',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 53: Normal Words (Part 6)',
+            description: 'Everyday essential English words and natural usage examples (Part 6).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20053%20-%20Normal%20Words.mp4?alt=media&token=3ec67924-c0c1-419a-b3f6-09bfb9c0bf8a',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20053%20-%20Normal%20Words.mp4?alt=media&token=3ec67924-c0c1-419a-b3f6-09bfb9c0bf8a', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-54',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 54: Normal Words (Part 7)',
+            description: 'Everyday essential English words and natural usage examples (Part 7).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20054%20-%20Normal%20Words.mp4?alt=media&token=ab7a5211-e063-4808-85fb-2bb6e12c85bd',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20054%20-%20Normal%20Words.mp4?alt=media&token=ab7a5211-e063-4808-85fb-2bb6e12c85bd', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-55',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 55: Normal Words (Part 8)',
+            description: 'Everyday essential English words and natural usage examples (Part 8).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20055%20-%20Normal%20Words.mp4?alt=media&token=adf1065e-e464-49fd-98c6-dc0cecfafd65',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20055%20-%20Normal%20Words.mp4?alt=media&token=adf1065e-e464-49fd-98c6-dc0cecfafd65', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-56',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 56: Normal Words (Part 9)',
+            description: 'Everyday essential English words and natural usage examples (Part 9).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20056%20-%20Normal%20Words.mp4?alt=media&token=eb7ac45f-2433-4ca6-8a87-90ed5ae55771',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20056%20-%20Normal%20Words.mp4?alt=media&token=eb7ac45f-2433-4ca6-8a87-90ed5ae55771', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-57',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 57: Normal Words (Part 10)',
+            description: 'Everyday essential English words and natural usage examples (Part 10).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20057%20-%20Normal%20Words.mp4?alt=media&token=754b97a0-6423-4269-8b2d-796497942025',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20057%20-%20Normal%20Words.mp4?alt=media&token=754b97a0-6423-4269-8b2d-796497942025', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-58',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 58: Normal Words (Part 11)',
+            description: 'Everyday essential English words and natural usage examples (Part 11).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20058%20-%20Normal%20Words.mp4?alt=media&token=528953b8-06c9-49ea-bf6d-b827a4197e6b',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20058%20-%20Normal%20Words.mp4?alt=media&token=528953b8-06c9-49ea-bf6d-b827a4197e6b', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-59',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 59: Normal Words (Part 12)',
+            description: 'Everyday essential English words and natural usage examples (Part 12).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20059%20-%20Normal%20Words.mp4?alt=media&token=e438c066-a1a3-42a9-8cee-46885bcd0e13',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20059%20-%20Normal%20Words.mp4?alt=media&token=e438c066-a1a3-42a9-8cee-46885bcd0e13', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-60',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 60: Normal Words (Part 13)',
+            description: 'Everyday essential English words and natural usage examples (Part 13).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20060%20-%20Normal%20Words.mp4?alt=media&token=94f57eab-932b-455e-a00b-4d2db48781c5',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20060%20-%20Normal%20Words.mp4?alt=media&token=94f57eab-932b-455e-a00b-4d2db48781c5', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-61',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 61: Normal Words (Part 14)',
+            description: 'Everyday essential English words and natural usage examples (Part 14).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20061%20-%20Normal%20Words.mp4?alt=media&token=c077bea0-a793-48bd-b683-86f73f159df1',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20061%20-%20Normal%20Words.mp4?alt=media&token=c077bea0-a793-48bd-b683-86f73f159df1', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-62',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 62: Normal Words (Part 15)',
+            description: 'Everyday essential English words and natural usage examples (Part 15).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20062%20-%20Normal%20Words.mp4?alt=media&token=a9101264-20ff-420b-9a45-41112d707463',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20062%20-%20Normal%20Words.mp4?alt=media&token=a9101264-20ff-420b-9a45-41112d707463', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-63',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 63: Normal Words (Part 16)',
+            description: 'Everyday essential English words and natural usage examples (Part 16).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20063%20-%20Normal%20Words.mp4?alt=media&token=1bb6b379-69e5-404e-a470-efb403681062',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20063%20-%20Normal%20Words.mp4?alt=media&token=1bb6b379-69e5-404e-a470-efb403681062', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-64',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 64: Normal Words (Part 17)',
+            description: 'Everyday essential English words and natural usage examples (Part 17).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20064%20-%20Normal%20Words.mp4?alt=media&token=8ff7f875-89d5-421d-8910-239cf6ed0ec9',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20064%20-%20Normal%20Words.mp4?alt=media&token=8ff7f875-89d5-421d-8910-239cf6ed0ec9', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-65',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 65: Normal Words (Part 18)',
+            description: 'Everyday essential English words and natural usage examples (Part 18).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20065%20-%20Normal%20Words.mp4?alt=media&token=ed75e9c0-a498-4f7b-8767-8cb3c3d1ba06',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20065%20-%20Normal%20Words.mp4?alt=media&token=ed75e9c0-a498-4f7b-8767-8cb3c3d1ba06', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-66',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 66: Normal Words (Part 19)',
+            description: 'Everyday essential English words and natural usage examples (Part 19).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20066%20-%20Normal%20Words.mp4?alt=media&token=f36bf6fa-0864-411d-8bd3-3fdfc52c5963',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20066%20-%20Normal%20Words.mp4?alt=media&token=f36bf6fa-0864-411d-8bd3-3fdfc52c5963', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-67',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 67: Normal Words (Part 20)',
+            description: 'Everyday essential English words and natural usage examples (Part 20).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20067%20-%20Normal%20Words.mp4?alt=media&token=9696949c-9063-4ee5-bd03-88025256ef67',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20067%20-%20Normal%20Words.mp4?alt=media&token=9696949c-9063-4ee5-bd03-88025256ef67', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-68',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 68: Normal Words (Part 21)',
+            description: 'Everyday essential English words and natural usage examples (Part 21).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20068%20-%20Normal%20Words.mp4?alt=media&token=30d691e0-b58c-4c50-9029-40022e90a63b',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20068%20-%20Normal%20Words.mp4?alt=media&token=30d691e0-b58c-4c50-9029-40022e90a63b', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-69',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 69: Normal Words (Part 22)',
+            description: 'Everyday essential English words and natural usage examples (Part 22).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20069%20-%20Normal%20Words.mp4?alt=media&token=668ed6ed-cc43-4003-b487-bb7a2c8e70e1',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20069%20-%20Normal%20Words.mp4?alt=media&token=668ed6ed-cc43-4003-b487-bb7a2c8e70e1', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          },
+          {
+            id: 'evs-lesson-70',
+            moduleId: 'mod-english-vocabulary-series',
+            title: 'Lesson 70: Normal Words (Part 23)',
+            description: 'Everyday essential English words and natural usage examples (Part 23).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20070%20-%20Normal%20Words.mp4?alt=media&token=32109707-1f68-43b7-b274-1c0136e5fdb4',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%2FEnglish%20Vocabulary%20Series%20%20070%20-%20Normal%20Words.mp4?alt=media&token=32109707-1f68-43b7-b274-1c0136e5fdb4', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'
+          }
+        ]
       }
     ]
   },
@@ -1069,7 +2056,7 @@ export const INITIAL_COURSES: Course[] = [
     },
     thumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F2.png?alt=media&token=71e51679-92f7-4bed-beb3-5fe7f6daa51c',
     estimatedHours: 14,
-    updatedAt: '2026-09-25',
+    updatedAt: '2026-12-02',
     tags: ['English Intermediate Level (B1 - B2)', 'Intermediate English', 'B1-B2', 'Vocabularies', 'Sentence Daily Use', 'Vocabulary', 'Pronunciation', 'Speaking', 'ESL', 'Conversation'],
     price: 25,
     originalPrice: 50,
@@ -1932,6 +2919,1374 @@ export const INITIAL_COURSES: Course[] = [
               { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FBeginner%2FSentence%20Daily%20Use%2FSENTENCE%20DAILY%20USE%20-%2023.mp4?alt=media&token=6b445c4f-ba52-4a34-a022-99f142a2e32d', resolution: '1080p' }
             ],
             videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F2.png?alt=media&token=71e51679-92f7-4bed-beb3-5fe7f6daa51c'
+          }
+        ]
+      }
+    ]
+  },
+  {
+    id: 'course-english-advanced-c1-c2',
+    title: 'English Advanced Level (C1 - C2)',
+    subtitle: 'Master Advanced English Vocabulary, Nuanced Expression & Native-Level Fluency (C1 - C2)',
+    description: 'A comprehensive C1–C2 advanced English course designed to elevate your vocabulary, academic discourse, and professional fluency to mastery level. Features 2 complete modules: "English Vocabularies in Use" (50 topic-based video lessons) and "Essential English Vocabularies" (27 video lessons), accompanied by official downloadable Learning Notes.',
+    category: 'Advanced English',
+    level: 'Advanced',
+    instructor: {
+      name: 'Abdifatah Jama',
+      role: 'Lead English Language Educator',
+      avatar: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2FYellow%20Black%20Modern%20Course%20YouTube%20Thumbnail.png?alt=media&token=58075f8e-7a43-420b-8ceb-62aaed33c422',
+      bio: 'Experienced English language educator specializing in practical vocabulary, pronunciation, conversational fluency, and ESL instruction.'
+    },
+    thumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+    estimatedHours: 16,
+    updatedAt: '2026-12-03',
+    tags: ['English Advanced Level (C1 - C2)', 'Advanced English', 'C1-C2', 'English Vocabularies in Use', 'Essential English Vocabularies', 'Vocabulary', 'Speaking & Pronunciation', 'Conversational English', 'Business English', 'ESL'],
+    price: 25,
+    originalPrice: 50,
+    discountPercent: 50,
+    totalLessonsCount: 77,
+    resources: [
+      {
+        id: 'res-adv-learning-notes',
+        title: 'Essential English Vocabularies Learning Notes (DOCX)',
+        url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+        type: 'link',
+        size: 'DOCX'
+      }
+    ],
+    modules: [
+      {
+        id: 'mod-english-vocab-in-use',
+        title: 'English Vocabularies in Use',
+        description: 'Comprehensive 50-lesson series mastering nuanced vocabulary across global affairs, society, appearance, character, work, business, travel, technology, media, and everyday life.',
+        lessons: [
+          {
+            id: 'adv-viu-1',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 1: Country, Nationality and Language',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Country, Nationality and Language.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%201%20-%20Country%2C%20Nationality%20and%20Language.mp4?alt=media&token=32807f02-2bbe-4d1b-88fe-7612c24bf14a',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%201%20-%20Country%2C%20Nationality%20and%20Language.mp4?alt=media&token=32807f02-2bbe-4d1b-88fe-7612c24bf14a', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-2',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 2: The Physical World',
+            description: 'Advanced English vocabulary and nuanced contextual usage on The Physical World.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%202%20-%20The%20physical%20World.mp4?alt=media&token=d1c3532b-0a3d-4eb7-970a-4c71a4ca08ee',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%202%20-%20The%20physical%20World.mp4?alt=media&token=d1c3532b-0a3d-4eb7-970a-4c71a4ca08ee', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-3',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 3: Animals and Insects',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Animals and Insects.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%203%20-%20Animals%20and%20Insects.mp4?alt=media&token=5cb856f5-6c47-4c37-9019-ab09cbaf380c',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%203%20-%20Animals%20and%20Insects.mp4?alt=media&token=5cb856f5-6c47-4c37-9019-ab09cbaf380c', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-4',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 4: The Body and Movement',
+            description: 'Advanced English vocabulary and nuanced contextual usage on The Body and Movement.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%204%20-The%20Body%20and%20Movement.mp4?alt=media&token=feb015bb-1bb9-4fbb-8c40-604a6d818812',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%204%20-The%20Body%20and%20Movement.mp4?alt=media&token=feb015bb-1bb9-4fbb-8c40-604a6d818812', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-5',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 5: Describing Appearance',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Describing Appearance.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%205%20-Describing%20appearance.mp4?alt=media&token=b31ba4ad-7520-456a-a0db-1192fd1c4649',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%205%20-Describing%20appearance.mp4?alt=media&token=b31ba4ad-7520-456a-a0db-1192fd1c4649', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-6',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 6: Describing Character',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Describing Character.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%206%20-Describing%20Character.mp4?alt=media&token=570aed4d-6572-4cc5-920a-6c637a127630',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%206%20-Describing%20Character.mp4?alt=media&token=570aed4d-6572-4cc5-920a-6c637a127630', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-7',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 7: Feelings',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Feelings.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%207%20-%20Feelings.mp4?alt=media&token=84598c5e-a63c-4f60-92fe-50cef58961e7',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%207%20-%20Feelings.mp4?alt=media&token=84598c5e-a63c-4f60-92fe-50cef58961e7', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-8',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 8: Family and Friends',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Family and Friends.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%208%20-.%20Family%20and%20Friends.mp4?alt=media&token=c4b2f862-cda7-4fcb-8c18-61f393fc8445',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%208%20-.%20Family%20and%20Friends.mp4?alt=media&token=c4b2f862-cda7-4fcb-8c18-61f393fc8445', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-9',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 9: Growing Up',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Growing Up.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%209%20-%20Growing%20up.mp4?alt=media&token=b7af22e0-15fa-471b-9648-ca5d3d4c1d60',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%209%20-%20Growing%20up.mp4?alt=media&token=b7af22e0-15fa-471b-9648-ca5d3d4c1d60', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-10',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 10: Romance, Marriage and Divorce',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Romance, Marriage and Divorce.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2010%20-Roman%2C%20Marriage%20and%20Divorce.mp4?alt=media&token=8f0888c6-bc60-416d-a89b-a28def474945',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2010%20-Roman%2C%20Marriage%20and%20Divorce.mp4?alt=media&token=8f0888c6-bc60-416d-a89b-a28def474945', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-11',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 11: Daily Routine',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Daily Routine.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2011%20-Daily%20routine.mp4?alt=media&token=5bdcd286-157c-43d4-9331-a86a855bb89e',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2011%20-Daily%20routine.mp4?alt=media&token=5bdcd286-157c-43d4-9331-a86a855bb89e', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-12',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 12: The Place Where You Live',
+            description: 'Advanced English vocabulary and nuanced contextual usage on The Place Where You Live.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2012%20-The%20place%20where%20you%20live.mp4?alt=media&token=3fb5c454-dc0a-45c2-85ce-c09a0fa8f65c',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2012%20-The%20place%20where%20you%20live.mp4?alt=media&token=3fb5c454-dc0a-45c2-85ce-c09a0fa8f65c', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-13',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 13: Around the Home',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Around the Home.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2013%20-%20Around%20the%20home.mp4?alt=media&token=3faf7bef-76f4-4ae8-8af3-223697183323',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2013%20-%20Around%20the%20home.mp4?alt=media&token=3faf7bef-76f4-4ae8-8af3-223697183323', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-14',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 14: Money',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Money.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2014%20-%20Money.mp4?alt=media&token=7c585e9e-54a7-473a-bb27-cec5753c78f8',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2014%20-%20Money.mp4?alt=media&token=7c585e9e-54a7-473a-bb27-cec5753c78f8', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-15',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 15: Health',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Health.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2015%20-Health.mp4?alt=media&token=14d5bf58-3374-4a3f-b735-c4942d97a217',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2015%20-Health.mp4?alt=media&token=14d5bf58-3374-4a3f-b735-c4942d97a217', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-16',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 16: Clothes',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Clothes.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2016%20-%20Clothes.mp4?alt=media&token=d6fed44d-b945-4342-9d61-551ad51e416e',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2016%20-%20Clothes.mp4?alt=media&token=d6fed44d-b945-4342-9d61-551ad51e416e', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-17',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 17: Fashion and Buying Clothes',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Fashion and Buying Clothes.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2017%20-Fashion%20and%20buying%20clothes.mp4?alt=media&token=9ae076aa-db7e-41ac-8eaf-1572115fe9c7',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2017%20-Fashion%20and%20buying%20clothes.mp4?alt=media&token=9ae076aa-db7e-41ac-8eaf-1572115fe9c7', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-18',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 18: Cooking (Part 1)',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Cooking (Part 1).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2019%20-Cooking.mp4?alt=media&token=285822b7-4ad7-41a9-a82b-1e5d510c955e',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2019%20-Cooking.mp4?alt=media&token=285822b7-4ad7-41a9-a82b-1e5d510c955e', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-19',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 19: Cooking (Part 2)',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Cooking (Part 2).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2019%20-Cooking.mp4?alt=media&token=285822b7-4ad7-41a9-a82b-1e5d510c955e',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2019%20-Cooking.mp4?alt=media&token=285822b7-4ad7-41a9-a82b-1e5d510c955e', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-20',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 20: City Life',
+            description: 'Advanced English vocabulary and nuanced contextual usage on City Life.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2020%20-City%20Life.mp4?alt=media&token=659992bd-5717-46b4-b374-3a04048fe9ac',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2020%20-City%20Life.mp4?alt=media&token=659992bd-5717-46b4-b374-3a04048fe9ac', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-21',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 21: Life in the Country',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Life in the Country.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2021%20-Life%20in%20the%20Country.mp4?alt=media&token=03fd7919-5113-4fee-91b7-47de4c967e2e',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2021%20-Life%20in%20the%20Country.mp4?alt=media&token=03fd7919-5113-4fee-91b7-47de4c967e2e', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-22',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 22: Transport',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Transport.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2022%20-Transport.mp4?alt=media&token=e6f8eb05-87c1-4283-9a15-ccbe1d32cb40',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2022%20-Transport.mp4?alt=media&token=e6f8eb05-87c1-4283-9a15-ccbe1d32cb40', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-23',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 23: On the Road',
+            description: 'Advanced English vocabulary and nuanced contextual usage on On the Road.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2023%20-%20On%20the%20road.mp4?alt=media&token=6a5ce3b1-f80a-4b06-9300-4b1c0477639e',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2023%20-%20On%20the%20road.mp4?alt=media&token=6a5ce3b1-f80a-4b06-9300-4b1c0477639e', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-24',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 24: Notices and Warnings',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Notices and Warnings.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2024%20-Notices%20and%20Warnings.mp4?alt=media&token=ccafe3a9-b4d5-43de-b17f-89563815e900',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2024%20-Notices%20and%20Warnings.mp4?alt=media&token=ccafe3a9-b4d5-43de-b17f-89563815e900', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-25',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 25: Classroom Language',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Classroom Language.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2025%20-Classroom%20Language.mp4?alt=media&token=9e678e09-9ed6-41df-8059-f31ddf80a39a',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2025%20-Classroom%20Language.mp4?alt=media&token=9e678e09-9ed6-41df-8059-f31ddf80a39a', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-26',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 26: School Education',
+            description: 'Advanced English vocabulary and nuanced contextual usage on School Education.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2026%20-School%20education.mp4?alt=media&token=b07ec65e-8ec1-4ee0-9efa-9862f44e5669',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2026%20-School%20education.mp4?alt=media&token=b07ec65e-8ec1-4ee0-9efa-9862f44e5669', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-27',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 27: Studying English and Taking Exams',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Studying English and Taking Exams.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2027%20-%20Studying%20English%20and%20taking%20exams.mp4?alt=media&token=2c4f1b3c-b2fe-48c3-a9d9-9229b3655bc4',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2027%20-%20Studying%20English%20and%20taking%20exams.mp4?alt=media&token=2c4f1b3c-b2fe-48c3-a9d9-9229b3655bc4', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-28',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 28: University Education',
+            description: 'Advanced English vocabulary and nuanced contextual usage on University Education.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2028%20-University%20Education.mp4?alt=media&token=9bbd6eff-ed49-4bf0-a707-95c09a231ea0',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2028%20-University%20Education.mp4?alt=media&token=9bbd6eff-ed49-4bf0-a707-95c09a231ea0', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-29',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 29: Jobs',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Jobs.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2029%20-Jobs.mp4?alt=media&token=4bb3aa97-8b23-4d1d-96e2-bd630a79b482',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2029%20-Jobs.mp4?alt=media&token=4bb3aa97-8b23-4d1d-96e2-bd630a79b482', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-30',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 30: Talking About Your Work',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Talking About Your Work.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2030%20-.%20Talking%20about%20your%20Work.mp4?alt=media&token=f4526da7-f050-4eed-9bec-f3a83ac79cab',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2030%20-.%20Talking%20about%20your%20Work.mp4?alt=media&token=f4526da7-f050-4eed-9bec-f3a83ac79cab', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-31',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 31: Making a Career',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Making a Career.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2031%20-Making%20a%20career.mp4?alt=media&token=17cca107-a1a8-408c-8bcf-4adbb4f3b2aa',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2031%20-Making%20a%20career.mp4?alt=media&token=17cca107-a1a8-408c-8bcf-4adbb4f3b2aa', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-32',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 32: Working in an Office',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Working in an Office.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2032%20-Working%20in%20an%20office.mp4?alt=media&token=9cd26bb0-a64c-44e8-a13a-e36e64945b22',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2032%20-Working%20in%20an%20office.mp4?alt=media&token=9cd26bb0-a64c-44e8-a13a-e36e64945b22', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-33',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 33: Running a Company',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Running a Company.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2033%20-Running%20a%20company.mp4?alt=media&token=355432d9-88e7-4fbc-a594-663cbc1ab0bb',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2033%20-Running%20a%20company.mp4?alt=media&token=355432d9-88e7-4fbc-a594-663cbc1ab0bb', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-34',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 34: Business and Finance',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Business and Finance.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2034%20-Business%20and%20finance.mp4?alt=media&token=37be9513-37b4-46e2-97fd-2a859c339c55',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2034%20-Business%20and%20finance.mp4?alt=media&token=37be9513-37b4-46e2-97fd-2a859c339c55', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-35',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 35: Competitive Sport',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Competitive Sport.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2035%20-Competitive%20Sport.mp4?alt=media&token=6f5d5c48-9836-42f1-ab38-17dd09200cf9',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2035%20-Competitive%20Sport.mp4?alt=media&token=6f5d5c48-9836-42f1-ab38-17dd09200cf9', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-36',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 36: Books and Films',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Books and Films.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2036%20-Books%20and%20Films.mp4?alt=media&token=729f18fa-5a9d-4f90-90ba-fea2082f18ef',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2036%20-Books%20and%20Films.mp4?alt=media&token=729f18fa-5a9d-4f90-90ba-fea2082f18ef', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-37',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 37: Special Events',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Special Events.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2037%20-Special%20events.mp4?alt=media&token=236589f6-effa-417e-afff-f3eedff55d0a',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2037%20-Special%20events.mp4?alt=media&token=236589f6-effa-417e-afff-f3eedff55d0a', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-38',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 38: Travel Bookings',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Travel Bookings.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2038%20-Travel%20bookings.mp4?alt=media&token=4fc794f5-e32b-47e6-8c20-38192ed1a60c',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2038%20-Travel%20bookings.mp4?alt=media&token=4fc794f5-e32b-47e6-8c20-38192ed1a60c', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-39',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 39: Air Travel',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Air Travel.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2039%20-Air%20travel.mp4?alt=media&token=6476e551-51b8-45e5-adbc-ee868011d6ae',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2039%20-Air%20travel.mp4?alt=media&token=6476e551-51b8-45e5-adbc-ee868011d6ae', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-40',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 40: Hotels and Restaurants',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Hotels and Restaurants.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2040%20-%20Hotels%20and%20restaurants.mp4?alt=media&token=58942318-ed47-4bbe-bddb-bb302616b762',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2040%20-%20Hotels%20and%20restaurants.mp4?alt=media&token=58942318-ed47-4bbe-bddb-bb302616b762', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-41',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 41: Sightseeing Holidays',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Sightseeing Holidays.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2041%20-%20Sightseeing%20Holidays.mp4?alt=media&token=968c89a9-ba91-4b44-9bab-e039795bd6c8',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2041%20-%20Sightseeing%20Holidays.mp4?alt=media&token=968c89a9-ba91-4b44-9bab-e039795bd6c8', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-42',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 42: Holidays by the Sea',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Holidays by the Sea.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2042%20-%20Holidays%20by%20the%20sea.mp4?alt=media&token=a6f65270-7072-46d8-961f-80b233de2b54',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2042%20-%20Holidays%20by%20the%20sea.mp4?alt=media&token=a6f65270-7072-46d8-961f-80b233de2b54', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-43',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 43: Newspapers and Television',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Newspapers and Television.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2043%20-Newspapers%20and%20Television.mp4?alt=media&token=59d3d545-27b5-4337-8b8e-50cdcaf478a5',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2043%20-Newspapers%20and%20Television.mp4?alt=media&token=59d3d545-27b5-4337-8b8e-50cdcaf478a5', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-44',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 44: Phoning and Texting',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Phoning and Texting.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2044%20-Phoning%20and%20texting.mp4?alt=media&token=beb8cc15-d9e0-4bca-aa04-66b4e3a9353a',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2044%20-Phoning%20and%20texting.mp4?alt=media&token=beb8cc15-d9e0-4bca-aa04-66b4e3a9353a', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-45',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 45: Computers',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Computers.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2045%20-Computers.mp4?alt=media&token=da42190b-c588-4abe-95dd-ede029ae8d25',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2045%20-Computers.mp4?alt=media&token=da42190b-c588-4abe-95dd-ede029ae8d25', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-46',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 46: Email and Internet',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Email and Internet.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2046%20-Email%20and%20Internet.mp4?alt=media&token=f1254e56-b043-4198-9460-07961262d7ab',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2046%20-Email%20and%20Internet.mp4?alt=media&token=f1254e56-b043-4198-9460-07961262d7ab', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-47',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 47: Crime',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Crime.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2047%20-%20Crime.mp4?alt=media&token=169f3509-71d9-4a70-ba5c-90d91d179341',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2047%20-%20Crime.mp4?alt=media&token=169f3509-71d9-4a70-ba5c-90d91d179341', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-48',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 48: Politics',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Politics.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2048%20-Politics.mp4?alt=media&token=ab280623-8ce2-421e-80bc-3057a80aec37',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2048%20-Politics.mp4?alt=media&token=ab280623-8ce2-421e-80bc-3057a80aec37', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-49',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 49: War and Violence',
+            description: 'Advanced English vocabulary and nuanced contextual usage on War and Violence.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2049%20-%20War%20and%20Violence.mp4?alt=media&token=1902fc88-56ef-4720-9b46-a39587dff4fc',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2049%20-%20War%20and%20Violence.mp4?alt=media&token=1902fc88-56ef-4720-9b46-a39587dff4fc', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-viu-50',
+            moduleId: 'mod-english-vocab-in-use',
+            title: 'Lesson 50: Time',
+            description: 'Advanced English vocabulary and nuanced contextual usage on Time.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2050%20-Time.mp4?alt=media&token=2a9ef0b4-e90b-427a-bc9f-3e3b22977eb4',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEnglish%20Vocabulary%20in%20Use%2FEnglish%20Vocabulary%20in%20use%2050%20-Time.mp4?alt=media&token=2a9ef0b4-e90b-427a-bc9f-3e3b22977eb4', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          }
+        ]
+      },
+      {
+        id: 'mod-essential-english-vocabularies',
+        title: 'Essential English Vocabularies',
+        description: '27-part Essential English Vocabularies video series accompanied by official downloadable Learning Notes for C1–C2 fluency and mastery.',
+        lessons: [
+          {
+            id: 'adv-eev-1',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 1: Essential English Vocabulary - Part 1',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 1).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2001.mp4?alt=media&token=9bf3a825-3cc2-480c-b699-127321de88c5',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2001.mp4?alt=media&token=9bf3a825-3cc2-480c-b699-127321de88c5', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-2',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 2: Essential English Vocabulary - Part 2',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 2).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2002.mp4?alt=media&token=1fb0fd4e-64a2-4b65-a65b-66b41ec9049d',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2002.mp4?alt=media&token=1fb0fd4e-64a2-4b65-a65b-66b41ec9049d', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-3',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 3: Essential English Vocabulary - Part 3',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 3).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2003.mp4?alt=media&token=930eeab1-4e61-474b-a5be-03c7bd1c3f18',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2003.mp4?alt=media&token=930eeab1-4e61-474b-a5be-03c7bd1c3f18', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-4',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 4: Essential English Vocabulary - Part 4',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 4).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2004.mp4?alt=media&token=06c306b5-68b4-4c96-a70d-40ed30a9308a',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2004.mp4?alt=media&token=06c306b5-68b4-4c96-a70d-40ed30a9308a', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-5',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 5: Essential English Vocabulary - Part 5',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 5).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2005.mp4?alt=media&token=de042a5c-076f-4d0d-bb41-938e30a848e2',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2005.mp4?alt=media&token=de042a5c-076f-4d0d-bb41-938e30a848e2', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-6',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 6: Essential English Vocabulary - Part 6',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 6).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2006.mp4?alt=media&token=a820b2da-02e8-496c-a271-35fe655371f4',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2006.mp4?alt=media&token=a820b2da-02e8-496c-a271-35fe655371f4', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-7',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 7: Essential English Vocabulary - Part 7',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 7).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2007.mp4?alt=media&token=8d234c61-1aa6-46a1-af72-c9f99224d70c',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2007.mp4?alt=media&token=8d234c61-1aa6-46a1-af72-c9f99224d70c', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-8',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 8: Essential English Vocabulary - Part 8',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 8).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2008.mp4?alt=media&token=420fd350-8e2d-4f69-9a54-79f72052e31f',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2008.mp4?alt=media&token=420fd350-8e2d-4f69-9a54-79f72052e31f', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-9',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 9: Essential English Vocabulary - Part 9',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 9).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2009.mp4?alt=media&token=ead3c023-d0df-4cfd-8411-b4113431fb6c',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2009.mp4?alt=media&token=ead3c023-d0df-4cfd-8411-b4113431fb6c', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-10',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 10: Essential English Vocabulary - Part 10',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 10).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2010.mp4?alt=media&token=74de6bd4-d062-4c4f-b79f-67f46cbbcaba',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2010.mp4?alt=media&token=74de6bd4-d062-4c4f-b79f-67f46cbbcaba', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-11',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 11: Essential English Vocabulary - Part 11',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 11).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2011.mp4?alt=media&token=a8bdbcd8-a068-48de-8a53-7dbf2507b68c',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2011.mp4?alt=media&token=a8bdbcd8-a068-48de-8a53-7dbf2507b68c', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-12',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 12: Essential English Vocabulary - Part 12',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 12).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2012.mp4?alt=media&token=cd7cd66b-39e6-4a5a-afec-9f9a9ed320d9',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2012.mp4?alt=media&token=cd7cd66b-39e6-4a5a-afec-9f9a9ed320d9', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-13',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 13: Essential English Vocabulary - Part 13',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 13).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2013.mp4?alt=media&token=73cf968c-8d32-498c-b0d5-7a8c06decdb4',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2013.mp4?alt=media&token=73cf968c-8d32-498c-b0d5-7a8c06decdb4', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-14',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 14: Essential English Vocabulary - Part 14',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 14).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2014.mp4?alt=media&token=3604f9f7-4145-43c7-b432-443815f59f35',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2014.mp4?alt=media&token=3604f9f7-4145-43c7-b432-443815f59f35', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-15',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 15: Essential English Vocabulary - Part 15',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 15).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2015.mp4?alt=media&token=2c4b6168-7fe0-4a54-af42-f12823122bf9',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2015.mp4?alt=media&token=2c4b6168-7fe0-4a54-af42-f12823122bf9', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-16',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 16: Essential English Vocabulary - Part 16',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 16).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2016.mp4?alt=media&token=80e209e4-275f-4679-a438-3c782a5f9137',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2016.mp4?alt=media&token=80e209e4-275f-4679-a438-3c782a5f9137', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-17',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 17: Essential English Vocabulary - Part 17',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 17).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2017.mp4?alt=media&token=c9385ab8-2d80-4523-aed2-7493529a9f34',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2017.mp4?alt=media&token=c9385ab8-2d80-4523-aed2-7493529a9f34', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-18',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 18: Essential English Vocabulary - Part 18',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 18).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2018.mp4?alt=media&token=e8b78bc4-647c-44cb-a890-366c2a46afee',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2018.mp4?alt=media&token=e8b78bc4-647c-44cb-a890-366c2a46afee', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-19',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 19: Essential English Vocabulary - Part 19',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 19).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2019.mp4?alt=media&token=ac2a8342-1a26-40ea-a49d-0ca34882ae56',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2019.mp4?alt=media&token=ac2a8342-1a26-40ea-a49d-0ca34882ae56', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-20',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 20: Essential English Vocabulary - Part 20',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 20).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2020.mp4?alt=media&token=b51a5e38-1546-4c9f-a30f-9d396629bd95',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2020.mp4?alt=media&token=b51a5e38-1546-4c9f-a30f-9d396629bd95', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-21',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 21: Essential English Vocabulary - Part 21',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 21).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2021.mp4?alt=media&token=71e1b38b-1243-4188-9353-b697750cf56c',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2021.mp4?alt=media&token=71e1b38b-1243-4188-9353-b697750cf56c', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-22',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 22: Essential English Vocabulary - Part 22',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 22).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2022.mp4?alt=media&token=1292b7a6-66dc-48a4-a970-bdafc6175f95',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2022.mp4?alt=media&token=1292b7a6-66dc-48a4-a970-bdafc6175f95', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-23',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 23: Essential English Vocabulary - Part 23',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 23).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2023.mp4?alt=media&token=bef6e658-0ce5-4ba3-89ab-0f54b173acf1',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2023.mp4?alt=media&token=bef6e658-0ce5-4ba3-89ab-0f54b173acf1', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-24',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 24: Essential English Vocabulary - Part 24',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 24).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2024.mp4?alt=media&token=50d40844-e224-4f18-9548-07b83274f8ce',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2024.mp4?alt=media&token=50d40844-e224-4f18-9548-07b83274f8ce', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-25',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 25: Essential English Vocabulary - Part 25',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 25).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2025.mp4?alt=media&token=4e79fe06-3bf3-4582-b5ad-503ec7ff4ab5',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2025.mp4?alt=media&token=4e79fe06-3bf3-4582-b5ad-503ec7ff4ab5', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-26',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 26: Essential English Vocabulary - Part 26',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 26).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2026.mp4?alt=media&token=fd65b44c-7999-4e99-b1cb-6e9a6292e51a',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2026.mp4?alt=media&token=fd65b44c-7999-4e99-b1cb-6e9a6292e51a', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
+          },
+          {
+            id: 'adv-eev-27',
+            moduleId: 'mod-essential-english-vocabularies',
+            title: 'Lesson 27: Essential English Vocabulary - Part 27',
+            description: 'High-impact essential English vocabulary, collocations, and expressive precision (Part 27).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2027.mp4?alt=media&token=3c5102dd-6d8b-4796-a19c-6fec1dfe0995',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FEssential%20English%20Vocabulary%2027.mp4?alt=media&token=3c5102dd-6d8b-4796-a19c-6fec1dfe0995', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+            resources: [
+              {
+                id: 'res-adv-learning-notes',
+                title: 'Essential English Vocabularies Learning Notes (DOCX)',
+                url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FEssential%20English%20Vocabulary%2FINTERMEDIATE%20VOCABULARIES.docx?alt=media&token=120dbcd3-aad0-4f37-b769-454a4e122a34',
+                type: 'link',
+                size: 'DOCX'
+              }
+            ]
           }
         ]
       }
