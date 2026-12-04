@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { CreditCard, Download, FileText, CheckCircle2, Clock, Printer, X, ShieldCheck } from 'lucide-react';
-import { collection, query, where, getDocs } from 'firebase/firestore';
+import { collection, query, where, getDocs } from 'firebase/firestore/lite';
 import { db } from '../../lib/firebase';
 import { formatStudentDisplayName } from '../../utils/userUtils';
 

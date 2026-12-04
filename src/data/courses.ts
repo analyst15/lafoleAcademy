@@ -2928,7 +2928,7 @@ export const INITIAL_COURSES: Course[] = [
     id: 'course-english-advanced-c1-c2',
     title: 'English Advanced Level (C1 - C2)',
     subtitle: 'Master Advanced English Vocabulary, Nuanced Expression & Native-Level Fluency (C1 - C2)',
-    description: 'A comprehensive C1–C2 advanced English course designed to elevate your vocabulary, academic discourse, and professional fluency to mastery level. Features 2 complete modules: "English Vocabularies in Use" (50 topic-based video lessons) and "Essential English Vocabularies" (27 video lessons), accompanied by official downloadable Learning Notes.',
+    description: 'A comprehensive C1–C2 advanced English course designed to elevate your vocabulary, grammar accuracy, academic discourse, and professional fluency to mastery level. Features 3 complete modules: "English Vocabularies in Use" (50 topic-based video lessons), "Essential English Vocabularies" (27 video lessons), and "Grammar A1" (82 structured grammar video lessons), accompanied by official downloadable Learning Notes.',
     category: 'Advanced English',
     level: 'Advanced',
     instructor: {
@@ -2938,13 +2938,13 @@ export const INITIAL_COURSES: Course[] = [
       bio: 'Experienced English language educator specializing in practical vocabulary, pronunciation, conversational fluency, and ESL instruction.'
     },
     thumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
-    estimatedHours: 16,
-    updatedAt: '2026-12-03',
-    tags: ['English Advanced Level (C1 - C2)', 'Advanced English', 'C1-C2', 'English Vocabularies in Use', 'Essential English Vocabularies', 'Vocabulary', 'Speaking & Pronunciation', 'Conversational English', 'Business English', 'ESL'],
+    estimatedHours: 32,
+    updatedAt: '2026-12-04',
+    tags: ['English Advanced Level (C1 - C2)', 'Advanced English', 'C1-C2', 'English Vocabularies in Use', 'Essential English Vocabularies', 'Grammar A1', 'Grammar', 'Vocabulary', 'Speaking & Pronunciation', 'Conversational English', 'Business English', 'ESL'],
     price: 25,
     originalPrice: 50,
     discountPercent: 50,
-    totalLessonsCount: 77,
+    totalLessonsCount: 159,
     resources: [
       {
         id: 'res-adv-learning-notes',
@@ -4287,6 +4287,1161 @@ export const INITIAL_COURSES: Course[] = [
                 size: 'DOCX'
               }
             ]
+          }
+        ]
+      },
+      {
+        id: 'mod-grammar-a1',
+        title: 'Grammar A1',
+        description: 'Comprehensive 82-lesson Grammar A1 mastery module covering demonstratives, core tenses, modal verbs, questions, negatives, pronouns, numbers, and essential sentence structures.',
+        lessons: [
+          {
+            id: 'adv-ga1-1',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 1: This',
+            description: 'Structured English grammar review and practical usage on This.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2001%20THIS.mp4?alt=media&token=4d78c002-7842-4606-83f1-24be50610a59',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2001%20THIS.mp4?alt=media&token=4d78c002-7842-4606-83f1-24be50610a59', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-2',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 2: This Is Not',
+            description: 'Structured English grammar review and practical usage on This Is Not.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2002%20THIS%20NOT.mp4?alt=media&token=ded26e9b-91c5-436d-9c12-a3fa588c0822',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2002%20THIS%20NOT.mp4?alt=media&token=ded26e9b-91c5-436d-9c12-a3fa588c0822', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-3',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 3: Is This?',
+            description: 'Structured English grammar review and practical usage on Is This?.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2003%20IS%20THIS.mp4?alt=media&token=212fe68f-981c-426d-a273-6ac650fca59b',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2003%20IS%20THIS.mp4?alt=media&token=212fe68f-981c-426d-a273-6ac650fca59b', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-4',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 4: That Is Not',
+            description: 'Structured English grammar review and practical usage on That Is Not.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2004%20THAT%20IS%20NOT.mp4?alt=media&token=9d6f8ede-7f2f-475d-b924-3011284c4745',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2004%20THAT%20IS%20NOT.mp4?alt=media&token=9d6f8ede-7f2f-475d-b924-3011284c4745', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-5',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 5: Is That?',
+            description: 'Structured English grammar review and practical usage on Is That?.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2005%20IS%20THAT.mp4?alt=media&token=1fa51735-1672-4f02-a0d2-3c5edf0f2712',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2005%20IS%20THAT.mp4?alt=media&token=1fa51735-1672-4f02-a0d2-3c5edf0f2712', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-6',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 6: These',
+            description: 'Structured English grammar review and practical usage on These.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2006%20%20%20%20%20THESE.mp4?alt=media&token=4c21a200-955f-4809-89a7-850ae83429b2',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2006%20%20%20%20%20THESE.mp4?alt=media&token=4c21a200-955f-4809-89a7-850ae83429b2', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-7',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 7: These Are Not',
+            description: 'Structured English grammar review and practical usage on These Are Not.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2007%20THESE%20ARE%20NOT.mp4?alt=media&token=10094bcc-ab08-442e-977f-2c86c9666440',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2007%20THESE%20ARE%20NOT.mp4?alt=media&token=10094bcc-ab08-442e-977f-2c86c9666440', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-8',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 8: Are These?',
+            description: 'Structured English grammar review and practical usage on Are These?.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2008%20%20%20%20%20ARE%20THESE.mp4?alt=media&token=15e89bbf-f997-4c8b-ba03-76a13c75447e',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2008%20%20%20%20%20ARE%20THESE.mp4?alt=media&token=15e89bbf-f997-4c8b-ba03-76a13c75447e', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-9',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 9: This, That, These and Those',
+            description: 'Structured English grammar review and practical usage on This, That, These and Those.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2009%20%20%20%20%20%20THIS%2C%20THAT%2C%20THESE%20AND%20THOSE.mp4?alt=media&token=dd70fb9c-01fc-4ddc-bce9-01ced76e85f2',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2009%20%20%20%20%20%20THIS%2C%20THAT%2C%20THESE%20AND%20THOSE.mp4?alt=media&token=dd70fb9c-01fc-4ddc-bce9-01ced76e85f2', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-10',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 10: Those Are Not',
+            description: 'Structured English grammar review and practical usage on Those Are Not.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2010%20THOSE%20ARE%20NOT.mp4?alt=media&token=db9545d0-13fb-4a47-925b-e9fae0357583',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2010%20THOSE%20ARE%20NOT.mp4?alt=media&token=db9545d0-13fb-4a47-925b-e9fae0357583', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-11',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 11: Family Branch',
+            description: 'Structured English grammar review and practical usage on Family Branch.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2011%20FAMILY%20BRANCH.mp4?alt=media&token=ac9d0e82-7d99-44a4-bf3e-8e36b598647f',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2011%20FAMILY%20BRANCH.mp4?alt=media&token=ac9d0e82-7d99-44a4-bf3e-8e36b598647f', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-12',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 12: Mom & Daughter',
+            description: 'Structured English grammar review and practical usage on Mom & Daughter.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2012%20%20%20%20MOM%20%26%20DAUGHTER.mp4?alt=media&token=1a54e2bb-024e-4b82-a4db-271fff7810b9',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2012%20%20%20%20MOM%20%26%20DAUGHTER.mp4?alt=media&token=1a54e2bb-024e-4b82-a4db-271fff7810b9', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-13',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 13: I Can - To Show Ability',
+            description: 'Structured English grammar review and practical usage on I Can - To Show Ability.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2012%20I%20CAN%20-%20TO%20SHOW%20ABILITY.mp4?alt=media&token=bc1238de-f264-4175-a09a-2ab9364bfbca',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2012%20I%20CAN%20-%20TO%20SHOW%20ABILITY.mp4?alt=media&token=bc1238de-f264-4175-a09a-2ab9364bfbca', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-14',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 14: My Street - Signs',
+            description: 'Structured English grammar review and practical usage on My Street - Signs.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2013%20%20%20%20%20%20%20%20MY%20STREET%20-%20SIGNS.mp4?alt=media&token=54faa604-ec3b-48bb-a37e-f49d99b00014',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2013%20%20%20%20%20%20%20%20MY%20STREET%20-%20SIGNS.mp4?alt=media&token=54faa604-ec3b-48bb-a37e-f49d99b00014', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-15',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 15: Have & Has - Possession',
+            description: 'Structured English grammar review and practical usage on Have & Has - Possession.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2013%20HAVE%20%26%20HAS%20-%20POSSESSION.mp4?alt=media&token=ecf311be-5430-41a6-af0d-e6df84bfd3e6',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2013%20HAVE%20%26%20HAS%20-%20POSSESSION.mp4?alt=media&token=ecf311be-5430-41a6-af0d-e6df84bfd3e6', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-16',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 16: Up and Down',
+            description: 'Structured English grammar review and practical usage on Up and Down.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2014%20%20%20%20UP%20AND%20DOWN.mp4?alt=media&token=b334be5b-1347-45d0-b407-6e157462e9bc',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2014%20%20%20%20UP%20AND%20DOWN.mp4?alt=media&token=b334be5b-1347-45d0-b407-6e157462e9bc', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-17',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 17: How Many - Quantity',
+            description: 'Structured English grammar review and practical usage on How Many - Quantity.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2014%20HOW%20MANY%20-%20QUANTITY.mp4?alt=media&token=b8fe4e44-699e-49a7-80c0-c1f0830bcdd1',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2014%20HOW%20MANY%20-%20QUANTITY.mp4?alt=media&token=b8fe4e44-699e-49a7-80c0-c1f0830bcdd1', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-18',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 18: What Time Is It?',
+            description: 'Structured English grammar review and practical usage on What Time Is It?.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2015%20%20%20%20%20%20WHAT%20TIME%20IS%20IT.mp4?alt=media&token=c78cf372-0dae-4508-8801-67fb7aba0efb',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2015%20%20%20%20%20%20WHAT%20TIME%20IS%20IT.mp4?alt=media&token=c78cf372-0dae-4508-8801-67fb7aba0efb', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-19',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 19: How Much',
+            description: 'Structured English grammar review and practical usage on How Much.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2015%20%20%20%20%20HOW%20MUCH.mp4?alt=media&token=7d42a8ed-3818-497c-8b83-0874712bbd12',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2015%20%20%20%20%20HOW%20MUCH.mp4?alt=media&token=7d42a8ed-3818-497c-8b83-0874712bbd12', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-20',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 20: Essential Body Parts',
+            description: 'Structured English grammar review and practical usage on Essential Body Parts.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2016%20%20%20%20%20ESSENTIAL%20BODY%20PARTS.mp4?alt=media&token=4ad9e5e2-48a0-47a5-b8b3-b0e3ec194dbd',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2016%20%20%20%20%20ESSENTIAL%20BODY%20PARTS.mp4?alt=media&token=4ad9e5e2-48a0-47a5-b8b3-b0e3ec194dbd', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-21',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 21: My - His - Her & Others',
+            description: 'Structured English grammar review and practical usage on My - His - Her & Others.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2016%20%20%20%20%20MY%20-%20HIS%20-%20HER%20%26%20OTHERS.mp4?alt=media&token=0b10cc5e-993a-41f0-940a-5e4f94256a64',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2016%20%20%20%20%20MY%20-%20HIS%20-%20HER%20%26%20OTHERS.mp4?alt=media&token=0b10cc5e-993a-41f0-940a-5e4f94256a64', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-22',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 22: Describing Classroom Objects',
+            description: 'Structured English grammar review and practical usage on Describing Classroom Objects.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2017%20%20%20%20%20%20DESCRIBING%20CLASSROOM%20OBJECTS.mp4?alt=media&token=57bb12f1-5e89-4c4d-a7e4-ff92f8a7bd15',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2017%20%20%20%20%20%20DESCRIBING%20CLASSROOM%20OBJECTS.mp4?alt=media&token=57bb12f1-5e89-4c4d-a7e4-ff92f8a7bd15', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-23',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 23: Describing Colours',
+            description: 'Structured English grammar review and practical usage on Describing Colours.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2018%20%20%20%20%20%20DESCRIBING%20COLOURS.mp4?alt=media&token=d29af3ed-724b-41d9-8a0a-f97bf5733991',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2018%20%20%20%20%20%20DESCRIBING%20COLOURS.mp4?alt=media&token=d29af3ed-724b-41d9-8a0a-f97bf5733991', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-24',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 24: Describing Clothes',
+            description: 'Structured English grammar review and practical usage on Describing Clothes.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2019%20DESCRIBING%20CLOTHES.mp4?alt=media&token=e34a0b6a-4628-4809-80f9-d49c63c70dff',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2019%20DESCRIBING%20CLOTHES.mp4?alt=media&token=e34a0b6a-4628-4809-80f9-d49c63c70dff', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-25',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 25: Describing Food',
+            description: 'Structured English grammar review and practical usage on Describing Food.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2020%20%20%20%20%20%20DESCRIBING%20FOOD.mp4?alt=media&token=0d73de4c-4946-409a-b47e-8b1b1d73535e',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2020%20%20%20%20%20%20DESCRIBING%20FOOD.mp4?alt=media&token=0d73de4c-4946-409a-b47e-8b1b1d73535e', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-26',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 26: Describing Positions',
+            description: 'Structured English grammar review and practical usage on Describing Positions.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2021%20%20%20%20%20%20DESCRIBING%20POSITIONS.mp4?alt=media&token=9d43cf90-5184-4d3c-8a87-1635c2bf3391',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2021%20%20%20%20%20%20DESCRIBING%20POSITIONS.mp4?alt=media&token=9d43cf90-5184-4d3c-8a87-1635c2bf3391', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-27',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 27: At School Required Items',
+            description: 'Structured English grammar review and practical usage on At School Required Items.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2022%20%20%20%20%20%20AT%20SCHOOL%20REQUIRE%20ITEMS.mp4?alt=media&token=a7f870ec-f64d-4b0f-998c-6bdfc6d578ab',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2022%20%20%20%20%20%20AT%20SCHOOL%20REQUIRE%20ITEMS.mp4?alt=media&token=a7f870ec-f64d-4b0f-998c-6bdfc6d578ab', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-28',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 28: Single Digit Numbers 1 - 9',
+            description: 'Structured English grammar review and practical usage on Single Digit Numbers 1 - 9.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2022%20%20%20%20SINGLE%20DIGIT%20NUMBER%201%20-%209.mp4?alt=media&token=70e65501-5ec5-4848-acc4-8f685746fef0',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2022%20%20%20%20SINGLE%20DIGIT%20NUMBER%201%20-%209.mp4?alt=media&token=70e65501-5ec5-4848-acc4-8f685746fef0', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-29',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 29: Two Digit Numbers 20 - 49',
+            description: 'Structured English grammar review and practical usage on Two Digit Numbers 20 - 49.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2023%20%20%20%20%20%20%20TWO%20DIGIT%20NUMBER%2020%20-%2049.mp4?alt=media&token=61fb1804-87fa-4443-90b5-8b9a9caaf069',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2023%20%20%20%20%20%20%20TWO%20DIGIT%20NUMBER%2020%20-%2049.mp4?alt=media&token=61fb1804-87fa-4443-90b5-8b9a9caaf069', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-30',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 30: Don\'t Need To',
+            description: 'Structured English grammar review and practical usage on Don\'t Need To.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2023%20%20Don%60t%20Need%20To.mp4?alt=media&token=6a2f1757-de2d-4150-8fe4-9cf598856337',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2023%20%20Don%60t%20Need%20To.mp4?alt=media&token=6a2f1757-de2d-4150-8fe4-9cf598856337', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-31',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 31: Do This vs Don\'t Do That vs Let Us Do',
+            description: 'Structured English grammar review and practical usage on Do This vs Don\'t Do That vs Let Us Do.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2024%20%20%20Do%20this%20vs%20Don%60t%20do%20that%20vs%20Let%20us%20do.mp4?alt=media&token=8092ae29-5121-465d-8a80-8801f2279fdf',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2024%20%20%20Do%20this%20vs%20Don%60t%20do%20that%20vs%20Let%20us%20do.mp4?alt=media&token=8092ae29-5121-465d-8a80-8801f2279fdf', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-32',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 32: Can & Could - The Basics',
+            description: 'Structured English grammar review and practical usage on Can & Could - The Basics.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2025%20%20%20CAN%20%26%20COULD%20THE%20BASICS.mp4?alt=media&token=f03831e0-53cd-4e6f-9072-ad9daebc5bf2',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2025%20%20%20CAN%20%26%20COULD%20THE%20BASICS.mp4?alt=media&token=f03831e0-53cd-4e6f-9072-ad9daebc5bf2', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-33',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 33: Daily Useful Expressions',
+            description: 'Structured English grammar review and practical usage on Daily Useful Expressions.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2025%20%20%20DAILY%20USEFUL%20EXPRESSION.mp4?alt=media&token=647aae62-07a3-4e82-9c99-e4222f1ef54a',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2025%20%20%20DAILY%20USEFUL%20EXPRESSION.mp4?alt=media&token=647aae62-07a3-4e82-9c99-e4222f1ef54a', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-34',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 34: Can & Could - Beyond the Basics',
+            description: 'Structured English grammar review and practical usage on Can & Could - Beyond the Basics.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2026%20%20%20CAN%20%26%20COULD%20BEYOND%20THE%20BASICS.mp4?alt=media&token=dfcb583c-b5fc-41da-a984-fb511f56d976',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2026%20%20%20CAN%20%26%20COULD%20BEYOND%20THE%20BASICS.mp4?alt=media&token=dfcb583c-b5fc-41da-a984-fb511f56d976', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-35',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 35: Conversation',
+            description: 'Structured English grammar review and practical usage on Conversation.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2027%20%20%20CONVERSATION.mp4?alt=media&token=4c994398-ca22-41f1-92ec-e228fb84ea84',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2027%20%20%20CONVERSATION.mp4?alt=media&token=4c994398-ca22-41f1-92ec-e228fb84ea84', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-36',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 36: Are You Trying To?',
+            description: 'Structured English grammar review and practical usage on Are You Trying To?.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2028%20%20%20%20ARE%20YOU%20TRYING%20TO.mp4?alt=media&token=e86ece8f-5afd-4ffd-9684-860790a78fe8',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2028%20%20%20%20ARE%20YOU%20TRYING%20TO.mp4?alt=media&token=e86ece8f-5afd-4ffd-9684-860790a78fe8', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-37',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 37: For vs Since',
+            description: 'Structured English grammar review and practical usage on For vs Since.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2029%20%20%20%20FOR%20vs%20SINCE.mp4?alt=media&token=8a375fd7-0b4b-49c9-a978-4e465f9a1350',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2029%20%20%20%20FOR%20vs%20SINCE.mp4?alt=media&token=8a375fd7-0b4b-49c9-a978-4e465f9a1350', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-38',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 38: Favourite Foods',
+            description: 'Structured English grammar review and practical usage on Favourite Foods.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2030%20%20%20FAVOURITE%20FOOD%20S.mp4?alt=media&token=96f7be0a-4fab-4887-af14-af599ae76cce',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2030%20%20%20FAVOURITE%20FOOD%20S.mp4?alt=media&token=96f7be0a-4fab-4887-af14-af599ae76cce', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-39',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 39: At the Beach',
+            description: 'Structured English grammar review and practical usage on At the Beach.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2031%20%20AT%20THE%20BEACH.mp4?alt=media&token=6bcd5191-99ff-4afa-936a-7256b33e4199',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2031%20%20AT%20THE%20BEACH.mp4?alt=media&token=6bcd5191-99ff-4afa-936a-7256b33e4199', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-40',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 40: I Don\'t Have Time To',
+            description: 'Structured English grammar review and practical usage on I Don\'t Have Time To.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2031I%20DON%60T%20HAVE%20TIME%20TO.mp4?alt=media&token=13c4c495-0ba4-4283-8f59-d45ea1a9153e',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2031I%20DON%60T%20HAVE%20TIME%20TO.mp4?alt=media&token=13c4c495-0ba4-4283-8f59-d45ea1a9153e', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-41',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 41: I Have + Noun',
+            description: 'Structured English grammar review and practical usage on I Have + Noun.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2032%20%20I%20HAVE%20%2B%20NOUN.mp4?alt=media&token=a4917719-9f17-4ca4-b4a5-a82d707984f2',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2032%20%20I%20HAVE%20%2B%20NOUN.mp4?alt=media&token=a4917719-9f17-4ca4-b4a5-a82d707984f2', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-42',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 42: Have Done',
+            description: 'Structured English grammar review and practical usage on Have Done.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2033%20HAVE%20DONE.mp4?alt=media&token=2f7c51be-aae3-4778-8ca6-038df687add5',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2033%20HAVE%20DONE.mp4?alt=media&token=2f7c51be-aae3-4778-8ca6-038df687add5', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-43',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 43: I Have Just vs I Have Already',
+            description: 'Structured English grammar review and practical usage on I Have Just vs I Have Already.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2034%20%20I%20HAVE%20JUST%20vs%20I%20HAVE%20ALREADY.mp4?alt=media&token=e3e9fa7c-0037-4e77-a929-e66d211ba64c',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2034%20%20I%20HAVE%20JUST%20vs%20I%20HAVE%20ALREADY.mp4?alt=media&token=e3e9fa7c-0037-4e77-a929-e66d211ba64c', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-44',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 44: I Didn\'t vs Did You (Past Simple Negative & Questions)',
+            description: 'Structured English grammar review and practical usage on I Didn\'t vs Did You (Past Simple Negative & Questions).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2036%20%20I%20didn%60t%20vs%20Did%20you%20-%20Past%20simple%20negative%20and%20questions.mp4?alt=media&token=5b6b701b-aad8-43c1-8ae9-50522ceda99e',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2036%20%20I%20didn%60t%20vs%20Did%20you%20-%20Past%20simple%20negative%20and%20questions.mp4?alt=media&token=5b6b701b-aad8-43c1-8ae9-50522ceda99e', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-45',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 45: Do, Does, Did + Infinitive',
+            description: 'Structured English grammar review and practical usage on Do, Does, Did + Infinitive.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2037%20%20%20%20%20DO%2C%20DOES%2C%20DID%20%2B%20INFINITIVE.mp4?alt=media&token=a61f6344-10a8-4e02-9d40-ad88552e228d',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2037%20%20%20%20%20DO%2C%20DOES%2C%20DID%20%2B%20INFINITIVE.mp4?alt=media&token=a61f6344-10a8-4e02-9d40-ad88552e228d', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-46',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 46: How Long Have You Been?',
+            description: 'Structured English grammar review and practical usage on How Long Have You Been?.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2038%20%20%20%20%20HOW%20LONG%20HAVE%20YOU%20BEEN.mp4?alt=media&token=96e8ce0e-bc50-4683-870d-b069aee0a363',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2038%20%20%20%20%20HOW%20LONG%20HAVE%20YOU%20BEEN.mp4?alt=media&token=96e8ce0e-bc50-4683-870d-b069aee0a363', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-47',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 47: Days of the Week',
+            description: 'Structured English grammar review and practical usage on Days of the Week.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2039%20DAYS%20OF%20THE%20WEEK.mp4?alt=media&token=a30725f5-14c3-4f3c-b67d-43ca034c0951',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2039%20DAYS%20OF%20THE%20WEEK.mp4?alt=media&token=a30725f5-14c3-4f3c-b67d-43ca034c0951', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-48',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 48: Now & Yesterday',
+            description: 'Structured English grammar review and practical usage on Now & Yesterday.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2040%20%20%20%20%20%20NOW%20%26%20YESTERDAY.mp4?alt=media&token=508b502b-0646-441c-ab78-994407ea8750',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2040%20%20%20%20%20%20NOW%20%26%20YESTERDAY.mp4?alt=media&token=508b502b-0646-441c-ab78-994407ea8750', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-49',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 49: I Used To + Verb',
+            description: 'Structured English grammar review and practical usage on I Used To + Verb.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2041%20I%20%20USED%20TO%20VERB.mp4?alt=media&token=a4e67b0a-3e29-4a9c-a356-5027de72526e',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2041%20I%20%20USED%20TO%20VERB.mp4?alt=media&token=a4e67b0a-3e29-4a9c-a356-5027de72526e', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-50',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 50: I Am Good At',
+            description: 'Structured English grammar review and practical usage on I Am Good At.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2043%20I%20AM%20GOOD%20AT.mp4?alt=media&token=a2a92026-bacc-4100-aa34-a07a2e2c3b11',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2043%20I%20AM%20GOOD%20AT.mp4?alt=media&token=a2a92026-bacc-4100-aa34-a07a2e2c3b11', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-51',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 51: I Plan To + Verb',
+            description: 'Structured English grammar review and practical usage on I Plan To + Verb.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2044%20I%20PLAN%20TO%20%2B%20VERB.mp4?alt=media&token=02c55f52-3464-4d87-99d3-ef6b306e9e45',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2044%20I%20PLAN%20TO%20%2B%20VERB.mp4?alt=media&token=02c55f52-3464-4d87-99d3-ef6b306e9e45', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-52',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 52: I Was Busy',
+            description: 'Structured English grammar review and practical usage on I Was Busy.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2045%20%20I%20WAS%20BUSY.mp4?alt=media&token=17dc9d1c-1c7f-49dd-82cf-8d82a0084295',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2045%20%20I%20WAS%20BUSY.mp4?alt=media&token=17dc9d1c-1c7f-49dd-82cf-8d82a0084295', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-53',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 53: I Am + Verb',
+            description: 'Structured English grammar review and practical usage on I Am + Verb.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2046%20%20I%20AM%20%2B%20VERB.mp4?alt=media&token=1cb8864c-6cb0-494f-8351-b94113569806',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2046%20%20I%20AM%20%2B%20VERB.mp4?alt=media&token=1cb8864c-6cb0-494f-8351-b94113569806', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-54',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 54: Should',
+            description: 'Structured English grammar review and practical usage on Should.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2047%20SHOULD.mp4?alt=media&token=65ee21a1-5d9e-46a3-84ef-aeee3db2a298',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2047%20SHOULD.mp4?alt=media&token=65ee21a1-5d9e-46a3-84ef-aeee3db2a298', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-55',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 55: I Used To',
+            description: 'Structured English grammar review and practical usage on I Used To.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2048%20I%20%20USED%20TO.mp4?alt=media&token=a648a970-6df3-485b-9873-fdd0c2dcec0e',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2048%20I%20%20USED%20TO.mp4?alt=media&token=a648a970-6df3-485b-9873-fdd0c2dcec0e', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-56',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 56: Possessive Adjectives',
+            description: 'Structured English grammar review and practical usage on Possessive Adjectives.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2049%20%20%20%20%20%20POSSESSIVE%20ADJECTIVE.mp4?alt=media&token=33309c40-14eb-41a7-b028-bb3a64667679',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2049%20%20%20%20%20%20POSSESSIVE%20ADJECTIVE.mp4?alt=media&token=33309c40-14eb-41a7-b028-bb3a64667679', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-57',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 57: Was vs Were - Basics',
+            description: 'Structured English grammar review and practical usage on Was vs Were - Basics.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2049%20%20WAS%20VS%20WERE%20BASICS.mp4?alt=media&token=6c519851-6c81-45e4-95fd-aa4d1a6e20dd',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2049%20%20WAS%20VS%20WERE%20BASICS.mp4?alt=media&token=6c519851-6c81-45e4-95fd-aa4d1a6e20dd', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-58',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 58: Was vs Were + -ing',
+            description: 'Structured English grammar review and practical usage on Was vs Were + -ing.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2050%20%20%20%20%20%20%20WAS%20vs%20WERE%20%2B%20ING.mp4?alt=media&token=9f4fa7d7-1978-4307-8121-d0f39fb20ea2',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2050%20%20%20%20%20%20%20WAS%20vs%20WERE%20%2B%20ING.mp4?alt=media&token=9f4fa7d7-1978-4307-8121-d0f39fb20ea2', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-59',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 59: Will vs Shall',
+            description: 'Structured English grammar review and practical usage on Will vs Shall.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2051%20%20%20%20Will%20vs%20Shall.mp4?alt=media&token=83238e40-e03f-48ea-a87a-9dd1c4186737',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2051%20%20%20%20Will%20vs%20Shall.mp4?alt=media&token=83238e40-e03f-48ea-a87a-9dd1c4186737', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-60',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 60: Would You Like?',
+            description: 'Structured English grammar review and practical usage on Would You Like?.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2052%20Would%20You%20Like.mp4?alt=media&token=f475fa0f-5a12-4eca-9cc0-556fa0310f2c',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2052%20Would%20You%20Like.mp4?alt=media&token=f475fa0f-5a12-4eca-9cc0-556fa0310f2c', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-61',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 61: Would You Like & Do You Like',
+            description: 'Structured English grammar review and practical usage on Would You Like & Do You Like.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2053%20Would%20You%20Like%20%26%20Do%20You%20Like.mp4?alt=media&token=865ea950-0e53-4d70-a05a-ccc0ab206607',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2053%20Would%20You%20Like%20%26%20Do%20You%20Like.mp4?alt=media&token=865ea950-0e53-4d70-a05a-ccc0ab206607', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-62',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 62: What Are You Doing Right Now?',
+            description: 'Structured English grammar review and practical usage on What Are You Doing Right Now?.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2054%20%20%20%20WHAT%20ARE%20YOU%20DOING%20RIGHT%20NOW.mp4?alt=media&token=f07582cd-32a1-4e03-9e80-8a1d4a2a607e',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2054%20%20%20%20WHAT%20ARE%20YOU%20DOING%20RIGHT%20NOW.mp4?alt=media&token=f07582cd-32a1-4e03-9e80-8a1d4a2a607e', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-63',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 63: What Are You Doing Tomorrow?',
+            description: 'Structured English grammar review and practical usage on What Are You Doing Tomorrow?.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2055%20%20%20%20WHAT%20ARE%20YOU%20DOING%20TOMORROW.mp4?alt=media&token=d705b839-a087-4a7e-9fab-8b12df1b4e77',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2055%20%20%20%20WHAT%20ARE%20YOU%20DOING%20TOMORROW.mp4?alt=media&token=d705b839-a087-4a7e-9fab-8b12df1b4e77', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-64',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 64: Some & Any',
+            description: 'Structured English grammar review and practical usage on Some & Any.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2056%20%20SOME%20%26%20ANY.mp4?alt=media&token=db214d18-eb55-44f1-b38a-b1114eae698b',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2056%20%20SOME%20%26%20ANY.mp4?alt=media&token=db214d18-eb55-44f1-b38a-b1114eae698b', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-65',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 65: Must & Had To',
+            description: 'Structured English grammar review and practical usage on Must & Had To.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2057%20%20Must%20%26%20Had%20to.mp4?alt=media&token=033829ef-7b38-4d26-ab87-a6e6497d2377',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2057%20%20Must%20%26%20Had%20to.mp4?alt=media&token=033829ef-7b38-4d26-ab87-a6e6497d2377', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-66',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 66: Might',
+            description: 'Structured English grammar review and practical usage on Might.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2058%20%20%20%20%20%20Might.mp4?alt=media&token=f80273bb-9674-44f9-9802-364b86581c4a',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2058%20%20%20%20%20%20Might.mp4?alt=media&token=f80273bb-9674-44f9-9802-364b86581c4a', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-67',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 67: Don\'t... (Present Simple Negative)',
+            description: 'Structured English grammar review and practical usage on Don\'t... (Present Simple Negative).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2059%20%20%20%20%20%20don\'t...%20(present%20simple%20negative).mp4?alt=media&token=607d5227-48ae-47ea-85b2-331f542cde41',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2059%20%20%20%20%20%20don\'t...%20(present%20simple%20negative).mp4?alt=media&token=607d5227-48ae-47ea-85b2-331f542cde41', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-68',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 68: Do You... (Present Simple Questions)',
+            description: 'Structured English grammar review and practical usage on Do You... (Present Simple Questions).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2060%20Do%20you%20...%20%20(present%20simple%20questions).mp4?alt=media&token=57efbfe4-a26e-48f7-b93a-7f61f8fb072d',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2060%20Do%20you%20...%20%20(present%20simple%20questions).mp4?alt=media&token=57efbfe4-a26e-48f7-b93a-7f61f8fb072d', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-69',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 69: Present Tense vs Present Continuous',
+            description: 'Structured English grammar review and practical usage on Present Tense vs Present Continuous.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2061%20PRESENT%20TENSE%20VS%20PRESENT%20CONTINUOUS.mp4?alt=media&token=38f128c3-a037-478d-b72c-5b7744a9264c',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2061%20PRESENT%20TENSE%20VS%20PRESENT%20CONTINUOUS.mp4?alt=media&token=38f128c3-a037-478d-b72c-5b7744a9264c', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-70',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 70: Irregular Verbs',
+            description: 'Structured English grammar review and practical usage on Irregular Verbs.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2062%20%20%20%20%20IRREGULAR%20VERBS.mp4?alt=media&token=c6b9158e-0db9-4bbc-a175-4c67d4e923e0',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2062%20%20%20%20%20IRREGULAR%20VERBS.mp4?alt=media&token=c6b9158e-0db9-4bbc-a175-4c67d4e923e0', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-71',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 71: It Is Time To',
+            description: 'Structured English grammar review and practical usage on It Is Time To.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2063%20%20%20%20%20%20%20IT%20IS%20TIME%20TO.mp4?alt=media&token=8e7fe139-a46d-4e6e-aa6b-a1a932cd6b4c',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2063%20%20%20%20%20%20%20IT%20IS%20TIME%20TO.mp4?alt=media&token=8e7fe139-a46d-4e6e-aa6b-a1a932cd6b4c', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-72',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 72: Pronouns - Memorize Them All',
+            description: 'Structured English grammar review and practical usage on Pronouns - Memorize Them All.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2064%20%20%20%20PRONOUNS%20-%20MEMORIZE%20THEM%20ALL.mp4?alt=media&token=a3158b81-5b68-4c20-8363-08c8d2fa2f1d',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2064%20%20%20%20PRONOUNS%20-%20MEMORIZE%20THEM%20ALL.mp4?alt=media&token=a3158b81-5b68-4c20-8363-08c8d2fa2f1d', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-73',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 73: Household Objects',
+            description: 'Structured English grammar review and practical usage on Household Objects.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2065%20%20%20%20HOUSEHOLD%20OBJECTS.mp4?alt=media&token=81bac333-9fa3-487b-b295-f69bccc87aa4',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2065%20%20%20%20HOUSEHOLD%20OBJECTS.mp4?alt=media&token=81bac333-9fa3-487b-b295-f69bccc87aa4', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-74',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 74: Identity (Nationality, Occupation, Preferences & More)',
+            description: 'Structured English grammar review and practical usage on Identity (Nationality, Occupation, Preferences & More).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2066%20%20%20%20%20IDENTITY%20Such%20as%20Nationality%2C%20occupation%2C%20preference%20and%20many%20more.mp4?alt=media&token=b736c773-8577-43e7-9834-e106759bed96',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2066%20%20%20%20%20IDENTITY%20Such%20as%20Nationality%2C%20occupation%2C%20preference%20and%20many%20more.mp4?alt=media&token=b736c773-8577-43e7-9834-e106759bed96', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-75',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 75: Liz and a Pot',
+            description: 'Structured English grammar review and practical usage on Liz and a Pot.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2067%20%20LIZ%20AND%20A%20POT.mp4?alt=media&token=daceec64-cdc8-467c-b27d-d9264f5604ba',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2067%20%20LIZ%20AND%20A%20POT.mp4?alt=media&token=daceec64-cdc8-467c-b27d-d9264f5604ba', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-76',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 76: I Am & I Don\'t',
+            description: 'Structured English grammar review and practical usage on I Am & I Don\'t.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2068%20%20i%20am%20%26%20i%20don%60t.mp4?alt=media&token=0f7130f9-77d0-423a-bc73-4aff3eb2aa0d',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2068%20%20i%20am%20%26%20i%20don%60t.mp4?alt=media&token=0f7130f9-77d0-423a-bc73-4aff3eb2aa0d', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-77',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 77: We Use Did for the Past',
+            description: 'Structured English grammar review and practical usage on We Use Did for the Past.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2069%20%20%20We%20use%20Did%20for%20the%20Past.mp4?alt=media&token=c262babb-1cbf-4aeb-9dcf-8dd859e1d31f',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2069%20%20%20We%20use%20Did%20for%20the%20Past.mp4?alt=media&token=c262babb-1cbf-4aeb-9dcf-8dd859e1d31f', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-78',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 78: 3-Digit Numbers (Lesson 47)',
+            description: 'Structured English grammar review and practical usage on 3-Digit Numbers (Lesson 47).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2F3%20DIGIT%20NUMBER%20-%20LESSON%2047.mp4?alt=media&token=6f46b9d6-dbcc-4e37-b5f9-2a5dfe196072',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2F3%20DIGIT%20NUMBER%20-%20LESSON%2047.mp4?alt=media&token=6f46b9d6-dbcc-4e37-b5f9-2a5dfe196072', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-79',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 79: Be, Have and Do in Present and Past Tense',
+            description: 'Structured English grammar review and practical usage on Be, Have and Do in Present and Past Tense.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FBe%2C%20have%20and%20in%20Present%20and%20Past%20tense.mp4?alt=media&token=d683c06d-e394-4dde-b834-85680cc1a0ec',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FBe%2C%20have%20and%20in%20Present%20and%20Past%20tense.mp4?alt=media&token=d683c06d-e394-4dde-b834-85680cc1a0ec', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-80',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 80: Digit Number Words 20+ by Tens (Lesson 46)',
+            description: 'Structured English grammar review and practical usage on Digit Number Words 20+ by Tens (Lesson 46).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FDIGIT%20NUMBER%20WORDS%2020%2B%20BY%20TENS%20-%20LESSON%2046.mp4?alt=media&token=95afa3d8-9a57-4b42-81b6-68cd278cef95',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FDIGIT%20NUMBER%20WORDS%2020%2B%20BY%20TENS%20-%20LESSON%2046.mp4?alt=media&token=95afa3d8-9a57-4b42-81b6-68cd278cef95', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-81',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 81: English Primary One (Lesson 1)',
+            description: 'Structured English grammar review and practical usage on English Primary One (Lesson 1).',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FENGLISH%20PRIMARY%20ONE%20%20%20%20%20%20%20%20%20%20%20%20LESSON%201.mp4?alt=media&token=9eaf0a00-a9b0-403c-b131-e2e5bfb3b09f',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FENGLISH%20PRIMARY%20ONE%20%20%20%20%20%20%20%20%20%20%20%20LESSON%201.mp4?alt=media&token=9eaf0a00-a9b0-403c-b131-e2e5bfb3b09f', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
+          },
+          {
+            id: 'adv-ga1-82',
+            moduleId: 'mod-grammar-a1',
+            title: 'Lesson 82: English Alphabet A - Z',
+            description: 'Structured English grammar review and practical usage on English Alphabet A - Z.',
+            type: 'video',
+            durationMinutes: 12,
+            durationSeconds: 720,
+            videoUrl: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2000%20%20%20%20%20%20%20ENGLISH%20ALPHABET%20%20%20%20A-%20Z.mp4?alt=media&token=f9b3d414-4974-4f45-bbef-44214ee2268c',
+            videoSources: [
+              { label: 'Full HD 1080p', url: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FGrammar%20A1%2FGrammar%20A1%20-%2000%20%20%20%20%20%20%20ENGLISH%20ALPHABET%20%20%20%20A-%20Z.mp4?alt=media&token=f9b3d414-4974-4f45-bbef-44214ee2268c', resolution: '1080p' }
+            ],
+            videoThumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac'
           }
         ]
       }

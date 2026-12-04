@@ -131,6 +131,7 @@ export const CourseDetailsPage: React.FC<CourseDetailsPageProps> = ({
       return [
         'Master C1–C2 nuanced vocabulary across 50 English Vocabularies in Use lessons covering society, career, travel, media, politics, and daily life',
         'Build high-level lexical precision through 27 Essential English Vocabularies video lessons',
+        'Reinforce core structural accuracy across 82 Grammar A1 video lessons covering tenses, modals, pronouns, questions, negatives, and demonstratives',
         'Communicate fluently across professional, academic, business, finance, and university contexts',
         'Describe appearance, character, emotions, and interpersonal relationships with native-level nuance',
         'Discuss complex global topics including technology, law, crime, politics, and current affairs accurately',

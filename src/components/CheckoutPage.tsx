@@ -31,7 +31,7 @@ import {
 } from 'lucide-react';
 import { Course } from '../types';
 import { saveClientDetailsAndInitiateVerification, resendVerificationEmail, signInStudent, db, recordPaymentOrderEnrollment } from '../lib/firebase';
-import { doc, setDoc } from 'firebase/firestore';
+import { doc, setDoc } from 'firebase/firestore/lite';
 import { COUNTRIES, CountryOption } from '../data/countries';
 import { ManualPaymentSection } from './ManualPaymentSection';
 import { PendingVerificationModal, PendingOrderDetails } from './PendingVerificationModal';

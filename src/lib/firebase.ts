@@ -6,14 +6,13 @@ import {
   doc, 
   setDoc, 
   getDoc, 
-  getDocFromServer, 
   updateDoc, 
   deleteDoc,
   query, 
   where, 
   getDocs,
   serverTimestamp 
-} from 'firebase/firestore';
+} from 'firebase/firestore/lite';
 import { 
   getAuth, 
   signInWithEmailAndPassword,
@@ -35,30 +34,26 @@ const app = !getApps().length ? initializeApp(firebaseConfig) : getApp();
 // Initialize Firebase Auth
 export const auth = getAuth(app);
 
-// Initialize Firestore with configured database ID.
-// Use experimentalForceLongPolling in browser environments so proxied/sandboxed iframes
-// do not hang for 10 seconds on WebChannel streaming connections.
+// Initialize Firestore Lite with configured database ID.
+// Uses stateless HTTPS REST calls instead of persistent WebChannel Listen streams,
+// preventing 10-second "Could not reach Cloud Firestore backend" stream timeouts in browsers/iframes.
 const configuredDatabaseId =
   firebaseConfig.firestoreDatabaseId && firebaseConfig.firestoreDatabaseId !== '(default)'
     ? firebaseConfig.firestoreDatabaseId
     : undefined;
 
 function createFirestoreInstance() {
-  if (typeof window !== 'undefined') {
-    try {
-      return initializeFirestore(
-        app,
-        {
-          experimentalForceLongPolling: true,
-          ignoreUndefinedProperties: true,
-        },
-        configuredDatabaseId
-      );
-    } catch {
-      return getFirestore(app, configuredDatabaseId);
-    }
+  try {
+    return initializeFirestore(
+      app,
+      {
+        ignoreUndefinedProperties: true,
+      },
+      configuredDatabaseId
+    );
+  } catch {
+    return getFirestore(app, configuredDatabaseId);
   }
-  return getFirestore(app, configuredDatabaseId);
 }
 
 export const db = createFirestoreInstance();
@@ -102,16 +97,15 @@ export async function verifyPassword(password: string, storedHash?: string): Pro
   return computed === storedHash;
 }
 
-// Connection test helper (safe and non-blocking)
+// Connection test helper (safe and non-blocking; Firestore Lite reads directly from server)
 export async function testFirestoreConnection(): Promise<boolean> {
   if (typeof navigator !== 'undefined' && navigator.onLine === false) {
     return false;
   }
   try {
-    await getDocFromServer(doc(db, '_connection_test', 'health'));
+    await getDoc(doc(db, '_connection_test', 'health'));
     return true;
-  } catch (error: any) {
-    // Offline or connection pending is expected when network is restricted
+  } catch {
     return false;
   }
 }
@@ -2410,8 +2404,14 @@ export async function getLiveCoursesFromFirestore(): Promise<Course[]> {
   const firestoreCourseIds = new Set<string>();
   const isNavigatorOnline = typeof navigator === 'undefined' || navigator.onLine !== false;
   if (isNavigatorOnline) {
+    let timeoutId: ReturnType<typeof setTimeout> | undefined;
     try {
-      const snap = await getDocs(collection(db, 'courses'));
+      const snap = await Promise.race([
+        getDocs(collection(db, 'courses')),
+        new Promise<never>((_, reject) => {
+          timeoutId = setTimeout(() => reject(new Error('Firestore courses fetch timed out')), 8000);
+        })
+      ]);
       snap.forEach(docSnap => {
         const data = docSnap.data();
         if (data) {
@@ -2429,6 +2429,8 @@ export async function getLiveCoursesFromFirestore(): Promise<Course[]> {
       });
     } catch (err) {
       console.warn("Could not load courses from Firestore, using cached/initial catalog:", err);
+    } finally {
+      if (timeoutId !== undefined) clearTimeout(timeoutId);
     }
   }
 

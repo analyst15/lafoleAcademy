@@ -12,7 +12,7 @@ export const CATALOG_SUBJECTS: SubjectConfig[] = [
   { name: 'Advanced English', count: 1 },
   { name: 'English Primary One', count: 1 },
   { name: 'Vocabulary', count: 3 },
-  { name: 'Grammar', count: 1 },
+  { name: 'Grammar', count: 2 },
   { name: 'Speaking & Pronunciation', count: 3 },
   { name: 'Conversational English', count: 3 },
   { name: 'Business English', count: 1 },

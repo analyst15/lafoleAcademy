@@ -14,7 +14,7 @@ import {
   ArrowRight
 } from 'lucide-react';
 import { db } from '../lib/firebase';
-import { collection, addDoc } from 'firebase/firestore';
+import { collection, addDoc } from 'firebase/firestore/lite';
 
 interface ContactPageProps {
   onBackToHome: () => void;
