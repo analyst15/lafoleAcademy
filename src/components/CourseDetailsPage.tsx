@@ -21,9 +21,11 @@ import {
   Lock,
   Layers,
   ChevronRight,
-  ShoppingCart
+  ShoppingCart,
+  X
 } from 'lucide-react';
 import { Course, Lesson, Module } from '../types';
+import { getCoursePreviewVideo } from './CheckoutCoursePreview';
 
 interface CourseDetailsPageProps {
   course: Course;
@@ -52,6 +54,15 @@ export const CourseDetailsPage: React.FC<CourseDetailsPageProps> = ({
   const [showAllOutcomes, setShowAllOutcomes] = useState<boolean>(false);
   const [savedForLater, setSavedForLater] = useState<boolean>(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
+  const [isPreviewPlaying, setIsPreviewPlaying] = useState<boolean>(false);
+  const [previewVideoError, setPreviewVideoError] = useState<boolean>(false);
+
+  const previewVideo = useMemo(() => getCoursePreviewVideo(course), [course]);
+
+  useEffect(() => {
+    setIsPreviewPlaying(false);
+    setPreviewVideoError(false);
+  }, [course.id]);
 
   // Initialize expanded modules state (all real course modules expanded by default)
   const [expandedModules, setExpandedModules] = useState<Record<string, boolean>>(() => {
@@ -606,24 +617,80 @@ export const CourseDetailsPage: React.FC<CourseDetailsPageProps> = ({
             {/* Main Purchase / Enrollment Card */}
             <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl overflow-hidden shadow-sm">
               
-              {/* Video Thumbnail with Play Button Overlay */}
-              <div 
-                onClick={() => onEnroll(course)}
-                className="relative aspect-video w-full overflow-hidden bg-slate-950 cursor-pointer group"
-              >
-                <img 
-                  src={course.thumbnail} 
-                  alt={course.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90"
-                />
-                <div className="absolute inset-0 bg-black/40 group-hover:bg-black/25 transition-colors flex items-center justify-center">
-                  <div className="w-14 h-14 rounded-full bg-white/90 group-hover:bg-white text-black flex items-center justify-center shadow-lg transition-transform group-hover:scale-110">
-                    <Play className="w-6 h-6 fill-current translate-x-0.5" />
-                  </div>
-                </div>
-                <span className="absolute bottom-3 left-3 px-2 py-1 bg-black/70 backdrop-blur-xs text-white text-[11px] font-semibold rounded-md">
-                  Preview Course
-                </span>
+              {/* Video Thumbnail / Inline Preview Player */}
+              <div className="relative aspect-video w-full overflow-hidden bg-slate-950 group">
+                {isPreviewPlaying && previewVideo ? (
+                  <>
+                    {previewVideoError ? (
+                      <div className="w-full h-full flex flex-col items-center justify-center text-center p-4 bg-slate-950 text-slate-300 space-y-2">
+                        <p className="text-xs font-medium">Preview video could not be loaded.</p>
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setIsPreviewPlaying(false);
+                            setPreviewVideoError(false);
+                          }}
+                          className="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-white text-[11px] font-semibold transition-colors cursor-pointer"
+                        >
+                          Back to thumbnail
+                        </button>
+                      </div>
+                    ) : (
+                      <video
+                        key={previewVideo.videoUrl}
+                        src={previewVideo.videoUrl}
+                        poster={course.thumbnail}
+                        controls
+                        autoPlay
+                        playsInline
+                        preload="metadata"
+                        controlsList="nodownload"
+                        onContextMenu={(e) => e.preventDefault()}
+                        onError={() => setPreviewVideoError(true)}
+                        className="w-full h-full object-contain bg-black"
+                      />
+                    )}
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setIsPreviewPlaying(false);
+                        setPreviewVideoError(false);
+                      }}
+                      aria-label="Close course preview video"
+                      className="absolute top-2.5 right-2.5 z-10 w-8 h-8 rounded-full bg-black/70 hover:bg-black/90 text-white flex items-center justify-center transition-colors cursor-pointer"
+                    >
+                      <X className="w-4 h-4" />
+                    </button>
+                  </>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      if (previewVideo) {
+                        setPreviewVideoError(false);
+                        setIsPreviewPlaying(true);
+                      } else {
+                        onEnroll(course);
+                      }
+                    }}
+                    aria-label={`Preview ${course.title}`}
+                    className="relative w-full h-full block cursor-pointer text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#22C55E]"
+                  >
+                    <img
+                      src={course.thumbnail}
+                      alt={course.title}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90"
+                    />
+                    <div className="absolute inset-0 bg-black/40 group-hover:bg-black/25 transition-colors flex items-center justify-center">
+                      <span className="w-14 h-14 rounded-full bg-white/95 group-hover:bg-[#22C55E] text-black group-hover:text-white flex items-center justify-center shadow-lg transition-all duration-200 group-hover:scale-110">
+                        <Play className="w-6 h-6 fill-current translate-x-0.5" />
+                      </span>
+                    </div>
+                    <span className="absolute bottom-3 left-3 px-2 py-1 bg-black/70 backdrop-blur-xs text-white text-[11px] font-semibold rounded-md">
+                      Preview Course
+                    </span>
+                  </button>
+                )}
               </div>
 
               {/* Price & Action Buttons */}
