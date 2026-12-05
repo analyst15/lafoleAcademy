@@ -1052,18 +1052,27 @@ export const LoginPage: React.FC<LoginPageProps> = ({
       )}
 
       {/* Subtle Footer info */}
-      <footer className="py-6 text-center text-xs text-slate-400 dark:text-slate-500 space-y-1">
+      <footer className="py-6 px-4 text-center text-xs text-slate-400 dark:text-slate-500 space-y-1">
         <div>Lafole Academy • Hoyga Tababarka injineerada Mustaqbalka</div>
-        <div>
-          Website by{' '}
+        <div className="flex items-center justify-center flex-wrap gap-x-3 gap-y-1">
           <a
-            href="https://techninja.co.ke/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-semibold text-slate-600 dark:text-slate-300 hover:text-[#22C55E] dark:hover:text-[#22C55E] transition-colors"
+            href="tel:+252619290900"
+            className="font-medium text-slate-600 dark:text-slate-300 hover:text-[#22C55E] dark:hover:text-[#22C55E] transition-colors no-underline"
           >
-            TechNinja
+            +252 61 9290900
           </a>
+          <span>•</span>
+          <span>
+            Website by{' '}
+            <a
+              href="https://techninja.co.ke/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-slate-600 dark:text-slate-300 hover:text-[#22C55E] dark:hover:text-[#22C55E] transition-colors no-underline"
+            >
+              TechNinja
+            </a>
+          </span>
         </div>
       </footer>
     </div>

@@ -174,7 +174,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   const LOGO_URL = "https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Lafole%2FLogo-02.png?alt=media&token=a877d4d0-4c4e-43f4-bb92-b9cce99580ef";
 
   return (
-    <header className="sticky top-0 z-50 bg-[#F9F9F8] dark:bg-[#0B0F17] transition-colors">
+    <header className="sticky top-0 z-50 w-full bg-[#F9F9F8]/95 dark:bg-[#0B0F17]/95 backdrop-blur-md shadow-2xs transition-colors">
       <div className="border-b border-[#E5E5E3] dark:border-slate-800">
         <div className={`mx-auto ${activeView === 'dashboard' ? 'w-full px-3.5 sm:px-5 lg:px-6' : 'max-w-[1440px] px-4 sm:px-6 lg:px-8 xl:px-10'}`}>
           <div className="flex items-center justify-between h-16 sm:h-[68px]">

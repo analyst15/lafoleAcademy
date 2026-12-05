@@ -36,6 +36,7 @@ import { COUNTRIES, CountryOption } from '../data/countries';
 import { ManualPaymentSection } from './ManualPaymentSection';
 import { PendingVerificationModal, PendingOrderDetails } from './PendingVerificationModal';
 import { getStoredCart, addCourseToCart, clearCart } from '../utils/cartUtils';
+import { CheckoutVideoPreview, CheckoutLockedCurriculum } from './CheckoutCoursePreview';
 
 const getNextOrderRef = (): string => {
   if (typeof window === 'undefined') return 'LA-2026-0001';
@@ -169,6 +170,12 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
   const [isSuccess, setIsSuccess] = useState(false);
   const [isPendingVerificationNotice, setIsPendingVerificationNotice] = useState(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
+  const [isPreviewPlaying, setIsPreviewPlaying] = useState(false);
+
+  // Stop preview playback if switching courses
+  useEffect(() => {
+    setIsPreviewPlaying(false);
+  }, [course.id]);
 
   // Cooldown timer for email resend
   useEffect(() => {
@@ -913,11 +920,44 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
                   ORDER SUMMARY
                 </div>
 
+                {/* Course Video Preview (when in checkout mode /cart?checkout=1) */}
+                {isCheckoutMode && (
+                  <div className="space-y-2.5">
+                    <CheckoutVideoPreview
+                      course={course}
+                      isPlaying={isPreviewPlaying}
+                      onPlay={() => setIsPreviewPlaying(true)}
+                      onClose={() => setIsPreviewPlaying(false)}
+                    />
+                    <div>
+                      <h3 className="text-sm font-bold text-slate-900 dark:text-white leading-snug">
+                        {course.title}
+                      </h3>
+                      <div className="flex items-center space-x-1.5 text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
+                        <Clock className="w-3 h-3 text-slate-400" />
+                        <span>{hours}h 37m • {totalLessons} lessons</span>
+                      </div>
+                    </div>
+                  </div>
+                )}
+
+                {/* Locked Course Curriculum List before price */}
+                {isCheckoutMode && (
+                  <CheckoutLockedCurriculum
+                    course={course}
+                    onPlayPreview={() => setIsPreviewPlaying(true)}
+                    onLockedClick={() => showToast('Complete checkout to unlock this lesson')}
+                  />
+                )}
+
                 {/* Course Title Lines */}
                 <div className="space-y-1.5">
                   {cartDisplayItems.map((item) => (
                     <div key={item.courseId} className="flex items-center justify-between text-xs sm:text-sm text-slate-700 dark:text-slate-300">
-                      <span className="font-medium line-clamp-1 mr-2">{item.title}</span>
+                      <span className="font-medium line-clamp-1 mr-2 flex items-center gap-1.5">
+                        {isCheckoutMode && <Lock className="w-3 h-3 text-slate-400 flex-shrink-0" />}
+                        <span className="truncate">{item.title}</span>
+                      </span>
                       <span className="font-semibold text-slate-900 dark:text-white flex-shrink-0">${(Number(item.price) || 20) * 2}.00</span>
                     </div>
                   ))}
@@ -1690,14 +1730,13 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
                   </span>
                 </div>
 
-                {/* Course Thumbnail */}
-                <div className="aspect-video w-full rounded-xl overflow-hidden bg-slate-950">
-                  <img 
-                    src={course.thumbnail} 
-                    alt={course.title} 
-                    className="w-full h-full object-cover"
-                  />
-                </div>
+                {/* Course Thumbnail / Video Preview */}
+                <CheckoutVideoPreview
+                  course={course}
+                  isPlaying={isPreviewPlaying}
+                  onPlay={() => setIsPreviewPlaying(true)}
+                  onClose={() => setIsPreviewPlaying(false)}
+                />
 
                 {/* Course Title & Lessons */}
                 <div>
@@ -1710,6 +1749,13 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
                   </div>
                 </div>
               </div>
+
+              {/* Locked Course Content List (before Course Price) */}
+              <CheckoutLockedCurriculum
+                course={course}
+                onPlayPreview={() => setIsPreviewPlaying(true)}
+                onLockedClick={() => showToast('Complete checkout to unlock this lesson')}
+              />
 
               {/* Course Price Section */}
               <div className="pt-4 border-t border-slate-100 dark:border-slate-800 space-y-1">

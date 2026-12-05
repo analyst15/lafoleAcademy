@@ -31,7 +31,7 @@ import { getStoredCart, addCourseToCart, removeCourseFromCart, clearCart } from 
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
 import { LatestCoursesSection } from './components/LatestCoursesSection';
-import { CourseCatalog } from './components/CourseCatalog';
+import { SiteFooter, WhatsAppIcon } from './components/SiteFooter';
 import { CatalogPage } from './components/CatalogPage';
 import { BooksPage } from './components/BooksPage';
 import { ContactPage } from './components/ContactPage';
@@ -1071,10 +1071,25 @@ export default function App() {
       
       {/* Toast Notification Alert */}
       {toastMessage && (
-        <div className="fixed bottom-6 right-6 z-50 flex items-center space-x-2 px-4 py-3 bg-slate-950 text-white rounded-2xl shadow-2xl border border-slate-800 animate-slideUp">
+        <div className="fixed bottom-24 right-5 sm:right-6 z-50 flex items-center space-x-2 px-4 py-3 bg-slate-950 text-white rounded-2xl shadow-2xl border border-slate-800 animate-slideUp">
           <Sparkles className="w-4 h-4 text-[#22C55E] flex-shrink-0" />
           <span className="text-xs sm:text-sm font-medium">{toastMessage.text}</span>
         </div>
+      )}
+
+      {/* Floating Sticky WhatsApp Chat Button (Bottom Right) */}
+      {activeView !== 'admin' && (
+        <a
+          href="https://wa.me/252619290900"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Chat on WhatsApp (+252 61 9290900)"
+          title="Chat on WhatsApp (+252 61 9290900)"
+          className="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-40 inline-flex items-center justify-center gap-2.5 px-4 py-3.5 sm:px-5 sm:py-3.5 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white text-sm font-bold shadow-lg shadow-[#25D366]/35 hover:shadow-xl hover:shadow-[#25D366]/45 transition-all duration-200 hover:scale-105 active:scale-95 no-underline"
+        >
+          <WhatsAppIcon className="w-6 h-6 sm:w-7 sm:h-7 flex-shrink-0" />
+          <span className="hidden sm:inline whitespace-nowrap">Chat on WhatsApp</span>
+        </a>
       )}
 
       {/* Global Quick Navigation Bar (Reference Navbar with Lafole Academy Logo) */}
@@ -1135,50 +1150,12 @@ export default function App() {
             onOpenFullCatalog={() => navigateTo('catalog')}
           />
 
-          {/* Interactive Course Catalog Section */}
-          <CourseCatalog
-            courses={courses}
-            activeCourse={activeCourse}
-            onSelectCourse={navigateToCourse}
-            onStartCourse={navigateToCourse}
-            onEnrollCourse={navigateToCheckout}
-            courseProgress={courseProgress}
-            lessonProgressMap={lessonProgressMap}
+          <SiteFooter
+            links={[
+              { label: 'Courses', onClick: () => navigateTo('catalog') },
+              { label: 'Contact', onClick: () => navigateTo('contact') }
+            ]}
           />
-
-          {/* Footer Note */}
-          <footer className="mt-auto border-t border-slate-200 dark:border-slate-800 py-8 bg-white dark:bg-slate-900/50">
-            <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 dark:text-slate-400 gap-4">
-              <div className="flex items-center space-x-2 sm:space-x-3 flex-wrap gap-y-1">
-                <span className="font-bold text-slate-800 dark:text-slate-200">Lafole Academy</span>
-                <span>•</span>
-                <span>Hoyga Tababarka injineerada Mustaqbalka</span>
-                <span>•</span>
-                <span>
-                  Website by{' '}
-                  <a
-                    href="https://techninja.co.ke/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-semibold text-slate-700 dark:text-slate-300 hover:text-[#22C55E] dark:hover:text-[#22C55E] transition-colors"
-                  >
-                    TechNinja
-                  </a>
-                </span>
-              </div>
-              <div className="flex items-center space-x-4">
-                <button onClick={() => navigateTo('catalog')} className="hover:text-[#22C55E]">
-                  Courses
-                </button>
-                <button onClick={() => navigateTo('progress')} className="hover:text-[#22C55E]">
-                  Progress Tracker
-                </button>
-                <button onClick={() => navigateTo('contact')} className="hover:text-[#22C55E]">
-                  Contact
-                </button>
-              </div>
-            </div>
-          </footer>
         </main>
       )}
 
@@ -1200,38 +1177,13 @@ export default function App() {
             }}
             onBackToHome={() => navigateTo('home')}
           />
-          <footer className="mt-auto border-t border-slate-200 dark:border-slate-800 py-8 bg-white dark:bg-slate-900/50">
-            <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 dark:text-slate-400 gap-4">
-              <div className="flex items-center space-x-2 sm:space-x-3 flex-wrap gap-y-1">
-                <span className="font-bold text-slate-800 dark:text-slate-200">Lafole Academy</span>
-                <span>•</span>
-                <span>Hoyga Tababarka injineerada Mustaqbalka</span>
-                <span>•</span>
-                <span>
-                  Website by{' '}
-                  <a
-                    href="https://techninja.co.ke/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-semibold text-slate-700 dark:text-slate-300 hover:text-[#22C55E] dark:hover:text-[#22C55E] transition-colors"
-                  >
-                    TechNinja
-                  </a>
-                </span>
-              </div>
-              <div className="flex items-center space-x-4">
-                <button onClick={() => navigateTo('home')} className="hover:text-[#22C55E]">
-                  Home
-                </button>
-                <button onClick={() => navigateTo('books')} className="hover:text-[#22C55E]">
-                  Books & Manuals
-                </button>
-                <button onClick={() => navigateTo('progress')} className="hover:text-[#22C55E]">
-                  Progress Tracker
-                </button>
-              </div>
-            </div>
-          </footer>
+          <SiteFooter
+            links={[
+              { label: 'Home', onClick: () => navigateTo('home') },
+              { label: 'Books & Manuals', onClick: () => navigateTo('books') },
+              { label: 'Contact', onClick: () => navigateTo('contact') }
+            ]}
+          />
         </div>
       )}
 
@@ -1259,41 +1211,14 @@ export default function App() {
             onBackToCatalog={() => navigateTo('catalog')}
             onBackToHome={() => navigateTo('home')}
           />
-          <footer className="mt-auto border-t border-slate-200 dark:border-slate-800 py-8 bg-white dark:bg-slate-900/50">
-            <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 dark:text-slate-400 gap-4">
-              <div className="flex items-center space-x-2 sm:space-x-3 flex-wrap gap-y-1">
-                <span className="font-bold text-slate-800 dark:text-slate-200">Lafole Academy</span>
-                <span>•</span>
-                <span>Hoyga Tababarka injineerada Mustaqbalka</span>
-                <span>•</span>
-                <span>
-                  Website by{' '}
-                  <a
-                    href="https://techninja.co.ke/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-semibold text-slate-700 dark:text-slate-300 hover:text-[#22C55E] dark:hover:text-[#22C55E] transition-colors"
-                  >
-                    TechNinja
-                  </a>
-                </span>
-              </div>
-              <div className="flex items-center space-x-4">
-                <button onClick={() => navigateTo('home')} className="hover:text-[#22C55E]">
-                  Home
-                </button>
-                <button onClick={() => navigateTo('catalog')} className="hover:text-[#22C55E]">
-                  All Courses
-                </button>
-                <button onClick={() => navigateTo('books')} className="hover:text-[#22C55E]">
-                  Books & Manuals
-                </button>
-                <button onClick={() => navigateTo('progress')} className="hover:text-[#22C55E]">
-                  Progress Tracker
-                </button>
-              </div>
-            </div>
-          </footer>
+          <SiteFooter
+            links={[
+              { label: 'Home', onClick: () => navigateTo('home') },
+              { label: 'All Courses', onClick: () => navigateTo('catalog') },
+              { label: 'Books & Manuals', onClick: () => navigateTo('books') },
+              { label: 'Contact', onClick: () => navigateTo('contact') }
+            ]}
+          />
         </div>
       )}
 
@@ -1317,41 +1242,14 @@ export default function App() {
             isCheckoutMode={isCheckoutMode}
             onToggleCheckoutMode={(chk) => navigateToCart(chk, activeCourse)}
           />
-          <footer className="mt-auto border-t border-slate-200 dark:border-slate-800 py-8 bg-white dark:bg-slate-900/50">
-            <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 dark:text-slate-400 gap-4">
-              <div className="flex items-center space-x-2 sm:space-x-3 flex-wrap gap-y-1">
-                <span className="font-bold text-slate-800 dark:text-slate-200">Lafole Academy</span>
-                <span>•</span>
-                <span>Hoyga Tababarka injineerada Mustaqbalka</span>
-                <span>•</span>
-                <span>
-                  Website by{' '}
-                  <a
-                    href="https://techninja.co.ke/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-semibold text-slate-700 dark:text-slate-300 hover:text-[#22C55E] dark:hover:text-[#22C55E] transition-colors"
-                  >
-                    TechNinja
-                  </a>
-                </span>
-              </div>
-              <div className="flex items-center space-x-4">
-                <button onClick={() => navigateTo('home')} className="hover:text-[#22C55E]">
-                  Home
-                </button>
-                <button onClick={() => navigateTo('catalog')} className="hover:text-[#22C55E]">
-                  All Courses
-                </button>
-                <button onClick={() => navigateTo('books')} className="hover:text-[#22C55E]">
-                  Books & Manuals
-                </button>
-                <button onClick={() => navigateTo('progress')} className="hover:text-[#22C55E]">
-                  Progress Tracker
-                </button>
-              </div>
-            </div>
-          </footer>
+          <SiteFooter
+            links={[
+              { label: 'Home', onClick: () => navigateTo('home') },
+              { label: 'All Courses', onClick: () => navigateTo('catalog') },
+              { label: 'Books & Manuals', onClick: () => navigateTo('books') },
+              { label: 'Contact', onClick: () => navigateTo('contact') }
+            ]}
+          />
         </div>
       )}
 
@@ -1394,41 +1292,13 @@ export default function App() {
             onBackToHome={() => navigateTo('home')}
             onExploreCourses={() => navigateTo('catalog')}
           />
-          <footer className="mt-auto border-t border-slate-200 dark:border-slate-800 py-8 bg-white dark:bg-slate-900/50">
-            <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 dark:text-slate-400 gap-4">
-              <div className="flex items-center space-x-2 sm:space-x-3 flex-wrap gap-y-1">
-                <span className="font-bold text-slate-800 dark:text-slate-200">Lafole Academy</span>
-                <span>•</span>
-                <span>Hoyga Tababarka injineerada Mustaqbalka</span>
-                <span>•</span>
-                <span>
-                  Website by{' '}
-                  <a
-                    href="https://techninja.co.ke/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-semibold text-slate-700 dark:text-slate-300 hover:text-[#22C55E] dark:hover:text-[#22C55E] transition-colors"
-                  >
-                    TechNinja
-                  </a>
-                </span>
-              </div>
-              <div className="flex items-center space-x-4">
-                <button onClick={() => navigateTo('home')} className="hover:text-[#22C55E]">
-                  Home
-                </button>
-                <button onClick={() => navigateTo('catalog')} className="hover:text-[#22C55E]">
-                  Course Catalog
-                </button>
-                <button onClick={() => navigateTo('progress')} className="hover:text-[#22C55E]">
-                  Progress Tracker
-                </button>
-                <button onClick={() => navigateTo('contact')} className="hover:text-[#22C55E]">
-                  Contact
-                </button>
-              </div>
-            </div>
-          </footer>
+          <SiteFooter
+            links={[
+              { label: 'Home', onClick: () => navigateTo('home') },
+              { label: 'Course Catalog', onClick: () => navigateTo('catalog') },
+              { label: 'Contact', onClick: () => navigateTo('contact') }
+            ]}
+          />
         </div>
       )}
 
@@ -1439,41 +1309,14 @@ export default function App() {
             onBackToHome={() => navigateTo('home')}
             onExploreCourses={() => navigateTo('catalog')}
           />
-          <footer className="mt-auto border-t border-slate-200 dark:border-slate-800 py-8 bg-white dark:bg-slate-900/50">
-            <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 dark:text-slate-400 gap-4">
-              <div className="flex items-center space-x-2 sm:space-x-3 flex-wrap gap-y-1">
-                <span className="font-bold text-slate-800 dark:text-slate-200">Lafole Academy</span>
-                <span>•</span>
-                <span>Hoyga Tababarka injineerada Mustaqbalka</span>
-                <span>•</span>
-                <span>
-                  Website by{' '}
-                  <a
-                    href="https://techninja.co.ke/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-semibold text-slate-700 dark:text-slate-300 hover:text-[#22C55E] dark:hover:text-[#22C55E] transition-colors"
-                  >
-                    TechNinja
-                  </a>
-                </span>
-              </div>
-              <div className="flex items-center space-x-4">
-                <button onClick={() => navigateTo('home')} className="hover:text-[#22C55E]">
-                  Home
-                </button>
-                <button onClick={() => navigateTo('catalog')} className="hover:text-[#22C55E]">
-                  Course Catalog
-                </button>
-                <button onClick={() => navigateTo('books')} className="hover:text-[#22C55E]">
-                  Books &amp; Manuals
-                </button>
-                <button onClick={() => navigateTo('contact')} className="hover:text-[#22C55E] text-[#22C55E] font-semibold">
-                  Contact
-                </button>
-              </div>
-            </div>
-          </footer>
+          <SiteFooter
+            links={[
+              { label: 'Home', onClick: () => navigateTo('home') },
+              { label: 'Course Catalog', onClick: () => navigateTo('catalog') },
+              { label: 'Books & Manuals', onClick: () => navigateTo('books') },
+              { label: 'Contact', onClick: () => navigateTo('contact'), active: true }
+            ]}
+          />
         </div>
       )}
 
