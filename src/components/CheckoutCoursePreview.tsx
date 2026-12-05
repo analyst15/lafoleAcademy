@@ -1,20 +1,65 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { ChevronDown, Lock, Play, X } from 'lucide-react';
-import { Course, Lesson } from '../types';
+import { Course } from '../types';
 
-export interface PreviewLessonInfo {
-  lesson: Lesson;
+export interface PreviewVideoInfo {
+  title: string;
   videoUrl: string;
+  lessonId?: string;
 }
 
-export function getCoursePreviewLesson(course: Course): PreviewLessonInfo | null {
-  if (!course?.modules?.length) return null;
+const DEDICATED_COURSE_PREVIEW_VIDEOS: Record<string, string> = {
+  'course-english-beginners-a1-a2':
+    'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FVideo%20Thumbnails%2FVideo%20Thumbnail%201.mp4?alt=media&token=8e5186ec-ba60-4b9e-9883-b87242bd9278',
+  'course-english-for-beginners':
+    'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FVideo%20Thumbnails%2FVideo%20Thumbnail%202.mp4?alt=media&token=515d8769-80bb-45b8-87fd-542d6f1a209e',
+  'course-english-advanced-c1-c2':
+    'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FVideo%20Thumbnails%2FVideo%20Thumbnail%203.mp4?alt=media&token=ecd43953-ce57-4d12-be37-e404a1c17d10',
+};
+
+export function getCoursePreviewVideo(course: Course): PreviewVideoInfo | null {
+  if (!course) return null;
+
+  const dedicatedUrl = DEDICATED_COURSE_PREVIEW_VIDEOS[course.id];
+  if (dedicatedUrl) {
+    return {
+      title: `${course.title} — Course Preview`,
+      videoUrl: dedicatedUrl,
+    };
+  }
+
+  // Title-based fallback in case a course record has a different Firestore ID
+  const lowerTitle = (course.title || '').toLowerCase();
+  if (lowerTitle.includes('beginner') && lowerTitle.includes('a1')) {
+    return {
+      title: `${course.title} — Course Preview`,
+      videoUrl: DEDICATED_COURSE_PREVIEW_VIDEOS['course-english-beginners-a1-a2'],
+    };
+  }
+  if (lowerTitle.includes('intermediate')) {
+    return {
+      title: `${course.title} — Course Preview`,
+      videoUrl: DEDICATED_COURSE_PREVIEW_VIDEOS['course-english-for-beginners'],
+    };
+  }
+  if (lowerTitle.includes('advanced')) {
+    return {
+      title: `${course.title} — Course Preview`,
+      videoUrl: DEDICATED_COURSE_PREVIEW_VIDEOS['course-english-advanced-c1-c2'],
+    };
+  }
+
+  if (!course.modules?.length) return null;
   for (const mod of course.modules) {
     if (!mod.lessons?.length) continue;
     for (const lesson of mod.lessons) {
       const url = lesson.videoUrl?.trim() || lesson.videoSources?.[0]?.url?.trim();
       if (url) {
-        return { lesson, videoUrl: url };
+        return {
+          title: lesson.title,
+          videoUrl: url,
+          lessonId: lesson.id,
+        };
       }
     }
   }
@@ -54,7 +99,7 @@ export const CheckoutVideoPreview: React.FC<CheckoutVideoPreviewProps> = ({
   onPlay,
   onClose,
 }) => {
-  const preview = useMemo(() => getCoursePreviewLesson(course), [course]);
+  const preview = useMemo(() => getCoursePreviewVideo(course), [course]);
   const [videoError, setVideoError] = useState(false);
 
   useEffect(() => {
@@ -71,7 +116,7 @@ export const CheckoutVideoPreview: React.FC<CheckoutVideoPreviewProps> = ({
             {youtubeEmbed ? (
               <iframe
                 src={youtubeEmbed}
-                title={`Preview: ${preview.lesson.title}`}
+                title={`Preview: ${preview.title}`}
                 className="w-full h-full border-0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
@@ -141,7 +186,7 @@ export const CheckoutVideoPreview: React.FC<CheckoutVideoPreviewProps> = ({
       {isPlaying && preview && (
         <div className="flex items-center justify-between gap-2 text-[11px] text-slate-500 dark:text-slate-400">
           <span className="truncate">
-            <span className="font-semibold text-[#22C55E]">Free preview:</span> {preview.lesson.title}
+            <span className="font-semibold text-[#22C55E]">Free preview:</span> {preview.title}
           </span>
         </div>
       )}
@@ -165,7 +210,7 @@ export const CheckoutLockedCurriculum: React.FC<CheckoutLockedCurriculumProps> =
     () => modules.reduce((acc, m) => acc + (m.lessons?.length || 0), 0) || course.totalLessonsCount || 0,
     [modules, course.totalLessonsCount]
   );
-  const previewLessonId = useMemo(() => getCoursePreviewLesson(course)?.lesson.id, [course]);
+  const previewLessonId = useMemo(() => getCoursePreviewVideo(course)?.lessonId, [course]);
 
   // Keep modules collapsed by default until clicked by the student
   const [expandedModules, setExpandedModules] = useState<Record<string, boolean>>({});
