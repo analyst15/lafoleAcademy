@@ -2457,13 +2457,24 @@ export async function getLiveCoursesFromFirestore(): Promise<Course[]> {
     const existingModIds = new Set(filteredExistingModules.map(m => m.id));
     const missingDefaultModules = (defaultCourse.modules || []).filter(m => !existingModIds.has(m.id));
 
-    if (removedMovedModules || missingDefaultModules.length > 0) {
+    const needsPriceUpdate =
+      typeof defaultCourse.price === 'number' &&
+      existing.price !== defaultCourse.price &&
+      (existing.price === 25 || existing.price === 20 || existing.price == null);
+
+    if (removedMovedModules || missingDefaultModules.length > 0 || needsPriceUpdate) {
       const mergedModules = [...filteredExistingModules, ...missingDefaultModules];
       const mergedLessonCount = mergedModules.reduce((acc, m) => acc + (m.lessons?.length || 0), 0);
+      const nextPrice = needsPriceUpdate ? defaultCourse.price : existing.price;
+      const nextOriginalPrice = needsPriceUpdate
+        ? (defaultCourse.originalPrice ?? (typeof defaultCourse.price === 'number' ? defaultCourse.price * 2 : existing.originalPrice))
+        : existing.originalPrice;
       const mergedCourse: Course = {
         ...existing,
         modules: mergedModules,
         totalLessonsCount: mergedLessonCount,
+        price: nextPrice,
+        originalPrice: nextOriginalPrice,
         description: defaultCourse.description || existing.description,
         estimatedHours: defaultCourse.estimatedHours || existing.estimatedHours,
         tags: defaultCourse.tags || existing.tags,
@@ -2472,15 +2483,22 @@ export async function getLiveCoursesFromFirestore(): Promise<Course[]> {
       coursesMap.set(defaultCourse.id, mergedCourse);
 
       if (firestoreCourseIds.has(defaultCourse.id)) {
-        setDoc(doc(db, 'courses', defaultCourse.id), {
-          modules: mergedModules,
-          totalLessonsCount: mergedLessonCount,
-          description: mergedCourse.description,
-          estimatedHours: mergedCourse.estimatedHours,
-          tags: mergedCourse.tags || [],
+        const updatePayload: Record<string, unknown> = {
           updatedAt: mergedCourse.updatedAt
-        }, { merge: true }).catch(err => {
-          console.warn("Could not sync built-in modules to Firestore:", err);
+        };
+        if (removedMovedModules || missingDefaultModules.length > 0) {
+          updatePayload.modules = mergedModules;
+          updatePayload.totalLessonsCount = mergedLessonCount;
+          updatePayload.description = mergedCourse.description;
+          updatePayload.estimatedHours = mergedCourse.estimatedHours;
+          updatePayload.tags = mergedCourse.tags || [];
+        }
+        if (needsPriceUpdate) {
+          updatePayload.price = nextPrice;
+          updatePayload.originalPrice = nextOriginalPrice;
+        }
+        setDoc(doc(db, 'courses', defaultCourse.id), updatePayload, { merge: true }).catch(err => {
+          console.warn("Could not sync built-in course updates to Firestore:", err);
         });
       }
     }
@@ -2528,8 +2546,8 @@ export async function saveCourseToFirestore(course: Partial<Course>): Promise<{ 
     estimatedHours: Number(course.estimatedHours) || existingDefault?.estimatedHours || 12,
     updatedAt: new Date().toISOString().split('T')[0],
     tags: Array.isArray(course.tags) && course.tags.length > 0 ? course.tags : [course.title || 'Course', course.category || 'Academy'],
-    price: typeof course.price === 'number' ? course.price : 25,
-    originalPrice: typeof course.originalPrice === 'number' ? course.originalPrice : (typeof course.price === 'number' ? course.price * 2 : 50),
+    price: typeof course.price === 'number' ? course.price : 10,
+    originalPrice: typeof course.originalPrice === 'number' ? course.originalPrice : (typeof course.price === 'number' ? course.price * 2 : 20),
     discountPercent: typeof course.discountPercent === 'number' ? course.discountPercent : 50,
     totalLessonsCount: typeof course.totalLessonsCount === 'number' ? course.totalLessonsCount : (existingDefault?.totalLessonsCount || 24),
     resources: course.resources || existingDefault?.resources || [],

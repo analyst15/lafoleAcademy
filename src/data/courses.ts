@@ -18,8 +18,8 @@ export const INITIAL_COURSES: Course[] = [
     estimatedHours: 29,
     updatedAt: '2026-12-02',
     tags: ['English Beginners Level (A1-A2)', 'Beginner English', 'A1-A2', 'English Primary One', 'Numbers', 'Administrative', 'Demonstrative', 'Basic Grammar', 'Essential Words', 'English Vocabulary Series', 'Vocabulary', 'Grammar', 'Speaking', 'ESL'],
-    price: 25,
-    originalPrice: 50,
+    price: 10,
+    originalPrice: 20,
     discountPercent: 50,
     totalLessonsCount: 129,
     resources: [
@@ -2058,8 +2058,8 @@ export const INITIAL_COURSES: Course[] = [
     estimatedHours: 14,
     updatedAt: '2026-12-02',
     tags: ['English Intermediate Level (B1 - B2)', 'Intermediate English', 'B1-B2', 'Vocabularies', 'Sentence Daily Use', 'Vocabulary', 'Pronunciation', 'Speaking', 'ESL', 'Conversation'],
-    price: 25,
-    originalPrice: 50,
+    price: 10,
+    originalPrice: 20,
     discountPercent: 50,
     totalLessonsCount: 51,
     modules: [
@@ -2941,8 +2941,8 @@ export const INITIAL_COURSES: Course[] = [
     estimatedHours: 32,
     updatedAt: '2026-12-04',
     tags: ['English Advanced Level (C1 - C2)', 'Advanced English', 'C1-C2', 'English Vocabularies in Use', 'Essential English Vocabularies', 'Grammar A1', 'Grammar', 'Vocabulary', 'Speaking & Pronunciation', 'Conversational English', 'Business English', 'ESL'],
-    price: 25,
-    originalPrice: 50,
+    price: 10,
+    originalPrice: 20,
     discountPercent: 50,
     totalLessonsCount: 159,
     resources: [

@@ -208,8 +208,8 @@ export const CourseDetailsPage: React.FC<CourseDetailsPageProps> = ({
     .slice(0, 2)
     .toUpperCase();
 
-  const price = course.price || 20;
-  const originalPrice = course.originalPrice || 40;
+  const price = course.price || 10;
+  const originalPrice = course.originalPrice || 20;
   const hours = course.estimatedHours || 14;
 
   return (

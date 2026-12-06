@@ -91,15 +91,25 @@ export function addCourseToCart(
       ? courseOrItem.id 
       : `course-${Date.now()}`;
 
-  const exists = currentItems.some(i => i.courseId === id);
-  if (exists) {
+  const resolvedPrice =
+    typeof courseOrItem.price === 'number' && courseOrItem.price > 0 ? courseOrItem.price : 10.0;
+
+  const existingIndex = currentItems.findIndex(i => i.courseId === id);
+  if (existingIndex !== -1) {
+    if (currentItems[existingIndex].price !== resolvedPrice) {
+      const synced = currentItems.map((item, idx) =>
+        idx === existingIndex ? { ...item, price: resolvedPrice } : item
+      );
+      saveCart(synced);
+      return synced;
+    }
     return currentItems;
   }
 
   const newItem: CartItem = {
     courseId: id,
     title: courseOrItem.title || 'Enrolled Course Track',
-    price: typeof courseOrItem.price === 'number' && courseOrItem.price > 0 ? courseOrItem.price : 20.0,
+    price: resolvedPrice,
     thumbnail: courseOrItem.thumbnail || 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=200&auto=format&fit=crop&q=80',
     category: 'category' in courseOrItem ? courseOrItem.category : 'Certification'
   };

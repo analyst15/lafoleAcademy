@@ -190,8 +190,9 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
   useEffect(() => {
     if (course) {
       const current = getStoredCart();
-      const alreadyInCart = current.some((item) => item.courseId === course.id);
-      if (!alreadyInCart) {
+      const existing = current.find((item) => item.courseId === course.id);
+      const expectedPrice = typeof course.price === 'number' && course.price > 0 ? course.price : 10;
+      if (!existing || existing.price !== expectedPrice) {
         const updated = addCourseToCart(course);
         if (onCartUpdate) {
           onCartUpdate(updated);
@@ -208,14 +209,14 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
     return [{
       courseId: course.id,
       title: course.title,
-      price: course.price || 20,
+      price: course.price || 10,
       thumbnail: course.thumbnail,
       category: course.category
     }];
   }, [cartItems, course]);
 
   const itemsCount = cartDisplayItems.length;
-  const currentTotalBeforePromo = cartDisplayItems.reduce((acc, item) => acc + (Number(item.price) || 20), 0);
+  const currentTotalBeforePromo = cartDisplayItems.reduce((acc, item) => acc + (Number(item.price) || 10), 0);
   const originalPriceSum = currentTotalBeforePromo * 2;
   const saleDiscount = originalPriceSum - currentTotalBeforePromo;
   const price = currentTotalBeforePromo;
@@ -227,7 +228,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
   // Sync amountPaid with finalPrice
   useEffect(() => {
     if (finalPrice > 0) {
-      setAmountPaid((prev) => (!prev || prev === '0' || prev === '20' || prev === '25' ? String(finalPrice) : prev));
+      setAmountPaid((prev) => (!prev || prev === '0' || prev === '10' || prev === '20' || prev === '25' ? String(finalPrice) : prev));
     }
   }, [finalPrice]);
 
@@ -845,7 +846,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
                   </div>
                 ) : (
                   cartDisplayItems.map((item) => {
-                    const itemPrice = Number(item.price) || 20;
+                    const itemPrice = Number(item.price) || 10;
                     const itemOriginal = itemPrice * 2;
                     return (
                       <div
@@ -958,7 +959,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
                         {isCheckoutMode && <Lock className="w-3 h-3 text-slate-400 flex-shrink-0" />}
                         <span className="truncate">{item.title}</span>
                       </span>
-                      <span className="font-semibold text-slate-900 dark:text-white flex-shrink-0">${(Number(item.price) || 20) * 2}.00</span>
+                      <span className="font-semibold text-slate-900 dark:text-white flex-shrink-0">${(Number(item.price) || 10) * 2}.00</span>
                     </div>
                   ))}
                 </div>

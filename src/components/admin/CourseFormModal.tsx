@@ -66,8 +66,8 @@ export const CourseFormModal: React.FC<CourseFormModalProps> = ({
   const [category, setCategory] = useState(CATEGORY_OPTIONS[0]);
   const [customCategory, setCustomCategory] = useState('');
   const [level, setLevel] = useState<'Beginner' | 'Intermediate' | 'Advanced'>('Beginner');
-  const [price, setPrice] = useState('25');
-  const [originalPrice, setOriginalPrice] = useState('50');
+  const [price, setPrice] = useState('10');
+  const [originalPrice, setOriginalPrice] = useState('20');
   const [estimatedHours, setEstimatedHours] = useState('14');
   const [totalLessonsCount, setTotalLessonsCount] = useState('24');
   const [thumbnail, setThumbnail] = useState(PRESET_THUMBNAILS[0]);
@@ -91,8 +91,8 @@ export const CourseFormModal: React.FC<CourseFormModalProps> = ({
         setCustomCategory(initialCourse.category || '');
       }
       setLevel(initialCourse.level || 'Beginner');
-      setPrice(String(initialCourse.price ?? 25));
-      setOriginalPrice(String(initialCourse.originalPrice ?? 50));
+      setPrice(String(initialCourse.price ?? 10));
+      setOriginalPrice(String(initialCourse.originalPrice ?? 20));
       setEstimatedHours(String(initialCourse.estimatedHours ?? 14));
       setTotalLessonsCount(String(initialCourse.totalLessonsCount ?? 24));
       setThumbnail(initialCourse.thumbnail || PRESET_THUMBNAILS[0]);
@@ -107,8 +107,8 @@ export const CourseFormModal: React.FC<CourseFormModalProps> = ({
       setCategory(CATEGORY_OPTIONS[0]);
       setCustomCategory('');
       setLevel('Beginner');
-      setPrice('25');
-      setOriginalPrice('50');
+      setPrice('10');
+      setOriginalPrice('20');
       setEstimatedHours('14');
       setTotalLessonsCount('24');
       setThumbnail(PRESET_THUMBNAILS[0]);
