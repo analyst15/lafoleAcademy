@@ -1944,7 +1944,7 @@ export async function getAdminPayments(): Promise<PaymentTableRecord[]> {
               student_name: d.fullName || 'Student',
               student_email: d.email || 'student@lafole.so',
               course_id: d.courseId || 'english-a1',
-              course_title: d.courseTitle || 'English Beginners Level (A1-A2)',
+              course_title: d.courseTitle || 'English Grammar Course for Beginners',
               amount: amt,
               currency: 'USD',
               payment_method: d.manualCurrency || d.paymentMethod || 'EVC Plus',
@@ -2457,27 +2457,41 @@ export async function getLiveCoursesFromFirestore(): Promise<Course[]> {
     const existingModIds = new Set(filteredExistingModules.map(m => m.id));
     const missingDefaultModules = (defaultCourse.modules || []).filter(m => !existingModIds.has(m.id));
 
+    const legacyTitlesByCourseId: Record<string, string[]> = {
+      'course-english-beginners-a1-a2': ['English Beginners Level (A1-A2)'],
+      'course-english-for-beginners': ['English Intermediate Level (B1 - B2)'],
+      'course-english-advanced-c1-c2': ['English Advanced Level (C1 - C2)'],
+    };
+    const needsTitleUpdate =
+      existing.title !== defaultCourse.title &&
+      (legacyTitlesByCourseId[defaultCourse.id]?.includes(existing.title) ?? false);
+
     const needsPriceUpdate =
       typeof defaultCourse.price === 'number' &&
       existing.price !== defaultCourse.price &&
       (existing.price === 25 || existing.price === 20 || existing.price == null);
 
-    if (removedMovedModules || missingDefaultModules.length > 0 || needsPriceUpdate) {
+    if (removedMovedModules || missingDefaultModules.length > 0 || needsPriceUpdate || needsTitleUpdate) {
       const mergedModules = [...filteredExistingModules, ...missingDefaultModules];
       const mergedLessonCount = mergedModules.reduce((acc, m) => acc + (m.lessons?.length || 0), 0);
       const nextPrice = needsPriceUpdate ? defaultCourse.price : existing.price;
       const nextOriginalPrice = needsPriceUpdate
         ? (defaultCourse.originalPrice ?? (typeof defaultCourse.price === 'number' ? defaultCourse.price * 2 : existing.originalPrice))
         : existing.originalPrice;
+      const nextTitle = needsTitleUpdate ? defaultCourse.title : existing.title;
+      const nextTags = (removedMovedModules || missingDefaultModules.length > 0 || needsTitleUpdate)
+        ? (defaultCourse.tags || existing.tags)
+        : existing.tags;
       const mergedCourse: Course = {
         ...existing,
+        title: nextTitle,
         modules: mergedModules,
         totalLessonsCount: mergedLessonCount,
         price: nextPrice,
         originalPrice: nextOriginalPrice,
         description: defaultCourse.description || existing.description,
         estimatedHours: defaultCourse.estimatedHours || existing.estimatedHours,
-        tags: defaultCourse.tags || existing.tags,
+        tags: nextTags,
         updatedAt: defaultCourse.updatedAt || existing.updatedAt
       };
       coursesMap.set(defaultCourse.id, mergedCourse);
@@ -2491,7 +2505,11 @@ export async function getLiveCoursesFromFirestore(): Promise<Course[]> {
           updatePayload.totalLessonsCount = mergedLessonCount;
           updatePayload.description = mergedCourse.description;
           updatePayload.estimatedHours = mergedCourse.estimatedHours;
-          updatePayload.tags = mergedCourse.tags || [];
+          updatePayload.tags = nextTags || [];
+        }
+        if (needsTitleUpdate) {
+          updatePayload.title = nextTitle;
+          updatePayload.tags = nextTags || [];
         }
         if (needsPriceUpdate) {
           updatePayload.price = nextPrice;

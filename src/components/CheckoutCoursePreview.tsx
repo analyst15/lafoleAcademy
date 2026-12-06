@@ -30,13 +30,13 @@ export function getCoursePreviewVideo(course: Course): PreviewVideoInfo | null {
 
   // Title-based fallback in case a course record has a different Firestore ID
   const lowerTitle = (course.title || '').toLowerCase();
-  if (lowerTitle.includes('beginner') && lowerTitle.includes('a1')) {
+  if (lowerTitle.includes('grammar course for beginners') || (lowerTitle.includes('beginner') && lowerTitle.includes('a1'))) {
     return {
       title: `${course.title} — Course Preview`,
       videoUrl: DEDICATED_COURSE_PREVIEW_VIDEOS['course-english-beginners-a1-a2'],
     };
   }
-  if (lowerTitle.includes('intermediate')) {
+  if (lowerTitle.includes('vocabularies for beginner') || (lowerTitle.includes('intermediate') && !lowerTitle.includes('advanced'))) {
     return {
       title: `${course.title} — Course Preview`,
       videoUrl: DEDICATED_COURSE_PREVIEW_VIDEOS['course-english-for-beginners'],

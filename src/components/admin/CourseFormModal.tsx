@@ -231,7 +231,7 @@ export const CourseFormModal: React.FC<CourseFormModalProps> = ({
               required
               value={title}
               onChange={(e) => setTitle(e.target.value)}
-              placeholder="e.g. English Beginners Level (A1-A2)"
+              placeholder="e.g. English Grammar Course for Beginners"
               className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
             />
           </div>

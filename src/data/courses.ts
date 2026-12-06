@@ -3,7 +3,7 @@ import { Course, CohortStudentProgress, StudentProfile } from '../types';
 export const INITIAL_COURSES: Course[] = [
   {
     id: 'course-english-beginners-a1-a2',
-    title: 'English Beginners Level (A1-A2)',
+    title: 'English Grammar Course for Beginners',
     subtitle: 'Master Everyday English Fundamentals, Core Vocabulary & Conversational Fluency',
     description: 'A comprehensive foundational English course specifically designed for beginner language learners (A1-A2). Features 6 complete modules: English Primary One, Numbers, Administrative, Demonstrative, Basic Grammar & Essential Words, and English Vocabulary Series (70 topic-based video lessons), covering school, daily life, numerical fluency, demonstratives, negatives, core grammar, and up to 4,000 essential English words, accompanied by official course notes and study guides.',
     category: 'English for Beginners',
@@ -17,7 +17,7 @@ export const INITIAL_COURSES: Course[] = [
     thumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc',
     estimatedHours: 29,
     updatedAt: '2026-12-02',
-    tags: ['English Beginners Level (A1-A2)', 'Beginner English', 'A1-A2', 'English Primary One', 'Numbers', 'Administrative', 'Demonstrative', 'Basic Grammar', 'Essential Words', 'English Vocabulary Series', 'Vocabulary', 'Grammar', 'Speaking', 'ESL'],
+    tags: ['English Grammar Course for Beginners', 'Beginner English', 'A1-A2', 'English Primary One', 'Numbers', 'Administrative', 'Demonstrative', 'Basic Grammar', 'Essential Words', 'English Vocabulary Series', 'Vocabulary', 'Grammar', 'Speaking', 'ESL'],
     price: 10,
     originalPrice: 20,
     discountPercent: 50,
@@ -2043,7 +2043,7 @@ export const INITIAL_COURSES: Course[] = [
   },
   {
     id: 'course-english-for-beginners',
-    title: 'English Intermediate Level (B1 - B2)',
+    title: 'Vocabularies for Beginner Level',
     subtitle: 'Master Intermediate English, Expansive Vocabularies & Conversational Fluency (B1 - B2)',
     description: 'A comprehensive B1–B2 intermediate English course designed to elevate your fluency and linguistic precision. Features 2 complete modules: "Vocabularies" (27 lessons & quiz) and "Sentence Daily Use" (23 practical video lessons) covering conversational words, collocations, pronunciation, and real-life everyday sentence structures.',
     category: 'Intermediate English',
@@ -2057,7 +2057,7 @@ export const INITIAL_COURSES: Course[] = [
     thumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F2.png?alt=media&token=71e51679-92f7-4bed-beb3-5fe7f6daa51c',
     estimatedHours: 14,
     updatedAt: '2026-12-02',
-    tags: ['English Intermediate Level (B1 - B2)', 'Intermediate English', 'B1-B2', 'Vocabularies', 'Sentence Daily Use', 'Vocabulary', 'Pronunciation', 'Speaking', 'ESL', 'Conversation'],
+    tags: ['Vocabularies for Beginner Level', 'Intermediate English', 'B1-B2', 'Vocabularies', 'Sentence Daily Use', 'Vocabulary', 'Pronunciation', 'Speaking', 'ESL', 'Conversation'],
     price: 10,
     originalPrice: 20,
     discountPercent: 50,
@@ -2926,7 +2926,7 @@ export const INITIAL_COURSES: Course[] = [
   },
   {
     id: 'course-english-advanced-c1-c2',
-    title: 'English Advanced Level (C1 - C2)',
+    title: 'Vocabularies for Intermediate and Advanced Level',
     subtitle: 'Master Advanced English Vocabulary, Nuanced Expression & Native-Level Fluency (C1 - C2)',
     description: 'A comprehensive C1–C2 advanced English course designed to elevate your vocabulary, grammar accuracy, academic discourse, and professional fluency to mastery level. Features 3 complete modules: "English Vocabularies in Use" (50 topic-based video lessons), "Essential English Vocabularies" (27 video lessons), and "Grammar A1" (82 structured grammar video lessons), accompanied by official downloadable Learning Notes.',
     category: 'Advanced English',
@@ -2940,7 +2940,7 @@ export const INITIAL_COURSES: Course[] = [
     thumbnail: 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
     estimatedHours: 32,
     updatedAt: '2026-12-04',
-    tags: ['English Advanced Level (C1 - C2)', 'Advanced English', 'C1-C2', 'English Vocabularies in Use', 'Essential English Vocabularies', 'Grammar A1', 'Grammar', 'Vocabulary', 'Speaking & Pronunciation', 'Conversational English', 'Business English', 'ESL'],
+    tags: ['Vocabularies for Intermediate and Advanced Level', 'Advanced English', 'C1-C2', 'English Vocabularies in Use', 'Essential English Vocabularies', 'Grammar A1', 'Grammar', 'Vocabulary', 'Speaking & Pronunciation', 'Conversational English', 'Business English', 'ESL'],
     price: 10,
     originalPrice: 20,
     discountPercent: 50,

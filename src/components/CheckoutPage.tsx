@@ -192,7 +192,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
       const current = getStoredCart();
       const existing = current.find((item) => item.courseId === course.id);
       const expectedPrice = typeof course.price === 'number' && course.price > 0 ? course.price : 10;
-      if (!existing || existing.price !== expectedPrice) {
+      if (!existing || existing.price !== expectedPrice || existing.title !== course.title) {
         const updated = addCourseToCart(course);
         if (onCartUpdate) {
           onCartUpdate(updated);

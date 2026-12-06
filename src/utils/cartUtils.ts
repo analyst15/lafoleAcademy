@@ -94,11 +94,15 @@ export function addCourseToCart(
   const resolvedPrice =
     typeof courseOrItem.price === 'number' && courseOrItem.price > 0 ? courseOrItem.price : 10.0;
 
+  const resolvedTitle = courseOrItem.title || 'Enrolled Course Track';
   const existingIndex = currentItems.findIndex(i => i.courseId === id);
   if (existingIndex !== -1) {
-    if (currentItems[existingIndex].price !== resolvedPrice) {
+    if (
+      currentItems[existingIndex].price !== resolvedPrice ||
+      currentItems[existingIndex].title !== resolvedTitle
+    ) {
       const synced = currentItems.map((item, idx) =>
-        idx === existingIndex ? { ...item, price: resolvedPrice } : item
+        idx === existingIndex ? { ...item, price: resolvedPrice, title: resolvedTitle } : item
       );
       saveCart(synced);
       return synced;

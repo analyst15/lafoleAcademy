@@ -35,11 +35,12 @@ export const CourseCatalog: React.FC<CourseCatalogProps> = ({
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [searchFilter, setSearchFilter] = useState<string>('');
 
-  const categories = ['All', 'English Beginners Level (A1-A2)', 'English Intermediate Level (B1 - B2)', 'English Advanced Level (C1 - C2)', 'English Primary One', 'Vocabulary', 'Grammar', 'Speaking & Pronunciation'];
+  const categories = ['All', 'English Grammar Course for Beginners', 'Vocabularies for Beginner Level', 'Vocabularies for Intermediate and Advanced Level', 'English Primary One', 'Vocabulary', 'Grammar', 'Speaking & Pronunciation'];
 
   const filteredCourses = courses.filter((c) => {
     const matchesCategory = 
       selectedCategory === 'All' || 
+      c.title.toLowerCase().includes(selectedCategory.toLowerCase()) ||
       c.category.toLowerCase().includes(selectedCategory.toLowerCase()) ||
       c.tags.some(t => t.toLowerCase().includes(selectedCategory.toLowerCase()));
     const matchesSearch = 
