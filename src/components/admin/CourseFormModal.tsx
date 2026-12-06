@@ -44,12 +44,12 @@ const LEVEL_OPTIONS: ('Beginner' | 'Intermediate' | 'Advanced')[] = [
 ];
 
 const PRESET_THUMBNAILS = [
-  'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc',
-  'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2FYellow%20Black%20Modern%20Course%20YouTube%20Thumbnail.png?alt=media&token=58075f8e-7a43-420b-8ceb-62aaed33c422',
+  'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FThumbnails%2FEnglish%20Grammar%20Thumbnail.png?alt=media&token=7b616263-d453-436a-87d7-155dcd658a9e',
+  'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FThumbnails%2FVocabularies%20for%20Beginners%20Thumbnail.png?alt=media&token=0bfde93c-495b-4f44-95d5-b50cc4b04849',
+  'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FThumbnails%2FVocabularies%20for%20Intermediate%20Thumbnail.png?alt=media&token=c0426398-c71a-49c4-a647-8ec8f9c26969',
   'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&auto=format&fit=crop&q=80',
   'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&auto=format&fit=crop&q=80',
-  'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&auto=format&fit=crop&q=80',
-  'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&auto=format&fit=crop&q=80'
+  'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&auto=format&fit=crop&q=80'
 ];
 
 export const CourseFormModal: React.FC<CourseFormModalProps> = ({

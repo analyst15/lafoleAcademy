@@ -11,6 +11,7 @@ import {
   query, 
   where, 
   getDocs,
+  limit,
   serverTimestamp 
 } from 'firebase/firestore/lite';
 import { 
@@ -2442,13 +2443,36 @@ export async function getLiveCoursesFromFirestore(): Promise<Course[]> {
     }
   }
 
+  const retiredBuiltInModulesByCourse: Record<string, Set<string>> = {
+    'course-english-beginners-a1-a2': new Set([
+      'mod-primary-one',
+      'mod-numbers',
+      'mod-administrative',
+      'mod-demonstrative',
+      'mod-grammar-essential-words',
+      'mod-english-vocabulary-series',
+    ]),
+    'course-english-for-beginners': new Set([
+      'mod-vocab-1',
+      'mod-sentence-daily-use',
+      'mod-english-vocabulary-series',
+    ]),
+    'course-english-advanced-c1-c2': new Set([
+      'mod-english-vocab-in-use',
+      'mod-essential-english-vocabularies',
+      'mod-grammar-a1',
+    ]),
+  };
+
   for (const defaultCourse of INITIAL_COURSES) {
     if (deletedSet.has(defaultCourse.id)) continue;
     const existing = coursesMap.get(defaultCourse.id);
     if (!existing) continue;
 
     const existingModules = Array.isArray(existing.modules) ? existing.modules : [];
+    const retiredSet = retiredBuiltInModulesByCourse[defaultCourse.id];
     const filteredExistingModules = existingModules.filter(m => {
+      if (retiredSet?.has(m.id)) return false;
       const ownerCourseId = builtInModuleOwner.get(m.id);
       return !ownerCourseId || ownerCourseId === defaultCourse.id;
     });
@@ -2471,26 +2495,127 @@ export async function getLiveCoursesFromFirestore(): Promise<Course[]> {
       existing.price !== defaultCourse.price &&
       (existing.price === 25 || existing.price === 20 || existing.price == null);
 
-    if (removedMovedModules || missingDefaultModules.length > 0 || needsPriceUpdate || needsTitleUpdate) {
-      const mergedModules = [...filteredExistingModules, ...missingDefaultModules];
+    const legacyLevelsByCourseId: Record<string, string[]> = {
+      'course-english-for-beginners': ['Intermediate'],
+    };
+    const needsLevelUpdate =
+      existing.level !== defaultCourse.level &&
+      (legacyLevelsByCourseId[defaultCourse.id]?.includes(existing.level) ?? false);
+
+    const legacyCategoriesByCourseId: Record<string, string[]> = {
+      'course-english-for-beginners': ['Intermediate English'],
+    };
+    const needsCategoryUpdate =
+      existing.category !== defaultCourse.category &&
+      (legacyCategoriesByCourseId[defaultCourse.id]?.includes(existing.category) ?? false);
+
+    const legacyThumbnailsByCourseId: Record<string, string[]> = {
+      'course-english-beginners-a1-a2': [
+        'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc',
+      ],
+      'course-english-for-beginners': [
+        'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F2.png?alt=media&token=71e51679-92f7-4bed-beb3-5fe7f6daa51c',
+      ],
+      'course-english-advanced-c1-c2': [
+        'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F3.png?alt=media&token=2e1b2667-d6c5-4c94-8830-09ee5efc9dac',
+        'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FThumbnails%2FVocabularies%20for%20Intermediate%20Thumbnail.png?alt=media&token=ef935077-e5a3-4fa7-a3d8-37a1b8a1f65c',
+        'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FThumbnails%2FVocabularies%20for%20Intermediate%20Thumbnail.png?alt=media&token=fce08668-e6dd-4500-b8e4-244ddb27a99f',
+      ],
+    };
+    const legacyThumbsForCourse = legacyThumbnailsByCourseId[defaultCourse.id] || [];
+    const needsThumbnailUpdate =
+      existing.thumbnail !== defaultCourse.thumbnail &&
+      legacyThumbsForCourse.includes(existing.thumbnail);
+
+    // Sync exact MP4 lesson durations and legacy thumbnails from INITIAL_COURSES onto matching built-in lessons
+    const defaultLessonDurationMap = new Map<string, { durationMinutes: number; durationSeconds?: number }>();
+    for (const dm of defaultCourse.modules || []) {
+      for (const dl of dm.lessons || []) {
+        if (typeof dl.durationSeconds === 'number' && dl.durationSeconds > 0) {
+          defaultLessonDurationMap.set(dl.id, {
+            durationMinutes: dl.durationMinutes,
+            durationSeconds: dl.durationSeconds,
+          });
+        }
+      }
+    }
+
+    let updatedLessonDurations = false;
+    let updatedLessonThumbnails = false;
+    const durationSyncedExistingModules = filteredExistingModules.map(mod => {
+      if (!Array.isArray(mod.lessons)) return mod;
+      let modChanged = false;
+      const nextLessons = mod.lessons.map(les => {
+        const target = defaultLessonDurationMap.get(les.id);
+        const durationChanged = Boolean(
+          target &&
+          (les.durationSeconds !== target.durationSeconds || les.durationMinutes !== target.durationMinutes)
+        );
+        const thumbChanged = Boolean(
+          les.videoThumbnail &&
+          les.videoThumbnail !== defaultCourse.thumbnail &&
+          legacyThumbsForCourse.includes(les.videoThumbnail)
+        );
+        if (durationChanged || thumbChanged) {
+          modChanged = true;
+          if (durationChanged) updatedLessonDurations = true;
+          if (thumbChanged) updatedLessonThumbnails = true;
+          return {
+            ...les,
+            ...(durationChanged && target
+              ? { durationMinutes: target.durationMinutes, durationSeconds: target.durationSeconds }
+              : {}),
+            ...(thumbChanged ? { videoThumbnail: defaultCourse.thumbnail } : {}),
+          };
+        }
+        return les;
+      });
+      return modChanged ? { ...mod, lessons: nextLessons } : mod;
+    });
+
+    const needsHoursUpdate =
+      updatedLessonDurations && existing.estimatedHours !== defaultCourse.estimatedHours;
+
+    if (
+      removedMovedModules ||
+      missingDefaultModules.length > 0 ||
+      needsPriceUpdate ||
+      needsTitleUpdate ||
+      needsLevelUpdate ||
+      needsCategoryUpdate ||
+      needsThumbnailUpdate ||
+      updatedLessonDurations ||
+      updatedLessonThumbnails
+    ) {
+      const mergedModules = [...durationSyncedExistingModules, ...missingDefaultModules];
       const mergedLessonCount = mergedModules.reduce((acc, m) => acc + (m.lessons?.length || 0), 0);
       const nextPrice = needsPriceUpdate ? defaultCourse.price : existing.price;
       const nextOriginalPrice = needsPriceUpdate
         ? (defaultCourse.originalPrice ?? (typeof defaultCourse.price === 'number' ? defaultCourse.price * 2 : existing.originalPrice))
         : existing.originalPrice;
       const nextTitle = needsTitleUpdate ? defaultCourse.title : existing.title;
+      const nextLevel = needsLevelUpdate ? defaultCourse.level : existing.level;
+      const nextCategory = needsCategoryUpdate ? defaultCourse.category : existing.category;
+      const nextThumbnail = needsThumbnailUpdate ? defaultCourse.thumbnail : existing.thumbnail;
+      const nextHours =
+        removedMovedModules || missingDefaultModules.length > 0 || needsHoursUpdate
+          ? (defaultCourse.estimatedHours || existing.estimatedHours)
+          : existing.estimatedHours;
       const nextTags = (removedMovedModules || missingDefaultModules.length > 0 || needsTitleUpdate)
         ? (defaultCourse.tags || existing.tags)
         : existing.tags;
       const mergedCourse: Course = {
         ...existing,
         title: nextTitle,
+        level: nextLevel,
+        category: nextCategory,
+        thumbnail: nextThumbnail,
         modules: mergedModules,
         totalLessonsCount: mergedLessonCount,
         price: nextPrice,
         originalPrice: nextOriginalPrice,
         description: defaultCourse.description || existing.description,
-        estimatedHours: defaultCourse.estimatedHours || existing.estimatedHours,
+        estimatedHours: nextHours,
         tags: nextTags,
         updatedAt: defaultCourse.updatedAt || existing.updatedAt
       };
@@ -2500,16 +2625,32 @@ export async function getLiveCoursesFromFirestore(): Promise<Course[]> {
         const updatePayload: Record<string, unknown> = {
           updatedAt: mergedCourse.updatedAt
         };
-        if (removedMovedModules || missingDefaultModules.length > 0) {
+        if (
+          removedMovedModules ||
+          missingDefaultModules.length > 0 ||
+          updatedLessonDurations ||
+          updatedLessonThumbnails
+        ) {
           updatePayload.modules = mergedModules;
           updatePayload.totalLessonsCount = mergedLessonCount;
+          updatePayload.estimatedHours = nextHours;
+        }
+        if (removedMovedModules || missingDefaultModules.length > 0) {
           updatePayload.description = mergedCourse.description;
-          updatePayload.estimatedHours = mergedCourse.estimatedHours;
           updatePayload.tags = nextTags || [];
         }
         if (needsTitleUpdate) {
           updatePayload.title = nextTitle;
           updatePayload.tags = nextTags || [];
+        }
+        if (needsLevelUpdate) {
+          updatePayload.level = nextLevel;
+        }
+        if (needsCategoryUpdate) {
+          updatePayload.category = nextCategory;
+        }
+        if (needsThumbnailUpdate) {
+          updatePayload.thumbnail = nextThumbnail;
         }
         if (needsPriceUpdate) {
           updatePayload.price = nextPrice;
@@ -2537,6 +2678,69 @@ export async function getLiveCoursesFromFirestore(): Promise<Course[]> {
 }
 
 /**
+ * Counts unique active/completed student enrollments for a given course from Firestore.
+ */
+export async function getCourseEnrollmentCountFromFirestore(courseId: string): Promise<number> {
+  if (!courseId) return 0;
+  const isNavigatorOnline = typeof navigator === 'undefined' || navigator.onLine !== false;
+  if (!isNavigatorOnline) return 0;
+
+  let timeoutId: ReturnType<typeof setTimeout> | undefined;
+  try {
+    const enrolledStudents = new Set<string>();
+    const [enrSnap, paySnap] = await Promise.race([
+      Promise.all([
+        getDocs(query(collection(db, 'enrollments'), limit(500))),
+        getDocs(query(collection(db, 'payments'), limit(500))),
+      ]),
+      new Promise<never>((_, reject) => {
+        timeoutId = setTimeout(() => reject(new Error('Enrollment count fetch timed out')), 6000);
+      }),
+    ]);
+
+    enrSnap.forEach((docSnap) => {
+      const d = docSnap.data();
+      if (!d) return;
+      const cId = String(d.courseId || d.course_id || '').trim();
+      if (cId !== courseId) return;
+      const status = String(d.status || '').toLowerCase();
+      const payStatus = String(d.paymentStatus || '').toLowerCase();
+      const isEnrolled =
+        status === 'enrolled' ||
+        status === 'active' ||
+        status === 'completed' ||
+        payStatus === 'completed' ||
+        payStatus === 'paid';
+      if (!isEnrolled) return;
+      const studentKey = String(d.email || d.student_email || d.student_id || docSnap.id)
+        .trim()
+        .toLowerCase();
+      if (studentKey) enrolledStudents.add(studentKey);
+    });
+
+    paySnap.forEach((docSnap) => {
+      const d = docSnap.data();
+      if (!d) return;
+      const cId = String(d.course_id || d.courseId || '').trim();
+      if (cId !== courseId) return;
+      const status = String(d.status || '').toLowerCase();
+      if (status !== 'approved' && status !== 'paid') return;
+      const studentKey = String(d.student_email || d.email || d.student_id || docSnap.id)
+        .trim()
+        .toLowerCase();
+      if (studentKey) enrolledStudents.add(studentKey);
+    });
+
+    return enrolledStudents.size;
+  } catch (err) {
+    console.warn('Could not load live enrollment count from Firestore:', err);
+    return 0;
+  } finally {
+    if (timeoutId !== undefined) clearTimeout(timeoutId);
+  }
+}
+
+/**
  * Creates or updates a course in Firestore and local storage.
  */
 export async function saveCourseToFirestore(course: Partial<Course>): Promise<{ success: boolean; course: Course }> {
@@ -2560,7 +2764,7 @@ export async function saveCourseToFirestore(course: Partial<Course>): Promise<{ 
       avatar: course.instructor?.avatar || 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2FYellow%20Black%20Modern%20Course%20YouTube%20Thumbnail.png?alt=media&token=58075f8e-7a43-420b-8ceb-62aaed33c422',
       bio: course.instructor?.bio || 'Experienced practitioner and industry educator at Lafole Academy.'
     },
-    thumbnail: course.thumbnail || existingDefault?.thumbnail || 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc',
+    thumbnail: course.thumbnail || existingDefault?.thumbnail || 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FThumbnails%2FEnglish%20Grammar%20Thumbnail.png?alt=media&token=7b616263-d453-436a-87d7-155dcd658a9e',
     estimatedHours: Number(course.estimatedHours) || existingDefault?.estimatedHours || 12,
     updatedAt: new Date().toISOString().split('T')[0],
     tags: Array.isArray(course.tags) && course.tags.length > 0 ? course.tags : [course.title || 'Course', course.category || 'Academy'],

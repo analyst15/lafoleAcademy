@@ -26,6 +26,23 @@ import {
 } from 'lucide-react';
 import { Course, Lesson, Module } from '../types';
 import { getCoursePreviewVideo } from './CheckoutCoursePreview';
+import { getCourseEnrollmentCountFromFirestore } from '../lib/firebase';
+
+function formatLessonDuration(lesson: Lesson): string {
+  if (typeof lesson.durationSeconds === 'number' && lesson.durationSeconds > 0) {
+    const hrs = Math.floor(lesson.durationSeconds / 3600);
+    const mins = Math.floor((lesson.durationSeconds % 3600) / 60);
+    const secs = Math.floor(lesson.durationSeconds % 60);
+    if (hrs > 0) {
+      return `${hrs}:${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+    }
+    return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+  }
+  if (typeof lesson.durationMinutes === 'number' && lesson.durationMinutes > 0) {
+    return `${String(lesson.durationMinutes).padStart(2, '0')}:00`;
+  }
+  return '—';
+}
 
 interface CourseDetailsPageProps {
   course: Course;
@@ -56,12 +73,24 @@ export const CourseDetailsPage: React.FC<CourseDetailsPageProps> = ({
   const [toastMessage, setToastMessage] = useState<string | null>(null);
   const [isPreviewPlaying, setIsPreviewPlaying] = useState<boolean>(false);
   const [previewVideoError, setPreviewVideoError] = useState<boolean>(false);
+  const [enrolledCount, setEnrolledCount] = useState<number | null>(null);
 
   const previewVideo = useMemo(() => getCoursePreviewVideo(course), [course]);
 
   useEffect(() => {
     setIsPreviewPlaying(false);
     setPreviewVideoError(false);
+  }, [course.id]);
+
+  useEffect(() => {
+    let active = true;
+    setEnrolledCount(null);
+    getCourseEnrollmentCountFromFirestore(course.id).then((count) => {
+      if (active) setEnrolledCount(count);
+    });
+    return () => {
+      active = false;
+    };
   }, [course.id]);
 
   // Initialize expanded modules state (all real course modules expanded by default)
@@ -114,14 +143,30 @@ export const CourseDetailsPage: React.FC<CourseDetailsPageProps> = ({
     return course.modules || [];
   }, [course]);
 
-  // Total lesson and module count
+  // Total lesson count & real duration from lesson durationSeconds
   const totalLessons = useMemo(() => {
     return detailedModules.reduce((acc, m) => acc + m.lessons.length, 0);
   }, [detailedModules]);
 
+  const totalCourseDurationText = useMemo(() => {
+    const totalSec = detailedModules.reduce(
+      (acc, m) =>
+        acc +
+        m.lessons.reduce(
+          (a, l) => a + (typeof l.durationSeconds === 'number' && l.durationSeconds > 0 ? l.durationSeconds : (l.durationMinutes || 0) * 60),
+          0
+        ),
+      0
+    );
+    if (totalSec <= 0) return `${course.estimatedHours || 0}h`;
+    const h = Math.floor(totalSec / 3600);
+    const m = Math.floor((totalSec % 3600) / 60);
+    return h > 0 ? (m > 0 ? `${h}h ${m}m` : `${h}h`) : `${m}m`;
+  }, [detailedModules, course.estimatedHours]);
+
   // English course specific learning outcomes
   const outcomes = useMemo(() => {
-    const isBeginnerCourse = course.id === 'course-english-beginners-a1-a2' || (course.level === 'Beginner' && !course.title.toLowerCase().includes('intermediate'));
+    const isBeginnerCourse = course.id === 'course-english-beginners-a1-a2';
     const isAdvancedCourse = course.id === 'course-english-advanced-c1-c2' || course.level === 'Advanced' || course.title.toLowerCase().includes('advanced');
     if (isBeginnerCourse) {
       return [
@@ -167,7 +212,7 @@ export const CourseDetailsPage: React.FC<CourseDetailsPageProps> = ({
 
   // Prerequisites tailored to English courses
   const prerequisites = useMemo(() => {
-    const isBeginnerCourse = course.id === 'course-english-beginners-a1-a2' || (course.level === 'Beginner' && !course.title.toLowerCase().includes('intermediate'));
+    const isBeginnerCourse = course.id === 'course-english-beginners-a1-a2';
     const isAdvancedCourse = course.id === 'course-english-advanced-c1-c2' || course.level === 'Advanced' || course.title.toLowerCase().includes('advanced');
     if (isBeginnerCourse) {
       return [
@@ -279,13 +324,13 @@ export const CourseDetailsPage: React.FC<CourseDetailsPageProps> = ({
               {/* Enrolled Count */}
               <div className="flex items-center space-x-1.5">
                 <Users className="w-4 h-4 text-slate-400" />
-                <span>161 enrolled</span>
+                <span>{enrolledCount === null ? 'Loading...' : `${enrolledCount} enrolled`}</span>
               </div>
 
               {/* Duration & Lessons Count */}
               <div className="flex items-center space-x-1.5">
                 <Clock className="w-4 h-4 text-slate-400" />
-                <span>{hours}h 37m • {totalLessons} lessons</span>
+                <span>{totalCourseDurationText} • {totalLessons} lessons</span>
               </div>
 
               {/* Share button */}
@@ -434,9 +479,13 @@ export const CourseDetailsPage: React.FC<CourseDetailsPageProps> = ({
                     const isExpanded = !!expandedModules[module.id];
                     const modNum = String(mIdx + 1).padStart(2, '0');
                     const lessonCount = module.lessons.length;
-                    const modDuration = module.lessons.reduce((acc, l) => acc + (l.durationMinutes || 10), 0);
-                    const hoursText = Math.floor(modDuration / 60) > 0 ? `${Math.floor(modDuration / 60)}h ` : '';
-                    const minutesText = `${modDuration % 60}m`;
+                    const modSeconds = module.lessons.reduce(
+                      (acc, l) => acc + (typeof l.durationSeconds === 'number' && l.durationSeconds > 0 ? l.durationSeconds : (l.durationMinutes || 0) * 60),
+                      0
+                    );
+                    const modTotalMinutes = Math.round(modSeconds / 60);
+                    const hoursText = Math.floor(modTotalMinutes / 60) > 0 ? `${Math.floor(modTotalMinutes / 60)}h ` : '';
+                    const minutesText = `${modTotalMinutes % 60}m`;
 
                     return (
                       <div 
@@ -499,7 +548,7 @@ export const CourseDetailsPage: React.FC<CourseDetailsPageProps> = ({
                                     ) : (
                                       <Download className="w-3 h-3" />
                                     )}
-                                    <span>{lesson.durationMinutes ? `${String(lesson.durationMinutes).padStart(2, '0')}:00` : '12:00'}</span>
+                                    <span>{formatLessonDuration(lesson)}</span>
                                   </div>
                                 </div>
                               );

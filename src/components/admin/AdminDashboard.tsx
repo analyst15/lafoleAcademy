@@ -1520,12 +1520,12 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                       {/* Thumbnail & Overlays */}
                       <div className="relative aspect-video w-full overflow-hidden bg-slate-100 dark:bg-slate-800">
                         <img
-                          src={c.thumbnail || 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc'}
+                          src={c.thumbnail || 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FThumbnails%2FEnglish%20Grammar%20Thumbnail.png?alt=media&token=7b616263-d453-436a-87d7-155dcd658a9e'}
                           alt={c.title}
                           referrerPolicy="no-referrer"
                           className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                           onError={(e) => {
-                            (e.currentTarget as HTMLImageElement).src = 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Thumbnails%2F1.png?alt=media&token=66f78e8f-faee-4d9a-acff-11bbf52273fc';
+                            (e.currentTarget as HTMLImageElement).src = 'https://firebasestorage.googleapis.com/v0/b/keiyian-farm.firebasestorage.app/o/Courses%2FThumbnails%2FEnglish%20Grammar%20Thumbnail.png?alt=media&token=7b616263-d453-436a-87d7-155dcd658a9e';
                           }}
                         />
                         <div className="absolute top-2.5 left-2.5 flex items-center space-x-1.5 flex-wrap gap-1">

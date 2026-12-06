@@ -95,14 +95,23 @@ export function addCourseToCart(
     typeof courseOrItem.price === 'number' && courseOrItem.price > 0 ? courseOrItem.price : 10.0;
 
   const resolvedTitle = courseOrItem.title || 'Enrolled Course Track';
+  const resolvedThumbnail = courseOrItem.thumbnail;
+  const resolvedCategory = 'category' in courseOrItem ? courseOrItem.category : undefined;
   const existingIndex = currentItems.findIndex(i => i.courseId === id);
   if (existingIndex !== -1) {
+    const existingItem = currentItems[existingIndex];
+    const nextThumbnail = resolvedThumbnail || existingItem.thumbnail;
+    const nextCategory = resolvedCategory || existingItem.category;
     if (
-      currentItems[existingIndex].price !== resolvedPrice ||
-      currentItems[existingIndex].title !== resolvedTitle
+      existingItem.price !== resolvedPrice ||
+      existingItem.title !== resolvedTitle ||
+      existingItem.thumbnail !== nextThumbnail ||
+      existingItem.category !== nextCategory
     ) {
       const synced = currentItems.map((item, idx) =>
-        idx === existingIndex ? { ...item, price: resolvedPrice, title: resolvedTitle } : item
+        idx === existingIndex
+          ? { ...item, price: resolvedPrice, title: resolvedTitle, thumbnail: nextThumbnail, category: nextCategory }
+          : item
       );
       saveCart(synced);
       return synced;

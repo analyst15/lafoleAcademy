@@ -305,9 +305,11 @@ export const CheckoutLockedCurriculum: React.FC<CheckoutLockedCurriculumProps> =
                           <Lock className="w-3 h-3 text-slate-400 flex-shrink-0" />
                           <span className="text-[11px] truncate">{lesson.title}</span>
                         </div>
-                        {lesson.durationMinutes > 0 && (
-                          <span className="text-[10px] text-slate-400 flex-shrink-0">
-                            {lesson.durationMinutes}m
+                        {(lesson.durationSeconds || lesson.durationMinutes > 0) && (
+                          <span className="text-[10px] text-slate-400 flex-shrink-0 font-mono">
+                            {lesson.durationSeconds && lesson.durationSeconds > 0
+                              ? `${Math.floor(lesson.durationSeconds / 60)}:${String(lesson.durationSeconds % 60).padStart(2, '0')}`
+                              : `${lesson.durationMinutes}m`}
                           </span>
                         )}
                       </button>

@@ -192,7 +192,13 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
       const current = getStoredCart();
       const existing = current.find((item) => item.courseId === course.id);
       const expectedPrice = typeof course.price === 'number' && course.price > 0 ? course.price : 10;
-      if (!existing || existing.price !== expectedPrice || existing.title !== course.title) {
+      if (
+        !existing ||
+        existing.price !== expectedPrice ||
+        existing.title !== course.title ||
+        existing.thumbnail !== course.thumbnail ||
+        existing.category !== course.category
+      ) {
         const updated = addCourseToCart(course);
         if (onCartUpdate) {
           onCartUpdate(updated);
@@ -223,6 +229,21 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
   const originalPrice = originalPriceSum;
   const hours = course.estimatedHours || 14;
   const totalLessons = course.modules?.reduce((acc, m) => acc + m.lessons.length, 0) || course.totalLessonsCount || 51;
+  const totalDurationLabel = useMemo(() => {
+    const totalSec = (course.modules || []).reduce(
+      (acc, m) =>
+        acc +
+        (m.lessons || []).reduce(
+          (a, l) => a + (typeof l.durationSeconds === 'number' && l.durationSeconds > 0 ? l.durationSeconds : (l.durationMinutes || 0) * 60),
+          0
+        ),
+      0
+    );
+    if (totalSec <= 0) return `${hours}h`;
+    const h = Math.floor(totalSec / 3600);
+    const m = Math.floor((totalSec % 3600) / 60);
+    return h > 0 ? (m > 0 ? `${h}h ${m}m` : `${h}h`) : `${m}m`;
+  }, [course.modules, hours]);
   const finalPrice = Math.max(0, currentTotalBeforePromo - promoDiscount);
 
   // Sync amountPaid with finalPrice
@@ -936,7 +957,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
                       </h3>
                       <div className="flex items-center space-x-1.5 text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
                         <Clock className="w-3 h-3 text-slate-400" />
-                        <span>{hours}h 37m • {totalLessons} lessons</span>
+                        <span>{totalDurationLabel} • {totalLessons} lessons</span>
                       </div>
                     </div>
                   </div>
@@ -1746,7 +1767,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
                   </h3>
                   <div className="flex items-center space-x-2 text-xs text-slate-500 mt-1">
                     <Clock className="w-3.5 h-3.5 text-slate-400" />
-                    <span>{hours}h 37m • {totalLessons} lessons</span>
+                    <span>{totalDurationLabel} • {totalLessons} lessons</span>
                   </div>
                 </div>
               </div>
